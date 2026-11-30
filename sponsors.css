@@ -1,26 +1,33 @@
 .sponsors{scroll-margin-top:90px;background:var(--paper);border-top:1.5px solid var(--ink)}
 .sponsor-grid{display:flex;flex-wrap:wrap;justify-content:center;margin:0;gap:16px}
-.sponsor-item{flex:1 1 240px;max-width:calc(33.333% - 11px);margin:0;min-width:0;background:#fff;border:1px solid #ccc;border-radius:4px}
+.sponsor-item{flex:0 0 260px;width:260px;height:180px;box-sizing:border-box;margin:0;min-width:0;background:#fff;border:1px solid #ccc;border-radius:4px}
 .sponsor-logo{height:130px;padding:20px;display:flex;align-items:center;justify-content:center}
 .sponsor-logo img{display:block;width:auto;height:auto;max-width:100%;max-height:76px;object-fit:contain}
 .sponsor-google img{width:220px}
 .sponsor-apmic img{width:200px}
 .sponsor-logo-pair{gap:16px;padding-inline:8px}
 .sponsor-logo-pair img{width:calc(50% - 8px);max-height:76px}
-.sponsor-msi img{width:210px;max-height:118px}
+.sponsor-msi .sponsor-logo{padding:0;overflow:hidden}
+.sponsor-msi img{width:320px;max-width:none;max-height:none;flex:none}
 .sponsor-mongodb img{width:200px;min-height:30px}
 .sponsor-adecco img{width:185px}
 .sponsor-tenlong img{width:70px;height:70px}
-@media(max-width:900px){.sponsor-item{max-width:calc(50% - 8px)}}
-@media(max-width:650px){.sponsors{scroll-margin-top:68px}.sponsor-grid{gap:12px}.sponsor-item{flex-basis:100%;max-width:100%}.sponsor-logo{height:112px}}
+@media(max-width:650px){.sponsors{scroll-margin-top:68px}}
 
-.sponsor-details{display:block;width:100%;padding:0 0 14px;border:0;background:transparent;border-radius:4px;text-align:center}
+.sponsor-details{display:block;width:100%;height:100%;padding:0 0 14px;border:0;background:transparent;border-radius:4px;text-align:center}
 .sponsor-details:hover{background:#fafafa}
 .sponsor-details-label{font-size:12px;color:#555;border-bottom:1px solid #aaa;padding-bottom:3px}
 .sponsor-dialog{position:fixed;width:min(640px,calc(100% - 36px));max-height:85vh;padding:28px;border:1.5px solid var(--ink);border-radius:8px;background:#fff;color:var(--ink);overflow:auto}
 .sponsor-dialog::backdrop{background:#0007}
 .sponsor-dialog-close{display:block;margin-left:auto;background:#fff;border:1px solid #999;border-radius:30px;padding:8px 18px}
-.sponsor-dialog .sponsor-logo{max-width:320px;margin:auto}
+.sponsor-dialog .sponsor-logo{margin:auto}
 .sponsor-dialog h2{font-size:28px;line-height:1.4;letter-spacing:-.5px;margin-top:20px}
 .sponsor-description{white-space:pre-line;line-height:1.9;font-size:16px;margin:20px 0 28px;overflow-wrap:anywhere}
 @media(max-width:650px){.sponsor-dialog{padding:20px}.sponsor-dialog h2{font-size:24px}}
+
+.sponsor-dialog .sponsor-logo{width:100%;max-width:360px;height:160px;padding:20px;margin:auto}
+.sponsor-dialog.sponsor-google img{width:300px}
+.sponsor-dialog.sponsor-metaage .sponsor-logo{padding-inline:0;gap:20px}
+.sponsor-dialog .sponsor-logo-pair img{width:calc(50% - 10px);max-height:none}
+
+.sponsor-dialog.sponsor-tenlong img{width:120px;height:120px;max-height:none}

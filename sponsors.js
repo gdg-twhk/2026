@@ -17,7 +17,7 @@
     const rect = dialog.getBoundingClientRect();
     if (event.target === dialog && (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom)) dialog.close();
   });
-  fetch('data/sponsors.json?v=20261130-google-zh').then(response => {
+  fetch('data/sponsors.json?v=20261130-dialog-logos').then(response => {
     if (!response.ok) throw new Error('Sponsor information unavailable');
     return response.json();
   }).then(sponsors => {
@@ -33,6 +33,7 @@
       item.append(button);
       button.addEventListener('click', () => {
         opener = button;
+        dialog.className = `sponsor-dialog sponsor-${sponsor.key}`;
         const close = node('button', '關閉', 'sponsor-dialog-close');
         close.type = 'button';
         close.addEventListener('click', () => dialog.close());
