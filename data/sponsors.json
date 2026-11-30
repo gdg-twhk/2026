@@ -1,0 +1,44 @@
+[
+  {
+    "key": "google",
+    "name": "Google for Developers",
+    "description": "Google for Developers 致力於賦能全球開發者社群，提供從 AI、雲端、行動到網頁等領域的最新技術、工具與 API。透過各類活動與社群計畫，鼓勵開發者連結、創新並分享知識，將創意轉化為具影響力的實際應用。",
+    "url": "https://developers.google.com/?hl=zh-tw"
+  },
+  {
+    "key": "apmic",
+    "name": "亞太智能機器股份有限公司",
+    "description": "APMIC 專注於主權 AI，以 ACE 領域模型與 PrivStation 平台，協助金融、公部門、醫療等受監管產業，在資料不出境的前提下完成模型訓練、微調、評測與地端部署，讓 AI 真正落地於企業流程。",
+    "url": "https://www.apmic.ai/"
+  },
+  {
+    "key": "metaage",
+    "name": "邁達特數位",
+    "description": "Dell Technologies 戴爾科技集團",
+    "url": "https://www.dell.com/zh-tw"
+  },
+  {
+    "key": "msi",
+    "name": "MSI",
+    "description": "作為全球電競與尖端科技的領導品牌，MSI 微星科技完美結合了極致工藝與深厚的研發底蘊，將引以為傲的高效能設計經驗，全面延伸至 AI 運算領域與專業級硬體解決方案。MSI 始終以卓越效能、極致穩定性與工藝美學為核心，為全球玩家、數位創作者、企業用戶及各界專業人士，打造最值得信賴的高效率運算設備。",
+    "url": "https://tw.msi.com/"
+  },
+  {
+    "key": "mongodb",
+    "name": "MongoDB",
+    "description": "MongoDB is the real-time, intelligent data platform for modern applications in the multi-cloud and AI era. Built for developers, MongoDB helps teams move faster, build smarter, and simplify complex architectures with a unified platform for operational data, search, real-time analytics, and AI-powered retrieval. Its flexible document model supports the diverse data and evolving needs behind today’s applications, giving builders a foundation to bring new ideas to life.",
+    "url": "https://www.mongodb.com/"
+  },
+  {
+    "key": "adecco",
+    "name": "Adecco 藝珂人事顧問有限公司",
+    "description": "藝珂集團為全球最大的國際性人力資源服務公司，總部設於瑞士蘇黎世，名列《財富Fortune》全球前500大企業，股票也在瑞士蘇黎土證券交易所公開上市。藝珂集團亦獲全球最佳企業職場肯定，目前已有超過5千家分公司，服務遍佈於世界60個主要國家及地區市場，全職員工超過39,000名。每天有超過70萬名的約聘工作夥伴為超過10萬家公司提供最完善的人力資源服務。",
+    "url": "https://www.adecco.com.tw/"
+  },
+  {
+    "key": "tenlong",
+    "name": "天瓏書局",
+    "description": "想學程式、想升級電腦技能，就來天瓏書局！天瓏是全台最齊全的電腦書專賣店，提供專業電腦中文書、英文書、簡體書、電子開發板等多元選擇，讓您輕鬆找到所需的書籍。\n天瓏網路專賣店提供24小時不打烊的購書服務，讓您隨時隨地都能輕鬆購書。此外，天瓏還提供滿$350免運費的優惠，讓您購書更划算。",
+    "url": "https://www.tenlong.com.tw/"
+  }
+]
