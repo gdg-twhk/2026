@@ -32,3 +32,5 @@
 
 /* Alternate section colors while keeping sponsor artwork on white. */
 .community-section{background:#fbe4e2}
+
+.floorplans{margin-top:48px;scroll-margin-top:105px}.floorplans>h3{font-size:26px;margin-bottom:12px}.floorplans>p{font-size:14px}.floorplans details{padding:20px 0}.floorplan-image{display:block;margin:20px 0 14px;background:#fff;border:1px solid #aaa;border-radius:4px;overflow:hidden}.floorplan-image img{display:block;width:100%;height:auto}.floorplans .text-link{font-size:14px}

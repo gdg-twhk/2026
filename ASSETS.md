@@ -11,3 +11,7 @@
 - Google for Developers、APMIC、Metaage / Dell、MSI、Adecco、天瓏：使用交接清單連結提供的原始圖像。Metaage 彩色標誌由原始 AI 的第五個畫板轉出，搭配清單所附 Dell Authorized Distributor 標誌；Adecco 在白底使用紅色版。僅進行格式轉換與等比例縮小，保留品牌顏色及原有留白。
 - MongoDB：使用官方網站公開的深色 SVG，並依主辦方提供的「MongoDB Brand Guide For Logos.pdf」保留比例、最小顯示高度與安全留白。官方品牌資源：https://www.mongodb.com/company/newsroom/brand-resources
 - 原始 AI、品牌規範、共享資料夾網址與交接試算表不包含在網站檔案中。
+
+## 2026 場地平面圖
+
+- `assets/floorplans/1F.png`、`2F.png`、`3F.png`：主辦方於 2026/12/04 提供的場地平面圖，依原檔呈現。
