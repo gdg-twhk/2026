@@ -21,7 +21,7 @@ python3 -m http.server 4173 --directory .
 
 ## 內容狀態
 
-日期與場地依官方活動頁。網站已加入經確認的議程、講者、全天流程、Google Cloud 專場與 2026 贊助夥伴 Logo。探索主題為活動方向介紹，2025 照片僅作活動回顧。已加入今年 1F、2F、3F 場地平面圖，尚未加入團隊名單。
+日期與場地依官方活動頁。網站已加入經確認的議程、講者、全天流程、Google Cloud 專場與 2026 贊助夥伴 Logo。探索主題為活動方向介紹，2025 照片僅作活動回顧。尚未加入今年場地平面圖與團隊名單。
 
 官方活動頁：https://gdg.community.dev/events/details/google-gdg-taipei-presents-devfest-taipei-2026/cohost-gdg-taipei/
 
