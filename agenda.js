@@ -8,6 +8,8 @@
   const overview = section.querySelector('.agenda-overview');
   const viewButtons = [...section.querySelectorAll('[data-agenda-view]')];
   const dialog = section.querySelector('.agenda-dialog');
+  let dialogOpener;
+  dialog.addEventListener('close', () => dialogOpener?.isConnected && dialogOpener.focus({preventScroll:true}));
   let sessions = [], eventFlow = [], type = 'all', view = 'overview';
   const roomOrder = (a, b) => Number(a.startsWith('普通')) - Number(b.startsWith('普通')) || parseInt(a.match(/\d+/)[0]) - parseInt(b.match(/\d+/)[0]);
   const typeName = value => ({session:'技術議程',workshop:'工作坊',cloud:'Google Cloud 專場',activity:'大會流程'})[value];
@@ -100,6 +102,7 @@
   }
   function showSession(session) {
     if (!hasContent(session)) return;
+    dialogOpener = document.activeElement;
     const close = el('button', 'agenda-dialog-close', '關閉');
     close.type = 'button';
     close.addEventListener('click', () => dialog.close());
@@ -109,6 +112,7 @@
     const body = sessionBody(session);
     dialog.replaceChildren(close, heading, meta, body);
     dialog.showModal();
+    dialog.scrollTop = 0;
   }
   dialog.addEventListener('click', event => {
     const bounds = dialog.getBoundingClientRect();
@@ -234,7 +238,8 @@
     render();
   });
   room.addEventListener('change', render);
-  search.addEventListener('input', render);
+  let searchFrame = 0;
+  search.addEventListener('input', () => { cancelAnimationFrame(searchFrame); searchFrame = requestAnimationFrame(render); });
   Promise.all(['data/agenda.json', 'data/event-flow.json'].map(path => fetch(`${path}?v=20261205-confirmed`).then(response => {
     if (!response.ok) throw new Error('Agenda unavailable');
     return response.json();

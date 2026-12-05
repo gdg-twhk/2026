@@ -12,7 +12,7 @@
     if (cls) element.className = cls;
     return element;
   };
-  dialog.addEventListener('close', () => opener?.focus());
+  dialog.addEventListener('close', () => opener?.focus({preventScroll:true}));
   dialog.addEventListener('click', event => {
     const rect = dialog.getBoundingClientRect();
     if (event.target === dialog && (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom)) dialog.close();
@@ -46,6 +46,7 @@
         link.rel = 'noopener noreferrer';
         dialog.replaceChildren(close, artwork, title, node('p', sponsor.description, 'sponsor-description'), link);
         dialog.showModal();
+        dialog.scrollTop = 0;
       });
     }
   }).catch(() => {
