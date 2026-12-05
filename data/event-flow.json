@@ -37,15 +37,41 @@
   },
   {
     "id": "panel",
-    "title": "Panel",
+    "title": "論壇 - 當更多人成為 Builder：Agentic 時代的專業、信任與共同能力",
     "type": "activity",
     "start": "10:00",
     "end": "11:00",
     "room": "博雅 101",
-    "description": "講者與詳細內容即將公布。",
+    "language": "",
+    "tags": "",
+    "description": "隨著生成式 AI 與 Agentic 技術的發展，軟體開發者的工作逐漸從實作延伸到問題定義、系統設計、成果驗證與 Agent 協作；同時，越來越多不同專業背景的人，也開始具備將想法轉化為實際應用的能力。\n\n當打造解決方案的門檻持續降低，我們該如何重新理解專業、學習與工作？如何建立值得信任的技術與服務？又該如何讓技術進步所帶來的機會，成為更多人可以取得並持續累積的能力？\n\n本場論壇希望結合產業實務、教育與人才培育、公共服務及跨領域實作的經驗，從個人、組織到社會的不同尺度，共同探討 Agentic 時代的機會與挑戰。",
     "outline": "",
-    "details": "",
-    "speakers": []
+    "speakers": [
+      {
+        "name": "Denny Huang",
+        "tagline": "GDG Cloud Taipei Organizer",
+        "bio": "GDG Cloud Taipei Organizer、SITCON 學生計算機年會共同發起人，目前於雷亞遊戲（Rayark Inc.）擔任 Data Analysis Manager；在正規教育中特立獨行，妄想透過改善教育讓台灣更進步，崇尚開源精神，熱愛使用者界面以外的多項技術。"
+      },
+      {
+        "name": "Richard Lee",
+        "tagline": "Google Developer Expert for Firebase",
+        "bio": "TNL Mediagene 技術長，前愛料理與 INSIDE 共同創辦人與技術長。業餘時喜歡開源與 Google 技術，自 2020 年開始被選為 Google Developer Expert for Firebase。"
+      },
+      {
+        "name": "蔡炎龍",
+        "tagline": "",
+        "bio": ""
+      },
+      {
+        "name": "羅佩琪 Peggy Lo",
+        "tagline": "麻瓜開發者",
+        "bio": "羅佩琪（Peggy Lo）過去十年於政府及NGO工作，作為正宗文組麻瓜，2024 年初開始 AI Coding，近期嘗試陪伴基層公務員與基層教師以 AI Agent 解決日常問題。"
+      }
+    ],
+    "photography": {
+      "photo": "可",
+      "video": "可"
+    }
   },
   {
     "id": "lunch-break",

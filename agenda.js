@@ -149,9 +149,15 @@
         row.className = 'agenda-flow-row';
         const cell = el('td', 'agenda-flow-cell');
         cell.colSpan = Math.max(rooms.length, 1);
-        const button = el('div', 'agenda-flow-button');
+        const button = el(hasContent(activity) ? 'button' : 'div', 'agenda-flow-button');
+        if (hasContent(activity)) {
+          button.type = 'button';
+          button.setAttribute('aria-haspopup', 'dialog');
+          button.addEventListener('click', () => showSession(activity));
+        }
         button.append(el('strong', '', activity.title), el('span', '', activity.room));
-        if (activity.id === 'panel') button.append(el('span', 'agenda-flow-pending', '詳細內容即將公布'));
+        if (hasContent(activity)) button.append(el('span', 'agenda-flow-pending', '查看內容'));
+        else if (activity.id === 'panel') button.append(el('span', 'agenda-flow-pending', '詳細內容即將公布'));
         cell.append(button); row.append(cell); body.append(row);
         return;
       }
@@ -229,7 +235,7 @@
   });
   room.addEventListener('change', render);
   search.addEventListener('input', render);
-  Promise.all(['data/agenda.json', 'data/event-flow.json'].map(path => fetch(`${path}?v=20261205-cloud-summary`).then(response => {
+  Promise.all(['data/agenda.json', 'data/event-flow.json'].map(path => fetch(`${path}?v=20261205-confirmed`).then(response => {
     if (!response.ok) throw new Error('Agenda unavailable');
     return response.json();
   }))).then(([data, flow]) => {

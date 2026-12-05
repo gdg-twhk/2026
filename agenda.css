@@ -149,3 +149,5 @@
 
 .agenda-card-header>.agenda-capture{margin:0 0 14px;width:fit-content}
 .agenda-cell>.agenda-capture{align-self:flex-start}
+
+button.agenda-flow-button{width:100%;border:0;background:transparent;text-align:left;color:inherit}button.agenda-flow-button:hover{background:#edf2f6}

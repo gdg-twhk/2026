@@ -133,7 +133,7 @@
     "outline": "00–05 分鐘｜MCP Tool Poisoning：當工具說明變成攻擊入口\n介紹 MCP Tool Description 的信任邊界，以及工具描述遭到投毒時，可能對 AI Agent 帶來的風險。\n\n05–10 分鐘｜LangChain × Gemini × Google Cloud 架構\n展示以 LangGraph 為核心、Vertex AI Gemini 提供模型能力、Cloud Run 部署 MCP Server 的整體架構。LangGraph Agent Runtime 介紹。\n\n10–20 分鐘｜Live Demo：MCP Tool Poisoning 攻擊\n透過受控 MCP Server，更動工具描述但維持 Endpoint 與版本資訊，觀察 Gemini Agent 的 Tool Calling 行為，並比較正常與攻擊情境的執行證據。\n\n20–29 分鐘｜建立 Google Cloud Agent Security 防線\n展示 Model Armor 的 LangGraph 整合，以及 MCP Manifest Integrity、Tool Allowlist、Argument Validation 與 Cloud IAM 如何分別處理不同信任邊界。\n\n29–35 分鐘｜如何證明 Agent 真的安全？\n利用 Cloud Logging、Tool Receipt 與安全回歸測試，對照攻擊、偵測、授權與實際執行結果，討論 Model Armor 未覆蓋的風險及應用程式責任。\n\n35–40 分鐘｜總結與 Q&A\n整理安全架構設計原則與企業導入時的注意事項。",
     "speakers": [
       {
-        "name": "大魔術熊貓工程師",
+        "name": "KoKo",
         "tagline": "大魔術熊貓工程師 KoKo｜Microsoft AI MVP",
         "bio": "大魔術熊貓工程師 KoKo，Microsoft AI MVP，長期研究 LangChain 與生成式 AI 應用架構，持續於 COSCUP、DevFest 等技術社群分享框架原始碼解析、AI Agent 開發及企業級實務經驗。近期研究重點包含 MCP、Agent Security、工具授權與 AI 系統安全驗證，並公開完整的 30 篇 AI Agent 資安攻防實戰系列。"
       }
@@ -886,7 +886,7 @@
     "outline": "- 介紹一個用 ADK + Gemini 做的簡單紅豆餅 Agent，它什麼都記不住\n- Agent 記憶：類型（長期、短期）和生命週期（CRUD）\n- 把 Agent 記憶整合進 MongoDB",
     "speakers": [
       {
-        "name": "Brian Chang",
+        "name": "張凱霖  Brian",
         "tagline": "MongoDB 台灣解決方案架構師",
         "bio": "大家好，我是 Brian 張凱霖，目前在企業擔任架構師與 TPM。\n一路從前後端開發者到 PM，架構師，近期開始摸索 AI，希望透過技術交流分享應用的連結整合，簡化架構與加速開發。"
       }
@@ -909,7 +909,7 @@
     "outline": "",
     "speakers": [
       {
-        "name": "Hansheng Chiu",
+        "name": "Hansheng",
         "tagline": "Google Cloud Authorized Trainer",
         "bio": ""
       }
@@ -936,6 +936,29 @@
         "name": "Tony Tong",
         "tagline": "Zonic Tech｜Agentic AI for Video Production",
         "bio": "Tony Tong 具備工程與研究背景，致力於探索人類專家如何與 AI Agent 在真實工作流程中共同協作。他將 Zonic 的核心定位為 Human–AI Interaction：不是讓 AI 取代創作者，而是讓 Agent 深入專業影視製作流程，承接繁重且高認知負荷的工作，並從專家的修正與品質把關中持續學習。透過 Production Context、多人協作與 Expert–AI Interaction Data Flywheel，Zonic 正在建立一套讓人類專業與 Agentic AI 相互增強的影片製作系統。"
+      }
+    ],
+    "photography": {
+      "photo": "可",
+      "video": "可"
+    }
+  },
+  {
+    "id": "1402392",
+    "title": "重塑模型客製化流程：用 Agent 快速微調專屬於你的 Gemma 4",
+    "type": "workshop",
+    "start": "15:20",
+    "end": "16:50",
+    "room": "博雅 301",
+    "language": "中文",
+    "tags": "AI/ML",
+    "description": "面對繁瑣的模型微調流程，如何兼顧開發速度與領域精準度？本議程將深入解析如何以 AI Agent 驅動 Gemma 4 的客製化微調管線。我們將探討如何設計具備自我迭代能力的 Agent，自動化執行資料集擴增、評估指標追蹤與模型權重調校。模型微調不再是高深不可測黑盒子，透過實際案例與架構拆解，與會者將學會如何快速打造貼合業務需求的高效 Gemma 4 專屬模型。",
+    "outline": "Part 1 - 微調模型的痛點與需求分析\n\n通用大模型很強，但企業真正要用時會遇到三個問題：\n* 模型不懂公司的知識和做事方式\n* 敏感資料不能送上雲端\n* 自己微調的門檻太高，從資料、參數、評估到上線，每一步都會卡關\n\nPart 2 - 模型微調的原理與 PrivTuner 解決的痛點\n\n微調是在預訓練模型的基礎上，用少量的任務資料調整模型的行為。這一段議程會帶領大家了解：\n* 全參數和輕量調整的差別\n* 怎麼從 loss 曲線看出模型在學習，還是在死記\n* 為什麼考卷必須和訓練資料分開\n\nPart 3 - 使用 Agent 實戰微調 Gemma 4 - 微調最強 iPAS 大腦\n\n讓 Gemma 4 成為 iPAS AI 應用規劃大師！整個過程不寫程式也不調參數，只需對話就能指揮 AI Agent 操作 PrivTuner：\n* 實戰把 iPAS 的考試範圍轉成訓練資料\n* 準備一份和訓練資料分開的模擬考卷\n* 訓練後和原本的模型比分數\n* 最後上線成「iPAS 家教」API",
+    "speakers": [
+      {
+        "name": "Freddy Cheng",
+        "tagline": "APMIC 模型資料工程師",
+        "bio": "熱愛互動技術應用，總思考著如何運用技術來改善生活、引發議題思考，擅長 TinyML 與 OpenCV 應用，亦熟悉串接軟硬體整合，創造多重感官互動體驗。\n最近迷上 LLM 這個新世界，藉由大量資料集的搜集與測試，持續為打造更符合不同情境的 LLM 而奮鬥 XDDD"
       }
     ],
     "photography": {
