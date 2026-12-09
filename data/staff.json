@@ -1,0 +1,354 @@
+[
+  {
+    "id": "member-1",
+    "name": "Cloudia",
+    "group": "總召組",
+    "bio": "Flutter App 工程師、DevFest Taipei 2026 副召兼 Workshop 組長。擁有設計與軟體工程背景，關注產品開發、使用者體驗及 AI 協作。喜歡探索技術與生活中的各種可能性，享受知識分享與跨領域交流，期待透過社群讓更多人一起學習、實作與成長。",
+    "avatar": "../assets/staff/member-1.jpg",
+    "role": "副召",
+    "groupRole": "Workshop 組長"
+  },
+  {
+    "id": "member-2",
+    "name": "Claudia",
+    "group": "行銷組",
+    "bio": "今年在文宣組為大家服務，歡迎來玩！",
+    "avatar": "",
+    "groupRole": "行銷組長"
+  },
+  {
+    "id": "member-3",
+    "name": "Ruby Chuang",
+    "group": "議程組 - Workshop",
+    "bio": "一位在開源 ERP (Odoo) 專案裡幫大家「把人話翻譯成程式碼語言」的顧問\n過往服務專案有：餐飲服務業/生技醫療/電商零售/工程建設/五金扣件/國際貿易 …等成功案例\n謎一樣的女子，技術圈些許威望知名人士都有在她的聯絡清單\n或許她認識你老闆，老闆的老闆...",
+    "avatar": ""
+  },
+  {
+    "id": "member-4",
+    "name": "Takuya",
+    "group": "議程組 - Workshop",
+    "bio": "Hi, 我是Takuya拓也，也可以叫做Alex！平常有在打球、旅遊攝影、聽音樂，有想法會開發一些小專案。感謝IThome鐵人賽推了我一把，讓我有機會參加活動認識大家！",
+    "avatar": "../assets/staff/member-4.jpg"
+  },
+  {
+    "id": "member-5",
+    "name": "小黃 xinshoutw",
+    "group": "議程組 - Workshop",
+    "bio": "我熱愛專案開發，在資訊領域四處斜槓",
+    "avatar": "../assets/staff/member-5.jpg"
+  },
+  {
+    "id": "member-6",
+    "name": "Nico",
+    "group": "議程組 - Workshop",
+    "bio": "喜歡下棋，看書和玩桌游，期待與大家交流~",
+    "avatar": "../assets/staff/member-6.jpg"
+  },
+  {
+    "id": "member-7",
+    "name": "Paul",
+    "group": "議程組 - Workshop",
+    "bio": "十多年開發經驗，寫過前端、App、後端，近幾年專注於 Flutter。擅長自動化測試、加速開發流程，以及把 AI 帶進團隊的日常開發，讓產品品質穩定、功能容易修改。",
+    "avatar": ""
+  },
+  {
+    "id": "member-8",
+    "name": "Joyce",
+    "group": "議程組 - Workshop",
+    "bio": "現任 HTC DeepQ 資深副理、台灣人工智慧協會創新育成委員，並主理 H.I.T. 生醫創新實作社群。具二十年以上產品開發與專案管理經驗，關注生成式 AI、AI Agent、Physical AI 與數位孿生，持續投入地端模型、機器人模擬及 AI 影片自動化實作。透過技術分享與跨領域交流，協助不同背景的夥伴將 AI 應用於實際工作。",
+    "avatar": "../assets/staff/member-8.jpg"
+  },
+  {
+    "id": "member-9",
+    "name": "Louis",
+    "group": "議程組 - Workshop",
+    "bio": "一個穿梭於技術社群，享受AI時代進步的洪流與創意發想的開發人員。",
+    "avatar": "../assets/staff/member-9.jpg"
+  },
+  {
+    "id": "member-10",
+    "name": "Sunny",
+    "group": "議程組 - Workshop",
+    "bio": "全端工程師，近期沉迷於 Rust、AI 應用開發，期待與大家交流有趣的想法！",
+    "avatar": ""
+  },
+  {
+    "id": "member-11",
+    "name": "ANYA",
+    "group": "議程組 - Workshop",
+    "bio": "我是ANYA\n我喜歡了解每個人不同的觀點與想法，也相信每個人都有他們自己的故事與可能。我很喜歡真誠、尊重與持續學習，也期待透過交流與分享，讓彼此在理解中獲得新的啟發，以及一起創造更多有趣的可能性。",
+    "avatar": "../assets/staff/member-11.jpg"
+  },
+  {
+    "id": "member-12",
+    "name": "Eric",
+    "group": "議程組 - Workshop",
+    "bio": "北醫醫學系 寫一個小網站\n最近研究蠻多 LLM\n只能說近期 `agy` usage 怎麼一直在 reset 🎊🎊🎊",
+    "avatar": ""
+  },
+  {
+    "id": "member-13",
+    "name": "Johnny Sung",
+    "group": "場務組",
+    "bio": "GDG Taipei",
+    "avatar": "../assets/staff/member-13.jpg",
+    "groupRole": "場務組長"
+  },
+  {
+    "id": "member-14",
+    "name": "吳鑽",
+    "group": "議程組 - Session",
+    "bio": "",
+    "avatar": "../assets/staff/member-14.png"
+  },
+  {
+    "id": "member-15",
+    "name": "Wayne 煒恩",
+    "group": "場務支援",
+    "bio": "我是黃聖威( Wayne 煒恩)，在高雄大學讀工業管理。雖然是讀管理的，但對 AI 應用與自動化工作流頗有興趣。\n​我目前與Ricky一同擔任 GDG NUK 的leader ；同時也是 nuva 校園大使，當過 AI 大型講座工人。希望能在這裡認識更多對技術與產品落地有興趣的朋友，一起交流學習！",
+    "avatar": "../assets/staff/member-15.jpg"
+  },
+  {
+    "id": "member-16",
+    "name": "Fearnot",
+    "group": "議程組 - Session",
+    "bio": "嗨我是 Fearnot，長期貢獻於資訊相關社群如 SITCON 、g0v Summit、SCIST 等，目前在 NCU GDG 擔任 coreteam 的技術組成員！",
+    "avatar": "../assets/staff/member-16.png"
+  },
+  {
+    "id": "member-17",
+    "name": "Teng",
+    "group": "場務組",
+    "bio": "",
+    "avatar": ""
+  },
+  {
+    "id": "member-18",
+    "name": "Tofu",
+    "group": "議程組 - Session",
+    "bio": "嗨囉 我是豆腐！\n一個可憐的116會考生，但其實我想挑戰用特選上竹北實驗\n\n平常主要使用Python開發Discord Bot",
+    "avatar": "../assets/staff/member-18.webp"
+  },
+  {
+    "id": "member-19",
+    "name": "Shawn",
+    "group": "場務組",
+    "bio": "GDGoC NCU 技術組長。現致力於學習網路系統管理、後端開發等技術。",
+    "avatar": ""
+  },
+  {
+    "id": "member-20",
+    "name": "4yü",
+    "group": "議程組 - Session",
+    "bio": "",
+    "avatar": ""
+  },
+  {
+    "id": "member-21",
+    "name": "Adrian",
+    "group": "場務支援",
+    "bio": "GDGoC NCU Lead",
+    "avatar": ""
+  },
+  {
+    "id": "member-22",
+    "name": "sangege",
+    "group": "議程組 - Session",
+    "bio": "",
+    "avatar": "../assets/staff/member-22.png"
+  },
+  {
+    "id": "member-23",
+    "name": "小冰",
+    "group": "議程組 - Session",
+    "bio": "我是小冰 ouob",
+    "avatar": "../assets/staff/member-23.jpg"
+  },
+  {
+    "id": "member-24",
+    "name": "ゆゆ",
+    "group": "場務組",
+    "bio": "GDGoC NCU 副社長",
+    "avatar": ""
+  },
+  {
+    "id": "member-25",
+    "name": "Bruce Lee 李小胖",
+    "group": "總召組",
+    "bio": "Bruce Lee 李冠緯，哈拉設計創辦人，擁有超過 13 年網站開發與自由接案經驗，熱愛技術實作與社群交流。\n\n擔任 GDG Taipei Organizer、Laravel 小聚主辦及 Chatbot.tw 台北小聚主辦，並參與 WordPress Taipei Meetup、WordCamp Taiwan／Asia 等社群活動與組織工作。\n\n關注 Google 技術、AI 應用與自動化工作流程，喜歡分享實作心得，探索新工具如何解決日常開發問題。希望透過社群與志工參與，串連不同背景的開發者與建構者，讓更多人一起學習，把點子做成真正能用的成果。",
+    "avatar": "",
+    "role": "副召",
+    "groupRole": "Session 組長"
+  },
+  {
+    "id": "member-26",
+    "name": "₥ia",
+    "group": "議程組 - Session",
+    "bio": "在傳藝中心表演手寫 app 的男子宿舍舍監",
+    "avatar": ""
+  },
+  {
+    "id": "member-27",
+    "name": "Simteng",
+    "group": "總召組",
+    "bio": "Karamome 的開發者。\nkaramome 是台語歌曲跟唱網站，目前收錄超過 13000 首台語歌，每首歌的歌詞都參照教育部《臺灣台語常用詞辭典》的用字來寫，並可以對照台羅或白話文，只要點擊歌詞就可以直接跳到那句的時間。",
+    "avatar": "../assets/staff/member-27.jpg"
+  },
+  {
+    "id": "member-28",
+    "name": "晶晶",
+    "group": "場務組",
+    "bio": "中大資管系大二",
+    "avatar": "../assets/staff/member-28.jpg"
+  },
+  {
+    "id": "member-29",
+    "name": "yoyo",
+    "group": "場務支援",
+    "bio": "哈嘍👋我叫yoyo，平時對資訊相關技術跟發展很有興趣，自己也有一些想透過程式實踐的 side project，歡迎彼此交流學習！",
+    "avatar": "../assets/staff/member-29.png"
+  },
+  {
+    "id": "member-30",
+    "name": "信鴿",
+    "group": "場務支援",
+    "bio": "來自澎湖的信鴿douob",
+    "avatar": "../assets/staff/member-30.jpg"
+  },
+  {
+    "id": "member-31",
+    "name": "Michelle",
+    "group": "場務支援",
+    "bio": "Hi everyone, I'm Michelle!",
+    "avatar": "../assets/staff/member-31.jpg"
+  },
+  {
+    "id": "member-32",
+    "name": "yijiun",
+    "group": "場務支援",
+    "bio": "GDG NTUST Lead\n臺科資工系學會長\n臺科資安社財務長\n曾任職軟體公司擔任軟體開發工程師 19 個月",
+    "avatar": "../assets/staff/member-32.jpg"
+  },
+  {
+    "id": "member-33",
+    "name": "碩Ricky",
+    "group": "場務支援",
+    "bio": "我是高雄大學的GDG Lead 目前就讀電機系大二，這次特別從高雄北上來台北的DevFest 實際體驗千人級開發者活動的幕後協作與跨團隊溝通，能學習和培養系統化空間調度、高壓下的應變能力以及危機處理、跨組溝通協作的能力，讓我對這次擔任場務組志工非常期待！",
+    "avatar": ""
+  },
+  {
+    "id": "member-34",
+    "name": "Eric",
+    "group": "議程組 - Session",
+    "bio": "嗨，我是 Eric，一個喜歡動手做工具的全端工程師，也愛研究 AI 工具怎麼真正用進工作裡。\n熱愛參與社群活動，黑客松、研討會、社群聚會都看得到我。",
+    "avatar": "../assets/staff/member-34.jpg"
+  },
+  {
+    "id": "member-35",
+    "name": "shao",
+    "group": "議程組 - Workshop",
+    "bio": "shao, 後端工程師。喜歡在各種社群穿梭。",
+    "avatar": "../assets/staff/member-35.webp"
+  },
+  {
+    "id": "member-36",
+    "name": "Guanwen",
+    "group": "場務組",
+    "bio": "GDGoC NTUB Lead (2025-2026)",
+    "avatar": "../assets/staff/member-36.jpg"
+  },
+  {
+    "id": "member-37",
+    "name": "Irene",
+    "group": "議程組 - Session",
+    "bio": "目前就讀臺北商業大學 AI 所碩二， I(E)SFP 牡羊座，喜歡獨處也喜歡和朋友出去玩！平常的興趣是追星、烘焙、玩桌遊、四處走走，以及探索好吃的店和漂亮、有趣的展覽。喜歡接觸新鮮事物、解鎖不同的生活體驗，希望在努力學習與成長的同時，也能好好享受生活 ✨",
+    "avatar": "../assets/staff/member-37.jpg"
+  },
+  {
+    "id": "member-38",
+    "name": "Denny",
+    "group": "總召組",
+    "bio": "",
+    "avatar": ""
+  },
+  {
+    "id": "member-39",
+    "name": "蔡依恬",
+    "group": "議程組 - Session",
+    "bio": "Hi～我是蔡依恬，目前就讀北商大資管系，也是北商 GDG 校園社群的 Lead！平常喜歡參加各種活動、認識新朋友，對科技和新鮮事物都滿有興趣的。喜歡嘗試不同的事情，也非常喜歡貓貓，歡迎來找我聊天！",
+    "avatar": ""
+  },
+  {
+    "id": "member-40",
+    "name": "Gobby",
+    "group": "議程組 - Workshop",
+    "bio": "Hi",
+    "avatar": ""
+  },
+  {
+    "id": "member-41",
+    "name": "Harrison",
+    "group": "議程組 - Session",
+    "bio": "2024 - 2026 GDG On Campus FCU Lead。因受饋於社群，曾在 SITCON 2024 擔任講者、SITSON 2026 設計團隊和歷年 DevFest 的志工，成為推動社群文化的一份子。\n\n現就讀精準健康學位學程，期待和生醫或資訊有興趣的朋友一起交流！",
+    "avatar": ""
+  },
+  {
+    "id": "member-42",
+    "name": "Michael Ho",
+    "group": "議程組 - Workshop",
+    "bio": "Hi 我是 Michael Ho",
+    "avatar": "../assets/staff/member-42.jpg"
+  },
+  {
+    "id": "member-43",
+    "name": "Ahdaa／阿達",
+    "group": "總召組",
+    "bio": "打雜",
+    "avatar": ""
+  },
+  {
+    "id": "member-44",
+    "name": "Ruby",
+    "group": "公關組",
+    "bio": "GDG Taipei & DevFest Taipei 2026 PR Team",
+    "avatar": "",
+    "groupRole": "公關組長"
+  },
+  {
+    "id": "member-45",
+    "name": "Elodie 鯉魚",
+    "group": "總召組",
+    "bio": "Eyyyyy！我是鯉魚 Elodie 🐟\n\n曾擔任 NTUB GDG on Campus Lead，目前就讀國立臺灣師範大學永續所。研究興趣聚焦於人工智慧、永續發展與教育的跨領域應用，特別關注生成式 AI 素養、科技倫理及 AI 與永續的關聯。\n\n很開心能再次以科技社群夥伴的身分參與 GDG DevFest Taipei 2026 的籌備工作，和大家一起打造一場有趣又充滿交流的科技盛會！\n\n期待認識來自不同專業背景的開發者們，一起交流、分享新知，探索人工智慧與新興科技的更多可能性。也希望今年的 DevFest 順利圓滿，大家玩得開心！⚡️",
+    "avatar": "../assets/staff/member-45.png"
+  },
+  {
+    "id": "member-46",
+    "name": "zyzy",
+    "group": "議程組 - Session",
+    "bio": "GDGoC | NTUST\n喜歡讓技術變得更好玩",
+    "avatar": "../assets/staff/member-46.jpg"
+  },
+  {
+    "id": "member-47",
+    "name": "consleq",
+    "group": "議程組 - Session",
+    "bio": "目前資工大二，第一次參加DevFest這種類型的活動，對Roblox遊戲開發有興趣和經驗，懂的東西很少，希望能在這次活動學到東西！",
+    "avatar": ""
+  },
+  {
+    "id": "member-fngi",
+    "name": "Fngi",
+    "role": "總召",
+    "group": "總召組",
+    "bio": "",
+    "avatar": ""
+  },
+  {
+    "id": "member-kevin",
+    "name": "Kevin",
+    "role": "",
+    "group": "總召組",
+    "bio": "",
+    "avatar": ""
+  }
+]

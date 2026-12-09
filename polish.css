@@ -289,3 +289,188 @@ body:has(dialog[open]){overflow:hidden}
 
 button:disabled{cursor:default;opacity:.55}
 @media(prefers-reduced-motion:reduce){.button:hover{transform:none;box-shadow:none}}
+
+/* The additional team page stays reachable without crowding compact desktop navigation. */
+@media(min-width:901px) and (max-width:1100px){header{gap:16px}header nav{gap:10px}header nav a{font-size:12px}.button.small{padding-inline:14px;gap:12px}}
+
+/* Carry the team page's tactile DevFest stickers into a few homepage accents. */
+.home-page{--badge-blue:#e1ecff;--badge-green:#d9f2d3;--badge-yellow:#ffedb7;--badge-red:#fbe0dc}
+.home-page .sticker-wall{background-color:var(--badge-blue);border:1.5px solid var(--ink);border-radius:12px;box-shadow:4px 5px 0 var(--ink)}
+.home-page .sticker-wall.is-gravity{background-color:var(--badge-green)}
+.home-page .location{background:var(--badge-yellow);box-shadow:2px 3px 0 var(--ink);transform:rotate(-2deg)}
+.home-page .announce{display:inline-flex;align-items:center;gap:10px;background:var(--badge-green);border:1px solid var(--ink);border-radius:5px;padding:6px 12px;max-width:100%;font-size:12px}
+.home-page .announce .dot{flex-shrink:0;margin:0}
+.home-page .button{box-shadow:2px 3px 0 var(--ink)}
+.home-page .button:active{transform:translate(2px,3px);box-shadow:none}
+.home-page .gravity,.home-page .shuffle{background:#fff;box-shadow:1px 2px 0 var(--ink);transition:transform var(--motion-fast) ease,box-shadow var(--motion-fast) ease}
+.home-page .gravity:active,.home-page .shuffle:active{transform:translate(1px,2px);box-shadow:none}
+.home-page .track-tabs{border-bottom:0;gap:12px;padding:3px 3px 8px}
+.home-page .track-tabs button{border:1px solid var(--ink);border-radius:7px;background:var(--badge-blue);box-shadow:2px 3px 0 var(--ink);transition:transform var(--motion-fast) var(--ease-out),box-shadow var(--motion-fast) ease,background-color var(--motion-fast) ease}
+.home-page .track-tabs button:nth-child(2){background:var(--badge-green)}
+.home-page .track-tabs button:nth-child(3){background:var(--badge-yellow)}
+.home-page .track-tabs button:nth-child(4){background:var(--badge-red)}
+.home-page .track-tabs button.active{box-shadow:inset 0 -3px 0 var(--ink),2px 3px 0 var(--ink);font-weight:600}
+.home-page .track-feature{border-radius:10px;box-shadow:4px 5px 0 var(--ink);overflow:hidden}
+.home-page .social-grid{gap:14px}
+.home-page .social-grid a{border:1px solid var(--ink);border-radius:7px;padding:15px 18px;box-shadow:2px 3px 0 var(--ink);background:var(--badge-blue);transition:transform var(--motion-fast) var(--ease-out),box-shadow var(--motion-fast) ease}
+.home-page .social-grid a:nth-child(4n+2){background:var(--badge-yellow)}
+.home-page .social-grid a:nth-child(4n+3){background:var(--badge-red)}
+.home-page .social-grid a:nth-child(4n){background:var(--badge-green)}
+@media(hover:hover){.home-page .button:hover{transform:translate(-1px,-2px);box-shadow:4px 5px 0 var(--ink)}.home-page .track-tabs button:hover,.home-page .social-grid a:hover{color:var(--ink);transform:translateY(-3px) rotate(-1deg);box-shadow:3px 5px 0 var(--ink)}}
+@media(max-width:650px){.home-page .sticker-wall{box-shadow:3px 4px 0 var(--ink)}.home-page .announce{font-size:11px;padding:6px 9px}.home-page .track-tabs{gap:10px}.home-page .track-tabs button{flex-basis:calc(50% - 5px)}.home-page .social-grid{gap:12px}.home-page .social-grid a{padding:14px 12px}}
+@media(prefers-reduced-motion:reduce){.home-page .track-tabs button:hover,.home-page .social-grid a:hover,.home-page .button:hover{transform:none}}
+/* The active topic is marked by its inset rule; each tab keeps its own color. */
+.home-page .track-tabs button:nth-child(1){background:var(--badge-blue)!important}
+.home-page .track-tabs button:nth-child(2){background:var(--badge-green)!important}
+.home-page .track-tabs button:nth-child(3){background:var(--badge-yellow)!important}
+.home-page .track-tabs button:nth-child(4){background:var(--badge-red)!important}
+/* Community links alternate cool and warm colors without red. */
+.home-page .social-grid a:nth-child(6n+1){background:var(--badge-blue)}
+.home-page .social-grid a:nth-child(6n+2){background:var(--badge-yellow)}
+.home-page .social-grid a:nth-child(6n+3){background:var(--badge-green)}
+.home-page .social-grid a:nth-child(6n+4){background:var(--badge-blue)}
+.home-page .social-grid a:nth-child(6n+5){background:var(--badge-yellow)}
+.home-page .social-grid a:nth-child(6n){background:var(--badge-green)}
+
+/* Schedule and partner sections share the same printed-sticker details. */
+.home-page :is(.program,.sponsors) .section-heading{align-items:flex-end;gap:40px;margin-bottom:36px}
+.home-page :is(.program,.sponsors) .section-heading h2{font-size:clamp(36px,4vw,60px);line-height:1.22;letter-spacing:-.045em}
+.home-page :is(.program,.sponsors)>.section-label{display:inline-block;border:1px solid var(--ink);border-radius:4px;background:var(--badge-yellow);color:var(--ink);padding:6px 12px;letter-spacing:.06em;transform:rotate(-1deg)}
+.home-page .sponsors>.section-label{background:var(--badge-green);transform:rotate(1deg)}
+.home-page .program .section-heading h2::after{content:'';display:inline-block;width:42px;height:42px;margin-left:18px;background:url('assets/braces.png') center/contain no-repeat;vertical-align:middle;transform:rotate(9deg)}
+.home-page .sponsors .section-heading h2::after{content:'';display:inline-block;width:40px;height:40px;margin-left:14px;background:url('assets/starcross.png') center/contain no-repeat;vertical-align:middle;transform:rotate(-10deg)}
+.home-page .program .agenda-date{display:inline-block;padding:7px 12px;border:1px solid var(--ink);border-radius:5px;background:#fff;color:#444;font-size:13px;margin-top:20px}
+.home-page .agenda-actions{padding-bottom:20px;border-bottom:1px solid var(--ink);align-items:center}
+.home-page .agenda-view-switch{gap:12px;padding:2px 3px 4px}
+.home-page .agenda-view-switch button{padding:9px 18px;border:1px solid var(--ink);border-radius:6px;background:#fff;color:var(--ink);font-size:14px;box-shadow:2px 3px 0 var(--ink);transition:background-color var(--motion-fast) ease,transform var(--motion-fast) ease,box-shadow var(--motion-fast) ease}
+.home-page .agenda-view-switch button[aria-pressed=true]{background:var(--badge-blue);font-weight:600;box-shadow:inset 0 -2px 0 var(--ink),2px 3px 0 var(--ink)}
+.home-page .agenda-view-switch button:active{transform:translate(2px,3px);box-shadow:none}
+.home-page .agenda-filter-panel>summary{border:1px solid var(--ink);border-radius:24px;background:#fff;padding:9px 16px}
+.home-page .agenda-overview{border:1px solid var(--ink);border-radius:9px;box-shadow:3px 4px 0 var(--ink)}
+.home-page .agenda-table thead th{background:#e1ecff;border-bottom:1px solid var(--ink)}
+.home-page .agenda-table thead .agenda-table-time{background:#e1ecff}
+.home-page .agenda-list .agenda-card{border:1px solid var(--ink);border-left:3px solid #4285f4;border-radius:8px;box-shadow:2px 3px 0 #202124}
+.home-page .agenda-list .agenda-card.workshop{border-left-color:#34a853}
+.home-page .agenda-list .agenda-card.cloud{border-left-color:#f9ab00}
+.home-page .agenda-list .agenda-card.activity{border-left-color:#999}
+.home-page .sponsor-grid{gap:24px;padding:4px 4px 6px}
+.home-page .sponsor-item{border:1px solid var(--ink);border-radius:9px;box-shadow:3px 4px 0 var(--ink);transition:transform var(--motion-fast) var(--ease-out),box-shadow var(--motion-fast) ease}
+.home-page .sponsor-details{border-radius:8px}
+.home-page .sponsor-details:hover{background:#fff}
+.home-page .sponsor-details-label{border:1px solid #20212440;border-radius:20px;background:#f5f5f5;min-height:30px;padding:4px 14px;font-size:12px;color:#444}
+@media(hover:hover){.home-page .sponsor-item:has(.sponsor-details:hover){transform:translateY(-3px);box-shadow:4px 6px 0 var(--ink)}.home-page .sponsor-details:hover .sponsor-details-label{background:var(--badge-green);color:var(--ink)}}
+@media(max-width:650px){.home-page :is(.program,.sponsors) .section-heading{margin-bottom:28px}.home-page :is(.program,.sponsors) .section-heading h2{font-size:36px}.home-page .program .section-heading h2::after,.home-page .sponsors .section-heading h2::after{width:30px;height:30px;margin-left:12px}.home-page .program .agenda-date{font-size:12px;padding:6px 9px}.home-page .agenda-view-switch{gap:9px}.home-page .agenda-view-switch button{padding:9px 12px;font-size:13px}.home-page .agenda-filter-panel>summary{padding:8px 12px;font-size:13px}.home-page .sponsor-grid{gap:20px}}
+@media(prefers-reduced-motion:reduce){.home-page .sponsor-item{transition:none}.home-page .sponsor-item:has(.sponsor-details:hover){transform:none}}
+
+/* Quiet community links; restrained color lives around the partner logos. */
+.home-page .social-grid a:nth-child(n){background:var(--badge-blue)}
+.home-page .sponsor-item{position:relative;overflow:hidden;border-top:5px solid var(--partner-accent,#8cabdf)}
+.home-page .sponsor-item:nth-child(3n+1){--partner-accent:#8cabdf;--partner-paper:var(--badge-blue)}
+.home-page .sponsor-item:nth-child(3n+2){--partner-accent:#8bbd85;--partner-paper:var(--badge-green)}
+.home-page .sponsor-item:nth-child(3n){--partner-accent:#dfbc5a;--partner-paper:var(--badge-yellow)}
+.home-page .sponsor-details{padding-bottom:10px}
+.home-page .sponsor-details-label{background:var(--partner-paper);border-color:transparent;color:#303030}
+.home-page .sponsor-details:hover .sponsor-details-label{background:var(--partner-paper)}
+.home-page .sponsor-logo{height:126px}
+
+/* Timetable sessions use the same name-badge language without tilting text. */
+.home-page .agenda-table .agenda-cell{--session-paper:#edf3ff;--session-edge:#90acd5;background:var(--session-paper);border:1px solid var(--session-edge);border-left-width:3px;border-radius:7px;padding:12px 10px;width:calc(100% - 16px);height:calc(100% - 20px);margin:10px 8px;gap:12px;box-shadow:1px 2px 0 #20212420;transition:background-color var(--motion-fast) ease,border-color var(--motion-fast) ease,box-shadow var(--motion-fast) ease}
+.home-page .agenda-table .agenda-cell.workshop{--session-paper:#edf7e9;--session-edge:#8eb581}
+.home-page .agenda-table .agenda-cell.cloud{--session-paper:#fff5d8;--session-edge:#cfb365}
+.home-page .agenda-table .agenda-cell-title{font-size:14px;line-height:1.65;font-weight:600;letter-spacing:-.01em}
+.home-page .agenda-table .agenda-cell-time{align-self:flex-start;font-size:11px;line-height:1.6;color:#3c4552;border:1px solid #20212420;border-radius:4px;background:#ffffffb3;padding:3px 6px;font-variant-numeric:tabular-nums}
+.home-page .agenda-table .agenda-cell-speaker{padding-top:10px;border-top:1px solid #20212418;font-size:12px;line-height:1.65;color:#46505a}
+.home-page .agenda-table .agenda-flow-button strong{font-size:15px;font-weight:600}
+.home-page .agenda-table .agenda-flow-cell,.home-page .agenda-table .agenda-flow-row .agenda-table-time{background:#f5f5f3}
+@media(hover:hover){.home-page .agenda-table button.agenda-cell:hover{background:var(--session-paper);border-color:var(--ink);box-shadow:2px 3px 0 #20212455}.home-page .agenda-table button.agenda-cell:hover .agenda-cell-title{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}}
+.home-page .agenda-table button.agenda-cell:active{box-shadow:none}
+.home-page .agenda-table .agenda-cell:not(button):hover{background:var(--session-paper)}
+@media(prefers-reduced-motion:reduce){.home-page .agenda-table .agenda-cell{transition:none}}
+
+/* Social destinations read as a light directory rather than solid action buttons. */
+.home-page .social-grid{gap:12px 20px}
+.home-page .social-grid a:nth-child(n){position:relative;min-height:66px;padding:16px 18px 16px 24px;background:#ffffffb3;border:1px solid #20212455;border-radius:7px;box-shadow:none;color:var(--ink);font-size:15px;transform:none;overflow:hidden;transition:border-color var(--motion-fast) ease,background-color var(--motion-fast) ease}
+.home-page .social-grid a::before{content:'';position:absolute;left:0;top:19px;bottom:19px;width:4px;background:#8cabdf;border-radius:0 2px 2px 0}
+.home-page .social-grid a:nth-child(3n+2)::before{background:#8bbd85}
+.home-page .social-grid a:nth-child(3n)::before{background:#dfbc5a}
+.home-page .social-grid a span{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:28px;height:28px;border:1px solid #20212430;border-radius:50%;background:#fff;transition:transform var(--motion-fast) var(--ease-out),background-color var(--motion-fast) ease}
+@media(hover:hover){.home-page .social-grid a:nth-child(n):hover{background:#fff;border-color:var(--ink);box-shadow:none;transform:none}.home-page .social-grid a:hover span{background:var(--badge-blue);transform:translate(2px,-2px)}}
+.home-page .social-grid a:active{background:var(--badge-blue)}
+@media(max-width:650px){.home-page .social-grid{gap:10px 12px}.home-page .social-grid a:nth-child(n){padding:14px 12px 14px 18px;font-size:14px;min-height:62px}.home-page .social-grid a span{width:24px;height:24px}}
+@media(prefers-reduced-motion:reduce){.home-page .social-grid a,.home-page .social-grid a span{transition:none}.home-page .social-grid a:hover span{transform:none}}
+
+/* Solid gray expand controls stay recognizable on every section color. */
+.home-page :is(.questions,.travel-options,.floorplans) summary,.home-page .conduct>summary{min-height:52px}
+.home-page :is(.questions,.travel-options,.floorplans) summary>span,.home-page .conduct>summary>span{position:relative;display:inline-flex;flex:0 0 36px;align-items:center;justify-content:center;width:36px;height:36px;border:1px solid #555;border-radius:50%;background:#dedede;color:#202124;font-size:0;box-shadow:1px 2px 0 #555;transform:none;transition:background-color var(--motion-fast) ease,box-shadow var(--motion-fast) ease}
+.home-page :is(.questions,.travel-options,.floorplans) summary>span::before,.home-page .conduct>summary>span::before,.home-page :is(.questions,.travel-options,.floorplans) summary>span::after,.home-page .conduct>summary>span::after{content:'';position:absolute;width:14px;height:2px;border-radius:1px;background:#202124;transform:none}
+.home-page :is(.questions,.travel-options,.floorplans) summary>span::after,.home-page .conduct>summary>span::after{transform:rotate(90deg);transition:transform var(--motion-fast) ease}
+.home-page :is(.questions,.travel-options,.floorplans) details[open]>summary>span::after,.home-page .conduct[open]>summary>span::after{transform:rotate(0)}
+.home-page :is(.questions,.travel-options,.floorplans) details[open]>summary>span,.home-page .conduct[open]>summary>span{background:#c9c9c9;box-shadow:none;transform:none}
+.home-page .agenda-filter-panel>summary{background:#dedede;border-color:#555;color:#202124;box-shadow:1px 2px 0 #555;gap:12px}
+.home-page .agenda-filter-panel>summary::after{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:24px;font-family:Arial,sans-serif;font-size:24px;line-height:1;color:#202124}
+.home-page .agenda-filter-panel[open]>summary{background:#c9c9c9;box-shadow:none}
+@media(hover:hover){.home-page :is(.questions,.travel-options,.floorplans) summary:hover>span,.home-page .conduct>summary:hover>span,.home-page .agenda-filter-panel>summary:hover{background:#c9c9c9}}
+@media(prefers-reduced-motion:reduce){.home-page summary>span,.home-page summary>span::after{transition:none}}
+
+/* White expand controls keep the strong outline without the gray fill. */
+.home-page :is(.questions,.travel-options,.floorplans) summary>span,
+.home-page .conduct>summary>span,
+.home-page :is(.questions,.travel-options,.floorplans) details[open]>summary>span,
+.home-page .conduct[open]>summary>span,
+.home-page .agenda-filter-panel>summary,
+.home-page .agenda-filter-panel[open]>summary{background:#fff}
+@media(hover:hover){.home-page :is(.questions,.travel-options,.floorplans) summary:hover>span,.home-page .conduct>summary:hover>span,.home-page .agenda-filter-panel>summary:hover{background:#fff}}
+
+.home-page .social-grid a:nth-child(n){background:#fff}
+
+/* Shared component finish: controls, surfaces, and readable text links. */
+:root{--control-shadow:2px 3px 0 var(--ink);--surface-shadow:3px 4px 0 var(--ink);--control-hover-shadow:3px 5px 0 var(--ink)}
+:is(.home-page,.staff-page) :is(.button,.menu,.track-autoplay,.gallery-pause,.gravity,.shuffle,.agenda-dialog-close,.sponsor-dialog-close,.staff-dialog-close,.staff-remix){border-color:var(--ink);box-shadow:var(--control-shadow);transition:transform var(--motion-fast) var(--ease-out),box-shadow var(--motion-fast) var(--ease-out),background-color var(--motion-fast) ease}
+:is(.home-page,.staff-page) :is(.menu,.track-autoplay,.gallery-pause,.gravity,.shuffle,.agenda-dialog-close,.sponsor-dialog-close,.staff-dialog-close,.staff-remix){background:#fff}
+.home-page .social-grid a:nth-child(n){background:#fff;border-color:var(--ink);box-shadow:var(--control-shadow);transition:transform var(--motion-fast) var(--ease-out),box-shadow var(--motion-fast) var(--ease-out)}
+.home-page :is(.questions,.travel-options,.floorplans) summary>span,.home-page .conduct>summary>span,.home-page .agenda-filter-panel>summary{border-color:var(--ink);box-shadow:var(--control-shadow);background:#fff}
+.home-page :is(.questions,.travel-options,.floorplans) details[open]>summary>span,.home-page .conduct[open]>summary>span,.home-page .agenda-filter-panel[open]>summary{background:#fff;box-shadow:var(--control-shadow)}
+.home-page :is(.sticker-wall,.track-feature,.agenda-overview,.sponsor-item),.staff-page .staff-card{box-shadow:var(--surface-shadow)}
+:is(.home-page,.staff-page) :is(.agenda-dialog,.sponsor-dialog,.staff-dialog){border:1px solid var(--ink);border-radius:10px;background:#fff;box-shadow:var(--surface-shadow)}
+.home-page .agenda-filter-panel .agenda-toolbar{border-color:var(--ink);box-shadow:var(--surface-shadow)}
+.home-page .agenda-filter-panel .agenda-tabs button{border-color:var(--ink);box-shadow:var(--control-shadow)}
+@media(hover:hover){
+ :is(.home-page,.staff-page) :is(.button,.menu,.track-autoplay,.gallery-pause,.gravity,.shuffle,.agenda-dialog-close,.sponsor-dialog-close,.staff-dialog-close,.staff-remix):hover,.home-page .social-grid a:nth-child(n):hover{transform:translateY(-2px);box-shadow:var(--control-hover-shadow)}
+ .home-page .social-grid a:nth-child(n):hover{background:#fff}
+}
+:is(.home-page,.staff-page) :is(.button,.menu,.track-autoplay,.gallery-pause,.gravity,.shuffle,.agenda-dialog-close,.sponsor-dialog-close,.staff-dialog-close,.staff-remix):active,.home-page .social-grid a:nth-child(n):active{transform:translate(2px,3px);box-shadow:none}
+.home-page :is(.questions,.travel-options,.floorplans) summary:active>span,.home-page .conduct>summary:active>span{transform:translate(2px,3px);box-shadow:none}
+@media(prefers-reduced-motion:reduce){:is(.home-page,.staff-page) :is(.button,.menu,.track-autoplay,.gallery-pause,.gravity,.shuffle,.agenda-dialog-close,.sponsor-dialog-close,.staff-dialog-close,.staff-remix),.home-page .social-grid a:nth-child(n){transition:none}.home-page .social-grid a:nth-child(n):hover{transform:none}}
+
+/* Social buttons align their labels centrally, with a clear circular arrow. */
+.home-page .social-grid a:nth-child(n){justify-content:center;text-align:center;padding:16px 48px;border:1.5px solid var(--ink);border-radius:8px;font-weight:500}
+.home-page .social-grid a::before{content:none}
+.home-page .social-grid a span{position:absolute;right:14px;top:50%;width:30px;height:30px;margin-top:-15px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);font-size:18px;line-height:1;transform:none}
+@media(hover:hover){.home-page .social-grid a:hover span{transform:translate(1px,-1px);background:#fff}}
+@media(max-width:650px){.home-page .social-grid a:nth-child(n){padding:14px 40px;min-height:62px;font-size:13px}.home-page .social-grid a span{right:9px;width:26px;height:26px;margin-top:-13px;font-size:17px}}
+@media(max-width:480px){.home-page .social-grid{grid-template-columns:1fr}.home-page .social-grid a:nth-child(n){min-height:60px;padding-inline:44px;font-size:14px;white-space:nowrap}.home-page .social-grid a span{right:16px}}
+
+/* Center the text box and keep only a restrained pastel edge accent. */
+.home-page .social-grid a:nth-child(n){display:flex;align-items:center;justify-content:center;text-align:center;min-height:68px;font-size:16px;line-height:1.4;padding:18px 48px}
+.home-page .social-grid a::before{content:'';position:absolute;left:0;top:50%;bottom:auto;transform:translateY(-50%);height:22px;width:3px;border-radius:0 2px 2px 0;background:#b6cbed}
+.home-page .social-grid a:nth-child(3n+2)::before{background:#b9d7b2}
+.home-page .social-grid a:nth-child(3n)::before{background:#ead69b}
+@media(max-width:650px){.home-page .social-grid a:nth-child(n){font-size:15px;min-height:66px;padding:17px 42px}}
+@media(max-width:480px){.home-page .social-grid a:nth-child(n){font-size:16px;min-height:66px;padding:17px 44px}}
+
+.home-page .social-grid a:nth-child(n){justify-content:flex-start;text-align:left;padding-left:26px;padding-right:52px}
+.home-page .social-grid a::before{width:6px;height:26px;border-radius:0 3px 3px 0}
+@media(max-width:650px){.home-page .social-grid a:nth-child(n){padding-left:24px;padding-right:48px}}
+
+/* Partner accents include all four brand colors; logos keep their white field. */
+.home-page .sponsor-item:nth-child(4n+1){--partner-accent:#8cabdf;--partner-paper:var(--badge-blue)}
+.home-page .sponsor-item:nth-child(4n+2){--partner-accent:#d9948d;--partner-paper:var(--badge-red)}
+.home-page .sponsor-item:nth-child(4n+3){--partner-accent:#dfbc5a;--partner-paper:var(--badge-yellow)}
+.home-page .sponsor-item:nth-child(4n){--partner-accent:#8bbd85;--partner-paper:var(--badge-green)}
+
+/* Action labels share one weight across both pages. */
+:is(.home-page,.staff-page) :is(button,.button,summary,.social-grid a){font-weight:600}
+:is(.home-page,.staff-page) :is(.track-tabs button,.agenda-tabs button,.agenda-view-switch button,.agenda-filter-panel>summary,.agenda-dialog-close,.sponsor-dialog-close,.staff-dialog-close,.track-autoplay,.gallery-pause,.gravity,.shuffle,.staff-remix){font-weight:600}
+.home-page .social-grid a:nth-child(n),.home-page .sponsor-details-label,.home-page .agenda-open{font-weight:600}
+/* Reading text inside full-card buttons retains its own hierarchy. */
+.home-page .agenda-cell-speaker,.home-page .agenda-cell-time{font-weight:400}

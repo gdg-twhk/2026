@@ -9,8 +9,8 @@
     "language": "中文",
     "level": "Intermediate",
     "tags": "AI/ML, Career Development, Cyber Security",
-    "description": "忙了一整年，回頭卻說不出自己成長了什麼？\n\n記憶只會留下結果；紀錄留下的是當時為什麼這樣判斷。有了當時的理由，事後才能對答案，人才會變好。而現在每天跟 AI 寫 code，你糾正 AI 的那一刻，就是判斷最清楚的時候，但對話一關，它就消失了。\n\n這場 90 分鐘的\nworkshop，從「為什麼要記」開始，再到「記什麼」：記判斷，不記產出。接著解決最難的部分：紀錄散在十個地方，就讓它從你本來就在用的工具自己長出來，token 安全地存在系統金鑰庫裡。最後把判斷教回給 AI 寫成規則、測它有沒有生效，再接回你 2027 年底想說出的那件事。\n\n離開時你會帶走：一支會自己長出日誌的小程式、一條測過的 AI 規則，以及 2027 的第一條目標。",
-    "outline": "0–10｜為什麼記：忙了一年說不出成長了什麼；有紀錄，人會用四種方式變好（看得見模式、判斷可被修正、同一件事不用講兩次、知道自己有沒有變強）\n\n10–20｜記什麼：記判斷，不記產出。當下糾正 AI 的一句話 → 判斷（什麼情況、選什麼、為什麼）→ AI 照做的規則；好規則四格\n\n20–30｜怎麼不花力氣記：紀錄散在十個地方，靠的不是紀律是摩擦。每個工具一支小程式、AI 只負責整理；token 三不要三要，以及金鑰庫擋不住什麼；講者工作版實際畫面（6 個來源、0 個 token 在檔案裡）\n\n30–50｜Lab 1：長出今天的日誌。gh auth status 確認 token 在系統金鑰庫；撈今天的 commit、PR、review，AI 整理成今天一頁，挑出一條判斷；gitleaks 當 pre-commit 擋 token\n\n50–55｜休息\n\n55–75｜Lab 2：把判斷教回給 AI。把 Lab 1 挑出的判斷照四格寫成規則，開新對話前後對照測它有沒有生效；兩條矛盾規則時 AI 會怎麼選\n\n75–85｜Lab 3：變成明年的成長。站在 2027 年底回頭看，寫下最想說出的一件事和它還差什麼；每月重評：審計畫，也審教給 AI 的規則\n\n85–90｜Q&A、帶走範本\n\n講解約 30 分鐘，其餘時間動手。",
+    "description": "每天和 AI 一起工作，你留下的是成果，還是做決定的理由？那些糾正 AI、解決問題的瞬間，也能成為下一次不用從零開始的累積。\n\n這場 90 分鐘工作坊將帶你建立自己的私人知識庫與記事本，透過「記錄、AI 協作、迭代、複利」四個步驟，留下學習與判斷，將你的做法整理成 AI 能遵循的規則，再從累積的紀錄中找到下一步方向。\n\n你會帶走一套能繼續使用的記事系統、一條自己的 AI 規則，以及一句屬於你的 2027 成長方向。",
+    "outline": "• 建立私人知識庫與手機可用的記事本。\n• 運用 AI 整理紀錄，保留來源與自己的判斷。\n• 把糾正 AI 的經驗寫成規則，測試並持續調整。\n• 回顧累積的學習，規劃下一步成長方向。",
     "speakers": [
       {
         "name": "Cloudia",
@@ -21,7 +21,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": "行前準備\n\n請攜帶筆電、充電線與手機，準備可登入的個人 Google、GitHub 帳號，並事先安裝 Git 與 Antigravity。"
   },
   {
     "id": "1363597",
@@ -34,7 +35,7 @@
     "level": "Introductory and overview",
     "tags": "AI/ML",
     "description": "A look at the latest Gemini Audio models from the Google DeepMind team. We'll be looking at (and listening to) the latest capabilities in audio understanding, live translation, speech generation, real-time multimodal agents, and music generation.",
-    "outline": "A look at the latest Gemini Audio models from the Google DeepMind team. We'll be looking at (and listening to) the latest capabilities in audio understanding, live translation, speech generation, real-time multimodal agents, and music generation.",
+    "outline": "",
     "speakers": [
       {
         "name": "Thor 雷神 Schaeff",
@@ -45,7 +46,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": ""
   },
   {
     "id": "1353992",
@@ -69,7 +71,8 @@
     "photography": {
       "photo": "禁止",
       "video": "禁止"
-    }
+    },
+    "details": "本議程不只談框架機制，而是用一個真實 MVP 產品的故事，說明團隊怎麼靠 Google Gemini Antigravity 搭配 Cloud Run 與 Gemini Enterprise Agent Platform（GEAP），走過產品設計、團隊決策，到系統上線與維運的完整歷程。我們會以幾個實際案例貫穿：生成式內容管線的任務排程、避免同一筆素材被重複付費處理的快取邏輯，以及一次視覺瑕疵的根因排查與解決——全程由 Antigravity 打造的 agent 執行，部署在 Cloud Run 上，部分場景透過 GEAP 串接企業級協作與治理需求（這部分也呼應我們在校園研究專案上的實際落地經驗）。最後也會分享團隊實際運作過程中踩過的雷與心得。"
   },
   {
     "id": "1378894",
@@ -82,7 +85,7 @@
     "level": "Introductory and overview",
     "tags": "AI/ML, Firebase, Cloud, Open Source",
     "description": "A next-generation classroom assistant designed to proactively support students during computer-based tests. Built entirely on Google Cloud and Firebase, this project uses the Gemini AI model not just to detect issues, but to prevent them by providing gentle, real-time guidance to students.\nInstead of being a simple proctoring tool, the AI acts as a Proactive Proctor, a Technical Support Assistant, and a Wellness Coach, creating a more supportive and effective testing environment.\nPowered by Google Technologies\nThis project is a showcase of modern, scalable, and intelligent application development using a suite of powerful Google technologies:\n- Vertex AI: The core AI capabilities are powered by the Gemini Pro model, enabling sophisticated analysis of student activity.\nFirebase: The entire backend and application infrastructure is built on Firebase.\n- Firebase Authentication: For secure and easy user sign-in.\n- Firestore: A scalable NoSQL database for all application data.\n- Cloud Storage for Firebase: To store all student-generated media like screenshots and videos.\n- Cloud Functions for Firebase: For all serverless backend logic, from data processing to AI triggers.\n- Firebase Hosting: To deploy and host the web application globally.\n- Genkit: The AI flows are developed using Genkit, an open-source framework from Google that helps developers build, deploy, and monitor production-ready AI-powered features.\n- Google Cloud Scheduler: To run scheduled tasks for maintenance and automated class management.",
-    "outline": "A next-generation classroom assistant designed to proactively support students during computer-based tests. Built entirely on Google Cloud and Firebase, this project uses the Gemini AI model not just to detect issues, but to prevent them by providing gentle, real-time guidance to students.\nInstead of being a simple proctoring tool, the AI acts as a Proactive Proctor, a Technical Support Assistant, and a Wellness Coach, creating a more supportive and effective testing environment.\nPowered by Google Technologies\nThis project is a showcase of modern, scalable, and intelligent application development using a suite of powerful Google technologies:\n- Vertex AI: The core AI capabilities are powered by the Gemini Pro model, enabling sophisticated analysis of student activity.\nFirebase: The entire backend and application infrastructure is built on Firebase.\n- Firebase Authentication: For secure and easy user sign-in.\n- Firestore: A scalable NoSQL database for all application data.\n- Cloud Storage for Firebase: To store all student-generated media like screenshots and videos.\n- Cloud Functions for Firebase: For all serverless backend logic, from data processing to AI triggers.\n- Firebase Hosting: To deploy and host the web application globally.\n- Genkit: The AI flows are developed using Genkit, an open-source framework from Google that helps developers build, deploy, and monitor production-ready AI-powered features.\n- Google Cloud Scheduler: To run scheduled tasks for maintenance and automated class management.",
+    "outline": "",
     "speakers": [
       {
         "name": "Cyrus Wong",
@@ -93,7 +96,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": ""
   },
   {
     "id": "1374812",
@@ -117,7 +121,8 @@
     "photography": {
       "photo": "可",
       "video": "禁止"
-    }
+    },
+    "details": "【議程背景與核心價值】\n許多開發者對 AI CLI 工具的印象停留在「幫忙寫 Code 或修 Bug」，但在實際籌備一場大型技術社群活動（DevFest Kaohsiung 2026）的過程中，我嘗試將 GoogleAntigravity (Agy) CLI 與 Gemini 深度整合進所有的非單純寫扣工作流中。\n\n這場分享不是單純的功能介紹，而是真實落地的「從 0 到 1 實戰復盤」。演講將先以淺顯易懂的方式帶聽眾認識 Agy CLI 的運作與擴充架構（Skills / Rules / Plugins / MCP），接著透過四個真實完成的專案案例，展示如何讓 AI 成為解決實務痛點的工作夥伴：\n\n1. 活動官網快速建置與資料連動：透過 Agy CLI 協作開發與維護活動網站。\n2. 缺工具就自己造輪子（Google Drive Plugin）：在處理報名與歷屆活動資料時，為了讓 CLI 能直接讀取 Google Drive 上的文件與試算表，順手開發了一套整合 MCP 與環境自動檢測的 Google Drive 外掛。\n3. 訓練具備個人靈魂的社群發文 Agent：分享如何解決一般 LLM 產出文案常見的「AI 公式感」與「記憶錯亂」，透過結構化的 Rules 與寫作思維調校，讓 Agent 學會我個人的真實發文口氣與社群規範。\n4. 跨界挑戰排版印刷（高雄社群年刊）：分享如何運用 Agy CLI 整理多方社群圖文素材，並協作完成印刷級的《高雄社群年刊》PDF 製作。\n\n【聽眾預期收穫】\n- 快速掌握 Google Antigravity (Agy) CLI 的基礎操作與自訂擴充方式（Skills、Rules、Plugins）。\n- 了解當現成工具不足時，如何快速封裝屬於自己的 CLI Plugin 串接外部服務（以 Google Drive 為例）。\n- 學會如何將個人的「做事習慣與寫作思路」系統化教給 AI Agent，擺脫千篇一律的 AI 罐頭產出。\n- 獲得將 AI 工具從「寫程式助手」延伸至「專案籌備、內容產出與出版排版」全流程的實務靈感。\n\n（註：本議程分享之所有案例皆為籌備 DevFest Kaohsiung 2026 期間真實開發與產出之成果，演講細節與展示範例將依最終活動呈現進一步精煉微調。）"
   },
   {
     "id": "1360447",
@@ -141,7 +146,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": "本議程將從實際可重現的 MCP Tool Poisoning 攻擊出發，討論開源 AI Agent Framework 與 Google Cloud 原生安全能力如何互補。\n\n技術亮點\n\nGoogle Cloud Model Armor 已提供 LangChain 整合，但安全內容檢查不等於完整的工具供應鏈防護。例如，Google-managed MCP 的原生 Model Armor 整合不會自動檢查 tools/list。\n\n這場將特別展示工具發現階段的 Description Poisoning，以及為何需要額外的 MCP Manifest Integrity、工具白名單、參數檢查與應用程式授權。\n\n議程使用的安全實驗方法，延伸自講者公開的《Microsoft Foundry 的 AI Agent 攻防實戰》30 天系列。既有研究包含 MCP Tool Poisoning、Policy Enforcement Point、工具執行證據及安全回歸測試。本次將以 Gemini 與 Google Cloud 進行新的實際整合驗證，而非僅將原本的本機測試更換產品名稱。\n\nDemo 使用合成資料與受控服務，並區分模型行為、雲端安全產品結果、應用程式授權結果與工具實際副作用。攻擊是否成功以執行證據為準，不預設模型一定受到攻擊影響。\n\n希望聽眾能帶走一套可實作、可測試的 Agent Security 架構，以及 Google Cloud 各項安全服務的適用範圍與限制。\n\n目標聽眾\n\n適合具備基礎 Python、Backend、LLM 或 Cloud 開發經驗的工程師，尤其是正在使用 LangChain、LangGraph、Gemini、MCP，或計畫將 AI Agent 導入正式環境的開發者。\n\n不需要專業資安背景，但具備 API、Tool Calling 與身分權限的基本概念會更容易理解。\n\n關鍵字：LangChain、LangGraph、Gemini、MCP、Model Armor、Agent Security\n\n公開研究程式碼：\nhttps://github.com/Ko-Ko-Kirk/2026-ai-security-microsoft-foundry"
   },
   {
     "id": "1387210",
@@ -165,7 +171,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": "本議程旨在幫助開發者跨越「知道 Speculative Decoding」到「在生產環境中用好它」的技術鴻溝。\n\n在大模型落地過程中，KV Cache 傳輸與記憶體頻寬往往是最大的效能瓶頸。本議程將從工程落地與學術演進兩個維度切入：\n\n工程落地：直接展示如何在主流推論框架 vLLM 中設定與串接 Speculative Decoding，剖析 Accept Rate、Block Size 調整以及 Adaptive Verification 等超參數調校經驗。\n\n演進脈絡：系統性梳理從傳統 Small Draft Model、Medusa 多頭預測、Eagle 跨特徵預測，到最新 Dflash 塊狀並行與局域卷積混合架構的優劣比較。\n\n前沿架構（Gemma 4 MTP）：深入解析 Gemma 4 如何在輕量級（如 2B/4B）端側環境中，利用內嵌的 MTP 模組、Per-layer 投影與集群化 Logit 剪枝技術，實現近乎免費的加速效果。\n\n本議程適合具備 LLM 基本運作概念、對高效推論與 MLOps 有熱情的工程師與研究者。"
   },
   {
     "id": "1372152",
@@ -189,7 +196,8 @@
     "photography": {
       "photo": "可",
       "video": "禁止"
-    }
+    },
+    "details": "在模擬真實企業資料倉儲的 Spider 2.0 基準測試中，頂尖大模型的 Text-to-SQL 準確率從學術資料集的 91.2% 暴跌至 21.3%。原因在於傳統 RAG 採用「查詢時拼湊」，就像缺乏對企業指標改版歷史、表間 1:N 基數關係與治理等級的持久記憶。\n本議程結合 Andrej Karpathy 近期引發熱議的「三層式 LLM Wiki（raw/ → wiki/ → SCHEMA/SKILL.md）」概念與 Google Cloud 最新開源的三大專案，為台灣開發者帶來次世代資料代理（Next-Gen Data Agents）的完整生產級實踐：\n知識編譯層 ：以 Git 版控的純 Markdown + YAML Frontmatter (OKF v0.2) 建立包含 index.md、log.md、指標生命週期（status: stable | deprecated）與決定性算式驗證（Attested Computation via sql_equality.py）的企業 LLM Wiki 。\n雲端治理層（GoogleCloudPlatform/knowledge-catalog, kcmd Metadata-as-Code）：透過 kcmd pull / push 將本地 Markdown Wiki 1:1 無損同步為雲端 Knowledge Catalog 的 Entry 與 overview / okf Aspects，並能以 kcmd skills-generate 直接從語意模型自動編譯出跨 CLI/IDE 通用的 SKILL.md。\n代理執行層（GoogleCloudPlatform/data-agent-kit-plugin, DAK）：在 Antigravity IDE、VS Code、Claude Code 或 Gemini CLI 中，透過 35+ 領域 Skills 與受管 MCP Server，橫跨 BigQuery、Cloud SQL、AlloyDB 與 GCS 完成根因追查、dbt Join Fan-out 自主除錯與多模態向量檢索。"
   },
   {
     "id": "1358654",
@@ -213,7 +221,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": "本場將以決策型 AI App 的建置案例，分享如何透過 Apple Foundation Models 介面整合 Decisions API、Jev 與 Clef，處理文字與影像的分類、評分與判斷任務。我們將從需求與輸出型別的定義開始，說明決策模型與生成式模型的差異，並討論模型能力、延遲、成本與部署方式等實作取捨。\n\n透過完整 demo，展示如何將模型結果接進 App 流程，依信心程度安排自動處理、使用者確認與人工介入。同時檢視模糊輸入與判斷錯誤，說明為什麼型別化輸出仍需要品質評估，以及如何設計測試案例與調整決策門檻。\n\n雲端整合部分將以 Jev 為例，介紹如何結合 Firebase App Check 與 Cloud Functions 後端代理：由客戶端取得 App Check token，後端驗證請求並使用伺服器端保存的 API 金鑰呼叫模型。也將釐清 App Check 與使用者身分驗證、用量限制的責任範圍，分享從功能 demo 走向實際應用時需要處理的安全問題。\n\n本場適合具備基本 App 開發或 API 串接經驗、希望將 AI 分類與判斷能力整合進產品的開發者，不需要機器學習訓練背景。聽眾將帶走決策型 AI 功能的設計方法、模型整合與品質評估的實作思路，以及使用 Firebase App Check 保護雲端推論入口的架構。"
   },
   {
     "id": "1376498",
@@ -237,14 +246,15 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": "As product designers and researchers, we often face a wide gap between theoretical interface design and technical implementation. While static tools excel at visual layout, they fail to demonstrate how software responds to live user context, changing environment data, or cognitive fatigue.\n\nIn this talk, I will share the journey of building two functional research and community prototypes entirely through the lens of a designer using Google AI Studio:\n1. Helping a collaborator overcome native mobile development bottlenecks by using AI Studio to rapidly prototype application logic powered by facial structure and expression dataset outputs.\n2. Building an adaptive Chrome extension for my thesis research that monitors user telemetry and visual fatigue patterns throughout the day, using AI Studio's multimodal capabilities to dynamically adjust and optimize web layouts in real time.\n\nWe will explore how to structure prompts, handle multi-source inputs (design systems, telemetry states, and data outputs), and bridge the gap between human-centered design and technical execution. Attendees will walk away with a clear framework on how to use AI Studio as a core prototyping engine to test intelligent, responsive, and accessible product ideas."
   },
   {
     "id": "1376434",
     "title": "MCP 與 Skills 成了新的投毒管道，你的Gemini Agent剛剛裝了什麼？",
     "type": "session",
-    "start": "12:00",
-    "end": "12:40",
+    "start": "11:10",
+    "end": "11:50",
     "room": "博雅 302",
     "language": "中文",
     "level": "Intermediate",
@@ -266,7 +276,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": "核心主張：2026 年的 AI 助手不只是在寫程式，它也會在開發者電腦上自動安裝、設定、連線與執行。攻擊者因此不必打你的程式，只要讓助手「讀到」或「裝到」不該信任的東西。公開報告已涵蓋專案設定檔造成的指令執行與金鑰外洩、MCP 與 Skills 的投毒、套件夾帶針對助手設定檔的內容，以及移除拒答的改版模型權重。\n\n與其他場次的差異：這場講「開發環境」（dev-time）的供應鏈，不是「上線後 Agent」（runtime）的權限與注入，也不重複 Gemma 4 思考鏈洩密。\n\nGemini／Gemma 內容：助手以 Antigravity 與 Gemini 為例；模型權重段以本機 Gemma 4 為例（官方來源、雜湊驗證、改版權重的使用政策）。\n\n現場 demo 與誠實框架：專案與 payload 全部為合成、無害（只印出標記字串，不連外、不讀憑證）。公開事件一律標明來源與日期；不宣稱 Gemini 或 Antigravity 比其他助手不安全。若助手在現場沒有照做，我會如實呈現，重點放在如何偵測與擋下。\n\n聽眾帶走：一份開發環境加固清單，加上開源的小型檢查腳本（掃描助手設定檔的隱形字元與可疑 hooks／MCP 設定、比對模型檔雜湊）。不需要資安背景。\n\n備援：demo 皆有預錄，現場網路或 API 異常時直接切換。"
   },
   {
     "id": "1380307",
@@ -290,7 +301,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": "The primary focus of this session is a quantitative comparison of Gemma performance across different GPUs using agentperf. The goal is to give attendees an accessible, evidence-based view of how the tested GPU configurations perform when running Gemma.\n\nThe benchmark presentation will document the hardware, model versions, inference software, and relevant test settings. Differences in configuration will be explained alongside the results so attendees can understand the scope and limitations of each comparison.\n\nThe session will conclude with a separate application demonstration using the Prestige N16 Flip and Nano Pen. This demonstration illustrates a practical interaction with Gemma; it is not part of the GPU benchmark methodology.\n\nThe planned demo scenarios include:\n• Circling part of an image and asking questions about the selected content.\n• Selecting a section of a flowchart and requesting an explanation of its steps.\n• Generating follow-up questions based on the selected content.\n\nThe two parts serve distinct purposes: the benchmarks help attendees understand GPU performance, while the closing demo shows an example of what they can build with Gemma."
   },
   {
     "id": "1375930",
@@ -314,7 +326,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": "本議程從真實產品經驗出發，分享如何結合 Widgetbook 打造並落地 AI 驅動的 Flutter UI 品質驗收流程，聚焦架構與工程工作流程。\n\n內容涵蓋 Widgetbook 在整體流程中的角色、如何將 UI 品質驗收納入 AI 輔助開發流程、如何組織驗收結果，以及如何讓結果成為下一輪修正的依據。除了介紹做法，也會說明真實產品導入時遇到的限制、需要人工判斷的環節與工程取捨。\n\n預期收穫：\n1. 理解 Widgetbook 與 Flutter UI 品質驗收的架構及元件分工。\n2. 掌握 AI 輔助開發、驗收、回饋、修正的流程設計。\n3. 能評估自身專案的導入條件與限制。\n\n最後安排 4 分鐘 Demo 展示流程，並保留 5 分鐘 Q&A。"
   },
   {
     "id": "1375491",
@@ -338,7 +351,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": "【議程動機】\nAI coding CLI（如 Antigravity CLI）是近一年開發者最常接觸的 agent 形態，但多數人只停留在「使用」，對背後的 agent harness 如何運作——loop 怎麼轉、工具怎麼被選擇、外部能力如何接入——仍是黑盒子。本工作坊透過親手打造一個 CLI，把這些概念拆成可動手驗證的小步驟，讓參與者從「會用 agent」走到「看懂並能打造 agent」。\n\n【為什麼選 ADK Go】\nADK Go 是 Google 官方的開源 Go 版 Agent Development Kit，內建 console launcher、MCP toolset、Skills 與 workflow agents，正好對應 agent harness 的核心元件。Go 的單一執行檔與跨平台特性，也讓它很適合用來做 CLI 工具。本議程與本屆 DevFest 的 Go（AI integration into Go services）及 AI/ML（Agent Developer Kit）主題直接相關。\n\n【講者背景】\n講者目前於鈦坦科技擔任 Technical Manager，專注探索 AI 應用的落地，以及落地所需的 DevOps 架構。本工作坊的內容來自實際打造個人 AI CLI 的過程。\n\n【工作坊設計】\n- 共四個漸進式 Lab：Agent Loop 與 Tool Calling → MCP → Skills → Orchestration 入門\n- 每個 Lab 都有對應的 git branch 作為檢查點，跟不上的參與者可直接切換分支，確保每個人都能完成可運作的成品\n- 講者將在現場帶著寫 code，每段 Lab 都會先講概念再實作\n\n【會前準備】\n- 筆電，事先安裝 Go\n- 活動前一週公開範例 repo 與環境檢查說明，現場 setup 時間僅用於確認與排除問題\n\n【參與者收穫】\n- 理解 agent harness 的組成：loop、tools、MCP、skills、orchestration\n- 一個可實際使用、可持續擴充的個人 AI CLI 原始碼\n- 判斷何時該用 tool、MCP 或 skill 的實務經驗"
   },
   {
     "id": "1372871",
@@ -362,7 +376,8 @@
     "photography": {
       "photo": "可",
       "video": "禁止"
-    }
+    },
+    "details": "1. 課程特色與差異化：\n有別於一般單純用對話框生成罐頭網頁的教學，本工作坊結合講者「16 年 UX 策略經驗」與「Google Antigravity 的 AGENTS.md 規則驅動工作流」，帶學員用自己的真實履歷，在 90 分鐘內完成敏感個資自動遮蔽、職涯亮點提煉，並打造出具備深淺色模式、多視角內容切換與互動問答卡的高質感個人網站。\n\n2. 展場網路容錯與「零掉隊」控場設計：\n- 免安裝套件（Zero-Build）：全面採用純 HTML / CSS / JS 原生架構，免跑 `npm install`，不受展場 Wi-Fi 頻寬影響，打開瀏覽器即可即時預覽。\n- 雙軌備援機制：學員除了能體驗從空資料夾「一鍵生成規範與網站架構」的完整流程外，講者亦預先準備好每個階段的 Checkpoint 備援包與範例履歷，確保不同背景與進度的學員在 90 分鐘內都能 100% 產出成品。\n\n3. 講者實戰與控場經驗：\n講者為現任 Women Techmakers (WTM) Taipei Ambassador，擁有 16+ 年 UX 策略底蘊，自 2020 年起累計主辦 112 場社群活動（串聯 1,100+ 位講者）、26 場公開演講與 240 小時導師輔導經驗，熟悉開發者與跨域人才的履歷痛點，並具備豐富的實體活動控場能力。"
   },
   {
     "id": "1371524",
@@ -386,7 +401,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": "AI Agent正在改變世界，但是很多人因為在Context Engineering時，因為選用的處理方式不正確(e.g. RAG)，讓許多AI Agent的使用停滯不前，這是我認為一個很嚴重的問題，特別在企業裡常見的Unstructured Data (Dark Data)，\n2026年我協助了台灣銀行客戶，打造了他們的Knowledge Management平台，把原本30%不到的正確率，一口氣提升到95~100%, 甚至因為現在他們對於AI Agent的信任，還可以找出原始資料被錯置的問題，這個經驗，希望可以通過我的分享，推動AI Agent在企業端的使用。"
   },
   {
     "id": "1349853",
@@ -410,31 +426,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
-  },
-  {
-    "id": "1376495",
-    "title": "When AI Tests the Wrong Requirement",
-    "type": "session",
-    "start": "13:40",
-    "end": "14:20",
-    "room": "博雅 103",
-    "language": "English",
-    "level": "Intermediate",
-    "tags": "Web, AI/ML, Open Source",
-    "description": "Every test is green. The feature still breaks the promise you made to users.\n\nHere's how that happens with AI coding assistants: a requirement says \"one registration per attendee,\" but the agent implements \"one registration per email address.\" It writes tests around that interpretation, and everything passes. The code and tests agree. The product requirement doesn't.\n\nIn this code-first session, I'll use Gemini CLI with a small TypeScript registration app to show how to catch that gap. We'll uncover the hidden assumption, turn it into a question a developer can actually answer, test the boundary case the agent missed, and verify a fix against the original failure.\n\nThe workflow draws on Finding Unknowns, an open-source collection of coding-agent skills I've been building to clarify requirements, challenge assumptions and find test blind spots.\n\nRather than asking an agent to \"double-check its work,\" you'll learn a repeatable verification loop that fits normal development and code review. You'll leave with practical ways to tell whether AI-generated code actually satisfies the requirement or merely satisfies its own tests.",
-    "outline": "0–5 min | The green-test trap\n\nIntroduce a registration feature with an ambiguous business rule. Explain how a coding agent can generate internally consistent code and tests around the wrong interpretation.\n\n5–13 min | Reproduce the problem with Gemini CLI\n\nWalk through a small TypeScript application. Ask the coding agent to implement the requirement and inspect the resulting implementation, tests and assumptions. Establish the initial passing baseline.\n\n13–22 min | Make the hidden assumption visible\n\nIntroduce the Finding Unknowns workflow. Use interview-me to identify missing requirements, assumption-test to formulate a falsifiable check, and test-blindspots to investigate a boundary case that passing tests missed.\n\n22–31 min | Prove the correction\n\nClarify the intended business rule. Create a focused regression case, demonstrate its failure against the original behavior, then verify the corrected implementation. Show how to preserve evidence in a pull request.\n\n31–35 min | Make the workflow reusable\n\nDiscuss skill installation, review checkpoints, CI integration, and why an agent's own confidence is not independent evidence.\n\n35–40 min | Q&A\n\nDiscuss when to ask a human for clarification, which assumptions merit experiments, and when the evidence remains inconclusive.",
-    "speakers": [
-      {
-        "name": "Shilpa Mitra",
-        "tagline": "Co-founder & CEO, FlowStacks | Building infrastructure and developer tools for AI agents",
-        "bio": "Shilpa Mitra is the co-founder and CEO of FlowStacks, where she works on AI-agent reliability, verification, and developer tooling. She has more than 15 years of software development experience and over eight years of experience building AI-based systems. She previously co-founded ShufflUp, a VC-funded Estonian AI trading startup. Her current work focuses on verification methods for agentic software, including open-source approaches to finding hidden assumptions and gaps in AI-generated tests. She also contributes to the AI research community as a reviewer focused on agents, evaluation, and reliability."
-      }
-    ],
-    "photography": {
-      "photo": "可",
-      "video": "可"
-    }
+    },
+    "details": "雖然工程師本身並非音樂創作者，但往往也會有遊戲開發、在應用程式中使用音樂的需求。\n目前的黑盒的 AI 音樂生成並不符合許多需要音樂的現實場景，最大的問題來自每次生成的檔案之間並沒有連貫的關係，但以遊戲來說，我們就往往使用旋律代表角色，讓同一段旋律不段變奏，代表角色進入不同的場景與故事。\n\n這場分享中，就提供一套可行的方案，解決這類型的音樂需求，並且進一步延伸出—在 AI 時代，我們可以為 AI 設計更多對 AI 友善的 DSL 的通用技術觀念。\n\n現場需要能夠播放電腦聲音。"
   },
   {
     "id": "1367345",
@@ -458,7 +451,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": "本場演講將以「LINE Bot 的三階段進化」為主軸，透過同一個 LINE Bot 案例，帶領聽眾從 GenAI、Google Agent Development Kit（ADK），一路認識 Gemini Enterprise Agent Platform，了解 AI Agent 如何從簡單的對話應用，逐步走向能執行任務、部署與管理的實際服務。\n第一階段｜LINE Bot with GenAI：從聊天開始\n從 LINE Messaging API 串接 Gemini 模型出發，介紹生成式 AI 如何讓 LINE Bot 理解自然語言並產生回覆，同時說明一般 LLM Chatbot 與 AI Agent 在工具使用、任務執行上的差異。\n第二階段｜LINE Bot with Google ADK：讓 Bot 開始做事\n介紹 Google ADK 如何協助開發者建立 AI Agent，透過 Agent 與 Tools 的設計，讓 LINE Bot 不再只是回答問題，而是能根據使用者需求呼叫外部工具、執行任務。\n第三階段｜LINE Bot with Gemini Enterprise Agent Platform：從 Demo 走向實際應用\n當 Agent 已經能完成任務，下一步就是如何讓它穩定運作並提供給使用者。\n本階段將聚焦 Gemini Enterprise Agent Platform，介紹平台如何支援 Agent 的部署、管理、監控與安全治理，並透過 LINE Bot 整合案例，展示 Agent 從本地開發走向雲端服務的流程與關鍵考量。\n\n演講亮點\n同一個 LINE Bot，三種不同能力： 透過循序漸進的案例，讓聽眾直觀理解 GenAI、Google ADK 與 Agent Platform 的角色與差異。\n實作導向： 以 LINE Bot 作為使用者互動介面，結合 Agent 建構、工具呼叫及平台部署，展示 AI Agent 的開發流程。\n兼顧入門與技術深度： 以生活化情境降低理解門檻，同時帶入 Agent 架構、工具整合及部署管理的技術概念。\n\n預期聽眾收穫\n理解 GenAI Chatbot 與 AI Agent 的差異。\n認識 Google ADK 如何建立具備工具呼叫能力的 Agent。\n了解 Gemini Enterprise Agent Platform 如何協助 Agent 的部署、管理與治理。\n掌握 LINE Bot 串接 AI Agent 的基本架構與實作方向。\n建立從 AI 原型走向實際應用的開發思維。\n本場演講預計以繁體中文進行，透過架構圖、程式碼片段與 LINE Bot 實作展示，讓初學者能理解 AI Agent 的核心概念，也讓有開發經驗的工程師了解 Google Cloud Agent 開發工具的實際應用方式。"
   },
   {
     "id": "1374423",
@@ -487,7 +481,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": "企業期待透過 AI 輔助產碼提升開發效率，但當 Spec to Code 進入既有組織，問題往往在產碼之前就已經出現。\n\n我們遇到的困難包括 SA 認為參與門檻過高或投入意願不足、老舊系統累積大量歷史包袱，以及既有協作習慣難以改變。需求與系統知識未必完整存在於規格中，也可能散落在程式、口頭交接與個人經驗裡。\n\n從開發團隊的視角，我們希望透過明確的規格標準與進件條件，建立需求交接的責任界線；再由開發團隊運用 AI 完成產碼與測試，逐步串起完整的開發 pipeline。"
   },
   {
     "id": "1352595",
@@ -511,7 +506,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": "將 AI Agent 從概念驗證推進至企業級生產環境，不能只依賴提示詞工程。面對真實高併發流量，單體 Agent 常因參數妄想、BOLA 越權存取、長對話 Token平方級膨脹與靜默失敗而崩潰。本議程分享基於 Google Cloud 與 ADK 的實戰架構規範：從工作流節點切分、零信任工具契約、保護 Prompt Cache 的三階段上下文壓縮與 HTTP 429\n配額防線，到上線前軌跡評測與上線後 BigQuery 自動對帳閉環，助您打造高可靠度的生產級 Agent 系統。"
   },
   {
     "id": "1370298",
@@ -535,7 +531,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": "我與 Antigravity CLI 的人機協作手記：Spec 治理、Cloud Run 落地與 Grafana 復盤\n\n在生成式 AI 狂飆的時代，幾句對話就能變出滿滿的程式碼，但我們卻往往面臨「行為看不見、斷點記不住、雲端摸不著、成本算不清」的黑箱焦慮。\n\n本場議程將以講者使用 Google Antigravity CLI 的真實開發協作為核心，分享如何跳脫盲目的 Vibe Coding，建立全透明的工程化工作流：\n1. **行為守門**：以 Spec 規範與 Hook 腳本為 Agent 裝上硬性行為門禁；\n2. **狀態記憶**：以 OpenSpec 記錄關鍵開發斷點與時間軌跡；\n3. **實體驗證**：以 GCP Cloud Run 迅速將想法容器化，打造看得見的活服務；\n4. **資源具現**：以 Clockify 與 Grafana 儀表板，將人機協作投入的時間具現化復盤。"
   },
   {
     "id": "1373416",
@@ -559,7 +556,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": "I'm a GDE for Android (from Bangkok), and this talk was developed by pouring hundred of hours into researching to implementing best security practices for my company's product. Most of the information in this talk is not really staightforward to find on the Internet so this will be a very interesting topic for Android developers. I presented this talk last year but so many new thing like Data Store Tink has came out since then, so the talk is refreshed with new contents."
   },
   {
     "id": "1378211",
@@ -583,7 +581,8 @@
     "photography": {
       "photo": "可",
       "video": "禁止"
-    }
+    },
+    "details": "介紹資安入門給 Vibe Coder 們"
   },
   {
     "id": "1374925",
@@ -607,7 +606,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": "【議程背景與核心問題】\n在現代多團隊雲端架構中，IAM 權限申請與審查是平台工程（Platform Engineering）與資安團隊最沉重的「維運庶務 (Toil)」來源。一方面，開發與資料團隊常在管線部署失敗時才緊急開單，造成專案上線排程嚴重受阻；另一方面，專案結案後臨時特權常被遺忘，形成特權蔓延。此外，申請者因不熟悉細粒度權限而傾向索取過度寬鬆的角色（如 roles/editor），引發跨團隊在工單上的反覆拉鋸。\n\n【HADES 架構創新與全鏈路設計】\n本議程正式發表 HADES (Human-Approved Declarative Entitlement System) 自治架構，透過 AgentOps 理念實現從「被動處理」至「主動治理」的跨越：\n\n1. 智能協同中樞與雙軌發起機制：\n- Google ADK 編排大腦：採用 Google 官方 Agent Development Kit 構建代碼優先 (Code-First) 的確定性圖狀態機，確保 Agent 行為可控且具備明確的人類確認點 (HITL)。\n- 語音多模態協同：在 Google Chat 中導入 Gemini 2.0/2.5 Flash Audio，支援工程師與資安主管透過語音發送需求與質詢，實現行動端即時免鍵盤協同。\n- 雙軌 PR 觸發：\n* 業務工單軌道：無縫對接 Linear 專案工單，自動解析需求並建立 Terraform Draft PR。\n* 前瞻探測軌道：藉由 Gemini Enterprise 結合 Google Workspace Events API，在受控授權下探測 Gmail 信件與 Google Meet 會議逐字稿，提前 48 小時識別里程碑需求並主動擬定 Draft PR；專案結案時亦能主動提醒主管一鍵發起廢除 (Deprovisioning) PR。\n\n2. 零信任工具層與雙時態動態驗證：\n- FastMCP 唯讀隔離：以 Python FastMCP 框架部署於 Cloud Run，服務帳號僅賦予 roles/iam.securityReviewer 等唯讀角色，絕不授予實體修改權限，從根本防範 Confused Deputy 與 Prompt Injection 破壞風險。\n- 雙時態資源驗證：透過 Policy Troubleshooter API 檢查現有活躍資源 (Active)，並調用 Policy Simulator API 對同批次 PR 中即將建立的待建資源 (In-Flight) 進行前瞻模擬，確保最小權限合規性。\n\n3. 自動化巡檢與 GCP 原生 SRE 監控告警矩陣：\n- Managed Airflow 定期巡檢：利用 Cloud Composer 排程執行合規掃描腳本，持續對帳組織層級 IAM 綁定，動態標記閒置帳號並防範特權蔓延。\n- Google Chat 5 秒 SLO 防衛：於 Cloud Monitoring 監控 Cloud Run p95 延遲（閾值 4,000ms），結合非同步 ACK 保證 100% 遵守 Chat API 互動卡片 5 秒回應上限。\n- 異常漂移即時感知：透過 Cloud Audit Logs 結合 Log-based Metrics 於 10 秒內實時捕捉非經 HADES GitOps 來源的 Console 手動竄改行為，推播 P1 安全告警。\n- FinOps 預算熔斷：監控 Vertex AI Model Garden 配額（80% 啟用次級模型降級容錯），並針對 Ephemeral Sandbox 設置每日 $10 USD 預算警戒線。\n\n4. 實體交付與審計閉環：\n- 主管於 Google Chat 卡片完成 OIDC 簽名審核後，自動觸發 GitHub Actions，透過 Workload Identity Federation (WIF) 交換短期憑證套用 Terraform，並將完整審批脈絡寫入 Cloud Audit Logs，達成不可否認性 (Non-repudiation) 的實體落地。\n\n【量化成效與 DevFest 2026 契合度】\n本架構完全扣合 DevFest 2026「Building Safe, Secure and Scalable Solutions with AI and Cloud」核心主題：\n- 平均驗證時間 (MTTV)：由 4 ~ 24 小時大幅壓縮至 45 秒以內（效率提升 98%）。\n- 平均審批耗時 (MTTA)：由數天縮減至 5 分鐘內。\n- 專案上線阻斷率降至 1% 以下，過期特權殘留率達成 0% 遺忘。\n- 釋放資安團隊 85% 以上的審核庶務工時。\n演講最後將分享如何將整套架構拆解為 5 個循序漸進的 Google Cloud Codelab 模組，具備極高的開源參考性與實務推廣價值。\n【量化成果與社群價值】\n目前架構已實測驗證：平均驗證時間 (MTTV) 由 4 小時降至 45 秒以內；審批耗時 (MTTA) 由數天降至 5 分鐘內；專案阻斷率降至 1% 以下；消除 85% 維運庶務。我們同時將全套實踐拆解為 5 個循序漸進的 Google Cloud Codelab 教學模組，預計於會後完整開源回饋社群。"
   },
   {
     "id": "1378996",
@@ -631,7 +631,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": "【議程定位】\n本場以 Web 開發者與網站維運者的角度，介紹 WebMCP 如何讓網頁將可執行功能，以具名工具、結構化參數與明確結果提供給支援的 AI Agent。重點不只是介紹概念，而是讓聽眾理解既有網站應如何整理能力、設計工具介面與保留使用者控制權。\n\n【與 Google 技術及 AI 的關聯】\n以 Chrome／Chromium 的 WebMCP 實驗性支援與官方文件為參考，說明瀏覽器內的 Agent 與網站工具如何互動。WebMCP 是持續演進中的 Web 提案，並非已在所有瀏覽器普及的正式標準，也不等同於建立一個後端 MCP Server。\n\n【技術內容與展示規劃】\n1. 從既有網站選出搜尋、資料查詢與表單等可明確定義的功能。\n2. 比較宣告式 HTML 表單與命令式 JavaScript 工具的適用情境。\n3. 設計工具描述、參數結構、輸入驗證、回傳內容及失敗訊息。\n4. 示範 Agent 取得網站能力、呼叫工具、呈現結果，以及需要使用者確認才執行的流程。\n5. 討論登入、權限與資料存取邊界。工具暴露不代表 Agent 自動取得更多權限，也不能取代後端授權檢查。\n6. 以功能偵測與正常網頁介面作為回退，維持一般使用者的操作體驗。\n\n【案例與展示界線】\n案例使用模擬資料與受控網站，不涉及真實付款、訂單或個人敏感資料。實際 API 名稱、支援版本與展示方式將依演講前的官方文件及實測結果調整，並於開場交代環境條件。示範將準備錄影備援，清楚區分現場操作與預錄內容，不宣稱所有瀏覽器或 Agent 均能直接使用。\n\n【預期聽眾與收穫】\n適合具 HTML、JavaScript 與 Web 應用基本概念的前端、全端開發者、網站維運者及對 AI Agent 有興趣的產品技術人員。聽眾可帶走一份網站功能工具化的設計思路、最小導入流程，以及安全與相容性檢查重點。無需具備模型訓練經驗。\n\n【參考資料】\nhttps://developer.chrome.com/docs/ai/webmcp\nhttps://webmachinelearning.github.io/webmcp/"
   },
   {
     "id": "1387677",
@@ -655,7 +656,8 @@
     "photography": {
       "photo": "可",
       "video": "禁止"
-    }
+    },
+    "details": "1. 議程定位（純工程實作，非產品推銷）：\n本議程聚焦第一線開發者與 DevSecOps 可直接套用的設計模式（沙盒 PoC 實證、AST 影響半徑切片、GitHub/GitLab 無金鑰 OIDC、Agent 攔截鉤子與 SLSA 供應鏈驗證），並誠實探討 AI 工具的邊界（例如 AI 擅長抓資料流注入，但商業路由授權仍須人類看 git diff 把關），回應近期國內常見的靜態金鑰外洩與 API 越權痛點。\n2. 目標聽眾與先備知識：\n適合後端／全端工程師、DevOps 及日常使用 AI Coding Agent 的開發者；僅需基本 Git 與 Web 開發經驗即可跟上。\n3. Live Demo 準備度與開源資源"
   },
   {
     "id": "1348483",
@@ -679,7 +681,8 @@
     "photography": {
       "photo": "可",
       "video": "禁止"
-    }
+    },
+    "details": "【議程核心理念與背景】\n本次議程專為開發者軌 (Developer Track) 設計，直接切入當前 LLM 應用的深水區：「如何讓 Agent 產出具備精準排版與商業價值的實體檔案」。\n開發者都熱愛 \"Docs as Code\" 或 \"Design as Code\" 的理念，而 Open-X 專案正是將這個理念發揮到極致。透過 Google Antigravity 框架與 ADK 賦予 Agent 規劃與調用工具的能力，再配合 Open-X 提供的渲染引擎與 MCP 端點，Agent 就能在它最擅長的 IDE 與 TSX 環境中，解決傳統自動化排版破版、難以維護的問題。\n\n【目標受眾 (Target Audience)】\n\n軟體工程師 / 系統架構師：想了解如何透過程式碼賦予 LLM 操作外部 API、構建無介面 (Headless) 自動化工作流的能力。\n\nAI 產品經理 / 決策者：評估 AI Agent 導入企業內部文件、簡報、設計稿自動化產出的技術可行性。\n\n對 Agent 框架狂熱的開發者：希望掌握 Google Antigravity, ADK 與 MCP (Model Context Protocol) 串接的前沿實作技術。"
   },
   {
     "id": "1377254",
@@ -703,7 +706,8 @@
     "photography": {
       "photo": "可",
       "video": "禁止"
-    }
+    },
+    "details": "1. 問題定義：為什麼「裝了工具」不等於「有自動化」\n\n2. 高產量的團隊，背後都先花了大量功夫蓋防呆架構，而不是直接開更多 AI\n真正的三個問題：能不能一次做對？怎麼證明沒改壞？人憑什麼放心授權？\n背景速懂：五個名詞一次釐清\n\n3. Slash command、Skill、Sub agent、MCP、Hook 各自負責什麼，以及在 Antigravity 裡對應到哪些能力\n它們不是固定串接順序，而是依需求組合的積木\n工作流骨架：六個關卡\n\n4. 想清楚：讓 AI 一次問一題、反覆追問需求細節，把決策權留在人手上，共識前不寫程式\n寫規格：規格只寫「要解決什麼問題」，不寫程式碼\n垂直拆任務：按使用者功能切，不按技術層切，每一片都可獨立驗證\nTDD 實作：先紅燈再綠燈，封死 AI「先寫錯再補假測試」的空間\n獨立審查：寫 PR 的 AI 不得核准自己的 PR；用唯讀 Reviewer 與不同模型交叉審查\n證據交件：PR 必附截圖／錄影、影響範圍、能否回退；完成不是 AI 宣稱完成，而是證據符合完成條件\nAntigravity 如何承接這條流程\n\n5. Agent Manager：同時派工多個任務，實作與審查用不同 agent 分開跑\nArtifacts：計畫、任務清單、截圖與瀏覽器錄影，天然成為「交件證據」\n瀏覽器驗證：讓 agent 按真實使用者路徑操作，而不是只說「測試通過」\nKnowledge / 規則檔：把每次糾正累積成下次的防護欄\n以「工單只能由負責人結案」單一案例，走完需求 → 規格 → 實作 → 審查 → E2E → 人工驗收\n本段以流程圖與畫面截圖呈現，不做現場即時操作\n放大授權的信任曲線與新手六步\n\n6. 四階：人全程盯 → AI 自驗、人看證據 → AI 自行接單派工 → 獨立驗收後自動合併\n新手六步與每一步的「過關標準」：先用一個 AI 觀察它怎麼失敗、把糾正變規則、交件附證據、同時跑三個任務、過夜任務停在合併前、最後才開自動合併\n把事後復盤放進日常：可機械判定的錯誤寫成 Lint 或 Hook，需要判斷的寫進規範文件\n總結與 Q&A"
   },
   {
     "id": "1361498",
@@ -727,7 +731,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": "隨著 AI Agent 從對話走向實際執行任務，如何讓 AI 安全地存取企業既有系統，成為新的技術挑戰。企業早已透過 REST API 與 API Gateway 建立成熟的服務架構，若為了導入 AI Agent 而重新開發大量 MCP Server，不僅增加開發成本，也可能造成既有 API 治理機制的重複建置。\n\n本次分享將以 Google Cloud API Gateway 與 MCP 的整合為切入點，介紹如何利用 OpenAPI 將既有 REST API 轉換為 AI Agent 可使用的 MCP Tools，並透過實際 Demo 展示 Tool Discovery、Tool Calling 與 API Gateway 的運作流程。\n\n除了技術實作，也將探討企業導入時的身份驗證、權限控管、流量限制、可觀測性與 GitOps 管理，並分析 API Gateway 與自行開發 MCP Server 的適用情境。\n\n希望透過本次分享，讓開發者了解如何善用既有 API 基礎架構，以更低的整合成本，讓企業服務具備 AI Agent 的操作能力。"
   },
   {
     "id": "1368715",
@@ -751,7 +756,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": "一場「端到端流程拆解」型 talk：以真實的兒童教育遊戲專案為例，說明如何用 Antigravity CLI 搭配 Gemini API 與多模態 LLM，把過去需要跨職能團隊數週完成的流程（企劃、音樂、美術、程式、教育對齊）壓縮成一條可重複的 AI 協作工作流。"
   },
   {
     "id": "1376458",
@@ -775,7 +781,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": "演講的目標與設計概念：\n先回應工程師的焦慮，再帶入藝術案例。\n\n當 AI 越來越能夠寫程式，工程師的專業是否正在失去價值？如果過去需要大量時間、專業團隊與預算的工作，現在可以透過 AI Agent、現成模型與雲端資源完成，我們應該擔心哪些工作會被取代，又可以從中找到哪些新的可能？\n\n這場演講以參與藝術家崔廣宇作品製作的經驗為例，分享程式設計與 AI 如何進入藝術創作：從影片理解、素材整理、故事與剪輯構想，到人物追蹤、骨架分析、視覺特效及成果交付。過程中，Gemini／Antigravity 協助理解素材、發展構想與探索實作方式，Colab 提供 GPU 計算資源，Google Drive 與 Google Meet 則支援素材分享、討論與修改，形成跨越創作、運算與協作的工作流程。\n\n分享的重點不只是 AI 能完成哪些工作，更在於工程師如何理解藝術家的意圖，判斷哪些需求可行、哪些問題困難，並成為藝術家與 AI Agent 之間的溝通橋樑。演講也將延伸到數位人物、3D 引導影片生成，以及剪輯與配音的 PoC，展示相同的開發能力如何應用於不同情境。\n\n當技術變得便宜，既有工作的確可能受到衝擊，但過去因成本太高、需求太小而不值得做的事情，也開始有了實作的價值。這場演講希望從實際案例出發，討論技術民主化之後，工程師的危機與轉機。\n\n主要聽眾是工程師、程式設計師與 AI 開發者。他們不一定原本就關心藝術製作，但很可能正在思考：自己長期累積的能力，會不會因為 AI 而變得不再稀有？因此，開場先提出專業價值與開發成本的問題，再用藝術合作作為具體案例，讓聽眾知道這個故事與自己的工作有關。\n\n藝術案例在這裡的作用，是把「技術民主化」從抽象討論變成可以看見的實作過程。藝術家的需求通常不會一開始就寫成完整規格，而是在看過素材、原型與修改結果之後逐漸形成。這個情境特別適合呈現工程師的判斷：理解意圖、提出選項、選擇工具、安排驗證，以及協調限制。\n\n什麼是成本下降？\n這裡至少有四種成本：\n- 實作成本：把想法寫成程式、接上模型與工具。\n- 探索成本：試幾種方法，找出哪一條路可行。\n- 修改成本：因應藝術家回饋，調整效果與流程。\n- 協作成本：讓不同專業的人理解同一件事，找到正確的素材、版本與修改位置。\n當這些成本降低，影響的不只是原有工作做得更快，也可能改變「哪些工作值得開始做」。一個只服務一件作品、一次展覽或少數使用者的工具，過去可能不值得花數週開發，現在卻可能值得先做一個原型。\n\n電腦與網際網路的普及可以作為理解這種變化的類比，不是推論 AI 必然會創造足夠的新工作，不是保證所有人的焦慮都會消失，但我們可以探索這個轉機。\n\n讓 Google 技術自然出現在工作流程中。\n這不需要變成產品名稱的清單。每個工具都對應一個實際問題：誰協助理解內容？誰協助開發？運算在哪裡執行？素材如何交接？藝術家的意見如何傳回下一輪修改？這樣既能呈現 Google 生態系的實際價值，也能讓聽眾帶走可轉用的方法。\n\n以下是 AI 整理，根據演講大綱以及實際專案的內容，整理的文字：\n\n詳細大綱\n1. 工程師的危機？\n這一節從「當程式越來越容易產生，工程師還剩下什麼優勢？」切入。\n可以談的變化包括：原本需要熟悉語言、框架與 API 才能開始的工作，現在能透過自然語言與 Agent 協作；原本需要先學會一整套工具的跨領域任務，也可能先完成局部原型，再逐步補足知識。\n\n這確實會衝擊部分以實作速度或熟悉固定工具為主要價值的工作。但需求是否清楚、方法是否適合、結果是否可信，以及成果能否真正被使用，並不會因為程式產生得更快就自動解決。\n\n接著提出整場演講要探索的問題：當製作成本下降，除了用更少的人完成既有工作，我們能否開始做更多以前沒有人願意投入成本的事情？\n\n這個問題自然銜接下一節：藝術製作就是一種需求特殊、反覆修改多，而且不一定適合大量複製販售的應用情境。\n\n2. 從程式設計到藝術展覽\n\n以參與崔廣宇作品製作的經驗，說明技術如何服務具體的創作需求。公開作品入口為《擬態艾利絲行動計畫：未封存之物・艾利絲》。C-LAB 的機構刊物也有作品展場影像及評論。\n\n這一節可分成三個層次。\n\n第一個層次是素材理解與敘事發展。影片不只是等待剪接的檔案，還包含不同機位、人物、動作、時間與情境。依你的實際經驗，Gemini／Antigravity 參與了影片理解與處理、素材整理、故事與剪輯構想、創意發想、旁白及文字撰寫。重點是如何從大量素材中找到值得討論的片段，讓藝術家能更快選擇、比較與修改方向。\n\n第二個層次是程式與特效製作。專案中已有影片切片、人物骨架與追蹤、人物身分對齊，以及 HUD 等視覺效果的實作。可以挑選一個容易理解的需求，展示它如何從藝術家的描述，變成資料處理、模型推論、渲染與輸出的流程。工具名詞應隨案例出現，不必一次介紹所有模型與套件。\n\n第三個層次是交付與協作。程式能跑只是中間階段，還需要讓成果符合後續剪輯的使用方式，例如透明特效軌、預覽影片、可定位的時間碼，以及清楚的修改版本。Colab、Drive 與 Meet 在這裡就不只是周邊工具，而是讓計畫能持續運作的一部分。\n\n示範可以使用「原始片段、第一版效果、藝術家回饋、修改後效果」的順序。比起只播放最後成品，這更能讓工程師看見問題如何被界定與解決。\n\n原始專案使用過多種開發工具；演講預計以 Gemini／Antigravity 重現部分流程。這些重現示範會與原始製作經驗分開說明。本次實際由人完成的最終剪輯與配音，也不會被說成已經由 AI 全自動完成。\n\n3. AI 專家與工程師的價值：成為需求與 AI Agent 之間的橋樑\n\n這是整場演講的核心論點。程式設計門檻降低，不表示每個人都同樣知道可以要求程式做什麼，也不表示每個人都能判斷 Agent 提出的方案是否合適。\n\n工程師的優勢可以具體拆成五個面向。\n- 知道有哪些可能。 藝術家可能描述一種觀看感受或畫面效果，工程師能辨認這可以透過追蹤、遮罩、幾何、時間平滑、材質或合成來實現，而不一定需要重新訓練一個模型。\n- 知道難度藏在哪裡。 畫一個骨架和讓它在遮擋、多人重疊、分割畫面中持續穩定，是不同層次的問題；產生一張漂亮圖片和交付可編輯、可動畫的數位人物，也不是同一件事。\n- 能把需求拆成 Agent 可以執行的任務。 清楚指定輸入、輸出、限制、測試方式與完成條件，比只要求「做得自然一點」更容易得到可檢查的成果。\n- 能判斷結果是否真的解決問題。 程式沒有報錯，不代表人物沒有認錯；影片看起來流暢，不代表動作與空間關係正確；文字說得通順，也不代表內容能由影像支持。\n- 能把技術判斷翻譯回創作選擇。 當某個效果成本高或不穩定時，工程師可以提出替代方案，讓藝術家在效果、時間與限制之間做選擇，而不是只回答做得到或做不到。\n這種橋樑是雙向的：既把人的意圖轉成技術任務，也把技術能提供的選項與限制帶回創作討論。\n\n案例可使用人物身分錯置、神像骨架、面板遮擋與旁白風格修改。重點不是展示 AI 犯錯的清單，而是說明專業判斷如何讓一個模糊需求變成可行的製作方法。\n\n另外，作品中的幽默性 HUD 數值屬於藝術表現，不應描述成經過驗證的情緒、生理或荷爾蒙測量。分辨「藝術上想呈現的效果」與「模型真的能測量的資訊」，本身也是工程師的價值。\n\n4. 從藝術作品延伸到更多應用\n\n這一節用兩個不同方向的例子，避免聽眾把整場內容理解成只有藝術展覽才會用到的特殊工作。\n\n數位人物與外觀展示。\n\nAvatar 原型串接照片輸入、ComfyUI 的重建流程、Blender 與 MPFB／MakeHuman 的模型整理，再由 Three.js 顯示；另一條研究線結合臉部 mesh、照片貼圖、化妝材質與 Gaussian 頭髮。\n\n它適合說明：AI 輔助開發不只產生單一程式，也能幫助整合不同工具、資料格式與渲染方式。這些能力可以延伸到人物展示、外觀試驗、互動作品及其他需要個人化視覺呈現的情境。\n\n目前應稱為持續開發的原型，不把模型檔與展示程式的存在等同於完整、照片級、所有動作都可靠的數位分身。\n\n3D 引導影片生成。\n\n依你的描述，另一個流程先由 Blender 與 AI Agent 建立場景及動作，再把結果作為影片生成的引導。這提供了一個很清楚的工程觀點：與其只靠文字反覆要求生成模型理解位置與動作，不如先建立可檢查的空間結構，再交給生成模型處理畫面表現。\n\n演講可以討論人物站位、物件關係、鏡頭與事件順序如何透過 3D 預演變得更明確。但應說「提高可控性與一致性」，而不是保證最終生成影片符合所有物理條件。\n\n原流程的開發工具與模型，和預計使用 Antigravity、Google 生成模型重做的 PoC 分開呈現。剪輯與配音也可納入延伸示範，但標示哪些是原作既有流程、哪些是為演講新增的探索。\n\n這兩個例子的共同點是：需求不同，卻能沿用相似的方法，從理解問題、分解任務、串接工具，到檢查結果與反覆修改。這比強調某個工具一次完成所有事情，更能讓聽眾理解可轉移的能力。\n\n5. 價廉？物美！\n\n這一節討論成本與價值的關係，不另寫一段口號式結語。\n\n實作成本降低，不等於成果只能低價、低品質，也不表示工程師只能用更低報價競爭。更便宜的試作，可能讓我們負擔得起更多次比較、驗證與修改，願意接觸較小、較特殊、尚未被標準產品服務的需求。\n\n「物美」也不只指畫面漂亮。它可以是更符合使用者需求、更穩定、更容易交接、更能被後續修改，或者讓原本無法開始的創作真正完成。\n\n同時，便宜的生成結果仍可能帶來大量審查、修改與維護成本。因此這一節不主張所有工作都會自然變便宜，而是討論工程師如何運用專業判斷，把節省下來的實作成本轉化為更好的成果。\n\n可讓聽眾帶著三個問題重新看自己的工作：有哪些需求過去因預算太小而被放棄？哪些重複工作現在值得做成專用工具？哪些其他領域的問題，結合自己的工程經驗後可能有新的解法？\n\nGoogle 技術在演講中的安排\n\nGemini：內容理解與創作討論。\n依你的實際經驗，介紹它在影片理解、素材處理、敘事、剪輯設計、創意與文字工作中的角色。重點是輸入了哪些上下文、如何提出問題，以及人如何選擇與修改輸出，而不是只展示一次生成的結果。\n\nAntigravity：Agent 工作流程與開發示範。\n呈現如何把需求交給 Agent、讓它協助操作工具與產生程式，再由工程師檢查、調整與驗證。重現示範可選一個範圍明確的小任務，讓聽眾看懂從需求到成果的完整過程。\n\nColab：讓計算資源更容易取得。\n你已確認專案使用了許多 Colab GPU 計算資源，這正好對應技術民主化的另一面：除了程式比較容易寫，實驗所需的運算也不一定得先投入完整硬體建置。演講可以分享工作如何分配到雲端、輸入輸出如何保存，以及運算中斷後如何接續。實際 GPU 型號、使用量與費用若要量化，應再以紀錄為準；Colab 的資源與限制會變動，不能說成無限或保證可用。Colab 官方說明\n\nGoogle Drive：素材、文件與版本的共同工作空間。\n說明影片、預覽、說明文件與回饋如何在合作中被找到和交接。這能讓非工程背景的合作對象直接參與，而不必先學會開發環境。Drive 與 Gemini 的文件、影片摘要及問答能力，也可作為協作層的介紹，但要和這次確實使用過的功能分開。Gemini in Drive 官方說明\n\nGoogle Meet：把討論接回下一輪製作。\n介紹遠端溝通如何幫助確認意圖、比較版本與決定下一步。Meet 的 Gemini 筆記功能可整理會議內容，並將筆記存入 Drive；如果本次實際使用，便能展示從討論紀錄到修改任務的接續方式。目前尚未確認你用過哪些 Meet／Drive 內建 AI 功能，因此不把特定筆記或摘要功能寫成已使用的事實。Meet AI 筆記官方說明\n\n整體可用一條容易理解的流程串起來：討論創作需求、整理素材與上下文、由 Agent 協助開發、取得 GPU 運算結果、分享預覽、收集回饋，再進入下一輪修改。產品名稱服務這條流程，而不是取代它成為演講主角。\n\n作品與展覽參考連結\n- 《擬態艾利絲行動計畫：未封存之物・艾利絲》官方作品網站：適合放在投稿資料與作品介紹頁。\n- 崔廣宇官方作品列表：供聽眾了解其他作品與創作脈絡。\n- C-LAB《我們正成為 WE Are Becoming》展覽頁：展期為 2026/5/8–8/16，列有崔廣宇參展。\n- C-LAB 刊物的作品展場影像與評論：明確介紹《擬態艾利絲行動計劃：未封存之物・艾利絲》五頻道作品；評論中的藝術解讀應歸於作者觀點。\n- 英國主辦方展覽及活動頁：《舒適制約：大智若愚的AI社會介入》，Bloc Projects 展期 2026/11/14–12/5，C & G Artpartment 展期 11/21–12/19。以今天 10/31 的時間點，這兩場應標為即將展出。\n預期聽眾收穫與呈現方式\n\n這場演講適合工程師、程式設計師、AI 開發者，以及想把技術帶入其他領域的人，不需要先有藝術史或 3D 製作背景。\n\n聽眾應能帶走三件事：理解成本下降如何擴大應用範圍；辨認自己在需求、難度、工具與驗證上的專業優勢；學會用一個可檢查的小型原型，開始與其他領域合作。"
   },
   {
     "id": "1366330",
@@ -799,7 +806,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": "【一句話】\n同一個 GenUI 功能，讓 Gemini 寫整張畫面，抽查的數字錯了 84%。換一種分工之後，數字從設計上不會錯，延遲少將近一半，token 剩不到四分之一。這場用一個已經做進理財 App 的功能，說明這個差距從哪來。\n\n【和大會主題的關係】\nSafe：畫面上的金額不會被模型寫錯；投資建議類問題只會拿到固定回覆。\nSecure：金額不離開裝置；App Check（App Attest／Play Integrity）只讓正版 App 呼叫，iOS 正式版已在實機驗證。\nScalable：不用自架後端，Firebase AI Logic 直接從 App 呼叫 Gemini；很多問題根本不經過模型，使用者再多，這部分的成本都是零。\n\n【已經做出來的東西】\n理財 App Moniit 的「問問你的資產」，以 Flutter GenUI 與 Firebase AI Logic 實作完成。\n\n【實測】\n兩種做法用同一組題目實測兩輪、超過 300 次回答，完整數據與背後的做法在現場公開。\n\n【聽眾帶走】\n一套可以照做的 client-side GenUI 架構，以及判斷「什麼時候不該讓模型寫 UI」的數據。\n\n【講者】\nFlutter & Dart GDE，《Flutter 勇者之書》作者，8 年行動開發經驗；帶領 5,000 多人的 Flutter Taipei 社群，Moniit、HerFIT、CrushAI 開發者。"
   },
   {
     "id": "1374676",
@@ -823,7 +831,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": ""
   },
   {
     "id": "1369935",
@@ -847,20 +856,21 @@
     "photography": {
       "photo": "可",
       "video": "禁止"
-    }
+    },
+    "details": "本次分享將聚焦在我公司內部如何利用Agents-Cli建立ADK Agent專案，並且在Gemini platform建立A2A多代理的實務與踩坑經驗分享。其中下列兩個Demo案例，充分展現Agent如何在Google Cloud上跟資訊系統以及企業營運數據資料互動\n2.1報價Agent-與資訊系統MCP整合\n2.2利潤風險Agent-利用Bigquery蒐集原物料行情，並讓Agent呼叫Bigquery ML評估利潤因原物料波動之風險"
   },
   {
     "id": "1376861",
     "title": "別再手忙腳亂的開工具！以 Anigravity SDK 實現跨系統 AI Agent 的可視化指揮中心",
     "type": "session",
-    "start": "11:10",
-    "end": "11:50",
-    "room": "博雅 302",
+    "start": "13:40",
+    "end": "14:20",
+    "room": "博雅 103",
     "language": "中文",
     "level": "Introductory and overview",
     "tags": "Web, AI/ML",
     "description": "在生成式 AI 與 Agent 爆發的時代，許多工作者與開發者都為自己配置了各式各樣的「數位分身」——有的 Agent 專門監控專案與工單、有的負責自動生成文件初稿、有的透過 MCP 連線公司資料庫，還有的負責視覺原型產出。\n\n然而，現狀往往是：我們被迫穿梭於 IDE、通訊軟體、終端機與無數個網頁分頁之間，缺乏一個能縱觀全局、快速派工與查看產出的「統一介面」。\n\n本議程將分享如何透過 Anigravity SDK 快速架構一個輕量、反應迅速的 Web 介面，將分散在各處的 AI Agent、自動化腳本與 MCP 工具聚合為一體，打造專屬於自己的「智慧大腦--可視化指揮中心」。\n\n內容從過去將 AI 深度融入日常工作流的實戰經驗出發，解析從碎片化工具到統一可視化介面的演進過程，並展示如何透過一個網頁介面協同多個 Agent 執行複雜任務，讓 AI 真正成為專屬於自己或團隊的貼身主理，打造一目瞭然的高效工作大腦！",
-    "outline": "在生成式 AI 與 Agent 爆發的時代，許多工作者與開發者都為自己配置了各式各樣的「數位分身」——有的 Agent 專門監控專案與工單、有的負責自動生成文件初稿、有的透過 MCP 連線公司資料庫，還有的負責視覺原型產出。\n\n然而，現狀往往是：我們被迫穿梭於 IDE、通訊軟體、終端機與無數個網頁分頁之間，缺乏一個能縱觀全局、快速派工與查看產出的「統一介面」。\n\n本議程將分享如何透過 Anigravity SDK 快速架構一個輕量、反應迅速的 Web 介面，將分散在各處的 AI Agent、自動化腳本與 MCP 工具聚合為一體，打造專屬於自己的「智慧大腦--可視化指揮中心」。\n\n內容從過去將 AI 深度融入日常工作流的實戰經驗出發，解析從碎片化工具到統一可視化介面的演進過程，並展示如何透過一個網頁介面協同多個 Agent 執行複雜任務，讓 AI 真正成為專屬於自己或團隊的貼身主理，打造一目瞭然的高效工作大腦！",
+    "outline": "",
     "speakers": [
       {
         "name": "DaisyLin 林育岑",
@@ -871,7 +881,8 @@
     "photography": {
       "photo": "可",
       "video": "禁止"
-    }
+    },
+    "details": ""
   },
   {
     "id": "1393833",
@@ -894,7 +905,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": "基於 MongoDB Atlas 與 Google 生態系整合，如何將 Agent Memory 記憶，儲存至 MongoDB Atlas，並運用平台整合能力做記憶檢索."
   },
   {
     "id": "1396206",
@@ -905,7 +917,7 @@
     "room": "普通教學館 103",
     "language": "中文",
     "tags": "AI/ML, Cloud",
-    "description": "團隊已經開始用 AI 聊天、寫文案，日常運作卻依然卡在繁瑣的人工流程裡嗎？從「個人試玩」跨入可控、安全、可擴展的企業級 AI 代理人，關鍵不只是寫程式，而是規劃、資安與治理！\n\n這場 3 小時的 Google Cloud 實務專場不談艱深程式碼，以真實 IT 工單分流與營運情境貫穿全場，搭配 Gemini Enterprise No-Code 現場實機示範與互動討論，帶你掌握從需求定義到上線落地的完整架構。\n\n✨ 你將帶走 4 大關鍵能力：\n\n- 拆解 AI 代理人運作本質與資料接地（Grounding），學會依任務選對 Gemini 模型與工具\n\n- 運用「四支柱 Playbook」打造合規流程，並以優先級矩陣聚焦高回報專案\n\n- 導入分級人類監督、熔斷機制與最小權限防線，防範 AI 失控與資安風險\n\n- 建立企業級治理與 ROI 量化指標，規劃可立即執行的 30 天行動藍圖\n\n無論你是想評估流程與定義規格的產品／專案經理與商業分析師，關注 ROI 與治理機制的部門主管與數位轉型推動者，還是規劃安全監督架構的技術主管、架構師與 IT／資安規劃者，都能從這堂課找到把 AI 代理人安全落地、放大團隊價值的實務解法。\n\n📌 課程形式與行前提醒：\n\n本場次為「架構觀念解析 ＋ Gemini Enterprise No-Code 現場示範 ＋ 互動討論與情境測驗」，完全不需要程式背景，現場亦無需攜帶筆電寫程式。若期待撰寫 Python / ADK 程式碼的 Hands-on Coding Lab，建議選擇 DevFest 其他開發實作工作坊。",
+    "description": "還在獨自扛下所有瑣碎工作嗎？是時候從親力親為的角色，升級成管理 AI 數位團隊的 Agent Manager 了！\n這門 Google Cloud AI 實戰課程，帶你跳脫「只是跟 AI 聊天」的日常，學會用 Gemini 處理例行事務，並透過 Gemini platform 打造真正了解你業務流程與規範的專屬 AI 代理人。\n\n✨ 你將帶走 4 大關鍵能力：\n- 區分「圖書館員型」與「幕僚長型」AI 代理人的應用場景\n- 運用 Agentic Build Loop 主導建構實用且有所依據的 AI 代理人\n- 撰寫清晰的 Playbooks，將重複性工作轉為自動化流程\n- 導入 Human-in-the-Loop 安全把關機制，兼顧隱私安全與風險控管\n\n無論你是想把時間留給策略的部門主管、負責優化流程的變革推動者，還是重視合規與架構的策略架構師，只要你了解自己的業務流程、對生成式 AI 有基本認識，就能從這堂課找到把團隊影響力放大的解法。",
     "outline": "",
     "speakers": [
       {
@@ -917,7 +929,8 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": ""
   },
   {
     "id": "1384896",
@@ -941,29 +954,64 @@
     "photography": {
       "photo": "可",
       "video": "可"
-    }
+    },
+    "details": "This technical session examines the engineering decisions involved in delivering AI-native workflows for the media technology industry. It draws on work at Zonic in professional video production and uses an end-to-end event-video workflow to make the architecture concrete.\n\nTHE PRODUCTION SCENARIO\nFootage arrives throughout an event. A production team needs to locate relevant moments, assemble a rough-cut proposal, and incorporate an editor's feedback while additional material is still coming in. Asset references and timecodes must remain usable by downstream editing tools. Some footage is restricted, local connectivity can vary, and batch analysis competes with interactive work for compute resources.\n\nMODEL RESPONSIBILITIES AND HANDOFFS\nWe will examine how to divide multimodal understanding, planning, and execution across models and services. Understanding produces observations tied to source footage. Planning uses those observations, the brief, and current project state to select the next task. Execution operates media tools and returns a result that can be checked. The engineering discussion covers what belongs in each handoff, which context each model needs, and how to make an incorrect shot selection or failed tool operation traceable.\n\nIMMEDIATE RESPONSES AND LONGER-HORIZON DECISIONS\nIncoming clips and editor feedback require timely responses, while an edit depends on context spanning many clips and earlier decisions. We will discuss how event-driven processing and longer-horizon planning can share production state, when a plan needs to be reconsidered, and how version checks can prevent delayed results from overwriting newer editorial decisions.\n\nHYBRID LOCAL AND CLOUD EXECUTION\nTask placement depends on access policy, available bandwidth, latency requirements, local capabilities, and compute demand. Sensitive footage and work that must continue during unreliable connectivity can stay local. Permitted batch workloads can use parallel cloud workers. A connection-loss walkthrough will examine which work can continue locally, which tasks must wait, and the recovery controls needed to avoid duplicate operations or conflicting results after reconnection. Data movement includes derived media and metadata as well as original footage.\n\nDELIVERY AND EVALUATION\nWe will connect each architectural choice to practical acceptance criteria, including source and timecode correctness, adherence to the editing brief, task completion, response latency, processing cost, and recovery behavior. The discussion also covers traceable execution and the points where an editor reviews, approves, or takes over. Implementation examples will be distinguished from proposed design choices so that attendees can assess the evidence behind each tradeoff.\n\nAUDIENCE AND TAKEAWAYS\nThe session is intended for experienced AI application, backend, cloud, and media engineers. Familiarity with model tool calling and asynchronous processing is helpful. Prior knowledge of Zonic or its internal component names is unnecessary. Attendees will learn how to define model handoffs, coordinate decisions across different time scales, and evaluate local/cloud task placement for a professional video workflow.\n\nThe talk is self-contained. The companion session examines AI-native delivery through expert collaboration and feedback-driven improvement. This session focuses on the runtime and deployment architecture that supports delivery."
+  },
+  {
+    "id": "1408566",
+    "title": "從告警到根因：地端 AI 機房代理實戰",
+    "type": "workshop",
+    "start": "11:10",
+    "end": "12:40",
+    "room": "博雅 301",
+    "language": "中文",
+    "level": "Intermediate",
+    "tags": "AI/ML",
+    "description": "AI 機房每天產生上萬則告警，值班工程師真正需要的卻是三件事：哪裡出了問題、依據是什麼、下一步找誰。把資料交給通用 AI 寫報告，常把真正的冰水中斷誤判為感測雜訊。本議程以兩座真實液冷機房的資料為例，分享我們打造地端 AI 代理的做法：以「規則先行、模型調查」的雙層架構，讓 LLM 規劃調查、程式負責計算，產出可查證的證據鏈；先檢查資料品質再談判讀；以及在 RTX PRO 6000 上部署 Gemma 等開源模型時，吞吐量、準確率與多卡配置的實測取捨。",
+    "outline": "單一講者\n• 開場：AI 機房的告警困境、今日目標與實際部署環境（8 分）\n• 環境確認（10 分）\n• 帶跑示範：資料體檢與 LLM 直接判讀的盲點（5 分）\n• 架構與 LangGraph harness：規則先行、狀態圖、工具迴圈、人工核准（12 分）\n• Lab 1：撰寫跨點位判讀規則與工具函式（20 分）\n• Lab 2：將工具接入 LangGraph，串成調查代理（25 分）\n• 回顧與 Q&A，含緩衝時間（10 分）",
+    "details": "本工作坊內容來自實際專案。我們以兩座液冷機房的 BMS 告警紀錄與 CDU 運轉資料為基礎，觀察到通用 AI 直接判讀時的典型錯誤，例如將 11 分鐘的冰水中斷判為感測雜訊、將 CDU 防結露保護判為重大異常、以小時平均值判讀而漏掉 40 秒的斷流。\n工作坊包含一段示範與兩個實作 Lab：\n1. 示範（資料體檢與 LLM 直接判讀）：學員依序執行 notebook，找出設備命名不一致、不可能的時間戳等資料問題，並讓 Gemma 直接撰寫月報，與正確答案對照，親眼看見盲點。\n2. Lab 1（判讀規則與工具函式）：以 pandas 撰寫跨點位規則（如「閥開度大於 90% 且流量接近 0，判為上游中斷」），並包裝成會回傳證據的工具函式。\n3. Lab 2（LangGraph 調查代理）：在預先建好的 LangGraph 狀態圖上，補上工具節點與人工核准中斷點，讓 Gemma 規劃調查、呼叫工具，數值計算交由程式執行，最後產出附證據的三行通知。",
+    "speakers": [
+      {
+        "name": "Corrine Zhang",
+        "tagline": "Dobby AI Co-founder",
+        "bio": "Corrine，Dobby AI Co-founder，負責 AI 平台與實際場景的整合落地。有過多種專案經驗，包括開發整合 RAG 與 LangChain 的 AI 平台、訓練 Whisper 語音模型並以 RabbitMQ 做 GPU 負載平衡，也曾將基礎 LLM 改為 MoE 架構並微調。"
+      }
+    ],
+    "photography": {
+      "photo": "待確認",
+      "video": "待確認"
+    },
+    "sponsor": "Dell"
   },
   {
     "id": "1402392",
     "title": "重塑模型客製化流程：用 Agent 快速微調專屬於你的 Gemma 4",
-    "type": "workshop",
-    "start": "15:20",
-    "end": "16:50",
-    "room": "博雅 301",
+    "type": "session",
+    "start": "12:00",
+    "end": "12:40",
+    "room": "博雅 302",
     "language": "中文",
+    "level": "",
     "tags": "AI/ML",
     "description": "面對繁瑣的模型微調流程，如何兼顧開發速度與領域精準度？本議程將深入解析如何以 AI Agent 驅動 Gemma 4 的客製化微調管線。我們將探討如何設計具備自我迭代能力的 Agent，自動化執行資料集擴增、評估指標追蹤與模型權重調校。模型微調不再是高深不可測黑盒子，透過實際案例與架構拆解，與會者將學會如何快速打造貼合業務需求的高效 Gemma 4 專屬模型。",
     "outline": "Part 1 - 微調模型的痛點與需求分析\n\n通用大模型很強，但企業真正要用時會遇到三個問題：\n* 模型不懂公司的知識和做事方式\n* 敏感資料不能送上雲端\n* 自己微調的門檻太高，從資料、參數、評估到上線，每一步都會卡關\n\nPart 2 - 模型微調的原理與 PrivTuner 解決的痛點\n\n微調是在預訓練模型的基礎上，用少量的任務資料調整模型的行為。這一段議程會帶領大家了解：\n* 全參數和輕量調整的差別\n* 怎麼從 loss 曲線看出模型在學習，還是在死記\n* 為什麼考卷必須和訓練資料分開\n\nPart 3 - 使用 Agent 實戰微調 Gemma 4 - 微調最強 iPAS 大腦\n\n讓 Gemma 4 成為 iPAS AI 應用規劃大師！整個過程不寫程式也不調參數，只需對話就能指揮 AI Agent 操作 PrivTuner：\n* 實戰把 iPAS 的考試範圍轉成訓練資料\n* 準備一份和訓練資料分開的模擬考卷\n* 訓練後和原本的模型比分數\n* 最後上線成「iPAS 家教」API",
+    "details": "Part 1 - 微調模型的痛點與需求分析\n1-1: 為什麼通用模型不夠用\n1-2: 為什麼不能直接用雲端 API\n1-3: 什麼情況值得微調\nPart 2 - 模型微調的原理與 PrivTuner 解決的痛點\n2-1: 微調的原理\n2-2: 微調的實務守則\n2-3: PrivTuner 怎麼解決痛點\nPart 3 - 使用 Agent 實戰微調 Gemma 4 - 微調最強 iPAS 大腦\n3-1: 為什麼用 Agent 操作\n3-2: 認識 Gemma 4\n3-3: Demo 情境 - 微調最強 iPAS 大腦",
     "speakers": [
       {
         "name": "Freddy Cheng",
         "tagline": "APMIC 模型資料工程師",
         "bio": "熱愛互動技術應用，總思考著如何運用技術來改善生活、引發議題思考，擅長 TinyML 與 OpenCV 應用，亦熟悉串接軟硬體整合，創造多重感官互動體驗。\n最近迷上 LLM 這個新世界，藉由大量資料集的搜集與測試，持續為打造更符合不同情境的 LLM 而奮鬥 XDDD"
+      },
+      {
+        "name": "Neo Fan",
+        "tagline": "APMIC, Presales",
+        "bio": "還在學習中"
       }
     ],
     "photography": {
-      "photo": "可",
-      "video": "可"
-    }
+      "photo": "待確認",
+      "video": "待確認"
+    },
+    "sponsor": "APMIC"
   }
 ]
