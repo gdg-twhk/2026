@@ -74,15 +74,23 @@
       const rows=members.filter(m=>m.group===group);if(!rows.length)continue;
       const section=el('section','staff-section');tint(section,group);
       const heading=el('h2','staff-section-title',group);heading.append(el('span','',`${rows.length} 位`));section.append(heading);
-      if(group==='總召組'){
-        const leadGrid=el('div','staff-lead-grid');
-        const leaders=['Fngi','Cloudia'].map(name=>rows.find(m=>m.name===name)).filter(Boolean);
-        leaders.forEach(m=>{const item=card(m);item.classList.add('staff-leader');if(m.role==='總召')item.classList.add('staff-director');leadGrid.append(balanceColor(item));});
-        section.append(leadGrid);
-      }
       const grid=el('div','staff-grid');
-      rows.filter(m=>!m.role).sort((a,b)=>Number(b.name==='Kevin')-Number(a.name==='Kevin')).forEach(m=>grid.append(balanceColor(card(m))));
-      if(grid.childElementCount)section.append(grid);
+      if(group==='總召組')grid.classList.add('staff-organizing-grid');
+      const workshopFirst=['Paul','Gobby','ANYA','Joyce'];
+      const priority=m=>{
+        if(group==='議程組 - Workshop'){
+          const index=workshopFirst.indexOf(m.name);
+          if(index!==-1)return index;
+          return m.groupRole?4:5;
+        }
+        return m.name==='Fngi'?0:m.name==='Cloudia'?1:m.name==='Kevin'?2:m.groupRole?3:4;
+      };
+      rows.sort((a,b)=>priority(a)-priority(b)).forEach(member=>{
+        const item=card(member);
+        if(member.role){item.classList.add('staff-leader');if(member.role==='總召')item.classList.add('staff-director');}
+        grid.append(balanceColor(item));
+      });
+      section.append(grid);
       fragment.append(section);
     }
     output.replaceChildren(fragment);
@@ -125,7 +133,7 @@
   }
   dialog.addEventListener('close',()=>opener?.isConnected&&opener.focus({preventScroll:true}));
   dialog.addEventListener('click',event=>{const r=dialog.getBoundingClientRect();if(event.target===dialog&&(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom))dialog.close();});
-  fetch('../data/staff.json?v=20261210-venue-team').then(response=>{if(!response.ok)throw new Error('Staff unavailable');return response.json();}).then(data=>{
+  fetch('../data/staff.json?v=20261210-workshop-order').then(response=>{if(!response.ok)throw new Error('Staff unavailable');return response.json();}).then(data=>{
     members=data;
     document.querySelector('#staff-total').textContent=members.length;
     document.querySelector('#staff-group-total').textContent=groups.filter(g=>members.some(m=>m.group===g)).length;

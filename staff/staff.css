@@ -51,8 +51,7 @@
 .staff-leader .staff-portrait{aspect-ratio:4/3;background:#d3e3fd}
 .staff-leader h3{font-size:clamp(22px,2.4vw,30px);line-height:1.4;margin:12px 0}
 .staff-leader .staff-initials{font-size:64px}
-.staff-role{display:inline-flex;align-self:flex-start;min-height:30px;align-items:center;background:#e2ebff;color:#254f92;font-size:13px;font-weight:600;border-radius:4px;padding:3px 12px;line-height:1.6}
-.staff-director .staff-role{background:#245ebf;color:#fff}
+.staff-role{display:inline-flex;align-self:center;min-height:30px;align-items:center;background:#e2ebff;color:#254f92;font-size:13px;font-weight:600;border-radius:4px;padding:3px 12px;line-height:1.6;margin-bottom:10px}
 .staff-director{border-bottom-color:#245ebf}
 .staff-director .staff-portrait{background:#c2d7ff}
 .staff-body>.staff-status{margin-top:0;margin-bottom:32px}
@@ -100,13 +99,12 @@
 .staff-lead-grid{max-width:920px;margin:0 auto 32px;gap:32px}
 .staff-leader{padding:28px 16px 24px;background:#ffffff70;border:1px solid #1e1e1e18;min-height:250px}
 .staff-leader .staff-profile-trigger{align-items:center}
-.staff-leader .staff-role{align-self:center;margin-bottom:10px}
 .staff-leader h3{font-size:21px;margin:0}
 .staff-director{border-color:#4285f450}
 .staff-grid .staff-card{transition:background-color 180ms ease}
 @media(hover:hover){.staff-grid .staff-card-interactive:hover{background:#ffffff80}}
 @media(max-width:768px){.staff-section{margin-top:40px}.staff-grid{gap:8px 16px}.staff-lead-grid{gap:12px}.staff-leader{padding:24px 8px;min-height:230px}.staff-leader h3{font-size:18px}}
-@media(max-width:650px){.staff-lead-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.staff-director{grid-column:auto}.staff-leader{min-height:185px;padding:20px 4px;border-radius:6px}.staff-leader .staff-portrait{width:64px;height:64px;margin-bottom:12px}.staff-leader .staff-initials{font-size:21px}.staff-leader .staff-portrait::before,.staff-leader .staff-portrait::after{font-size:16px;top:24px}.staff-leader .staff-portrait::before{left:6px}.staff-leader .staff-portrait::after{right:6px}.staff-leader h3{font-size:14px;line-height:1.55}.staff-leader .staff-role{font-size:11px;min-height:24px;padding:2px 8px;margin-bottom:8px}.staff-card{padding:20px 4px}.staff-section-title{font-size:20px}}
+@media(max-width:650px){.staff-lead-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.staff-director{grid-column:auto}.staff-leader{min-height:185px;padding:20px 4px;border-radius:6px}.staff-leader .staff-portrait{width:64px;height:64px;margin-bottom:12px}.staff-leader .staff-initials{font-size:21px}.staff-leader .staff-portrait::before,.staff-leader .staff-portrait::after{font-size:16px;top:24px}.staff-leader .staff-portrait::before{left:6px}.staff-leader .staff-portrait::after{right:6px}.staff-leader h3{font-size:14px;line-height:1.55}.staff-card{padding:20px 4px}.staff-section-title{font-size:20px}}
 @media(prefers-reduced-motion:reduce){.staff-grid .staff-card,.staff-profile-trigger h3{transition:none}}
 
 /* DevFest name badges: small portraits, official code stickers, tactile feedback. */
@@ -130,8 +128,6 @@
 .staff-leader{min-height:234px;padding:28px 16px 24px;border:1px solid #202124}
 .staff-leader .staff-portrait{width:96px;height:96px;aspect-ratio:1;background:#ffffff70}
 .staff-leader .staff-initials{font-size:32px}
-.staff-leader .staff-role{border:1px solid #202124;background:#fff;color:#202124;border-radius:4px;font-size:12px;padding:2px 12px;min-height:26px;margin-bottom:10px}
-.staff-director .staff-role{background:#202124;color:#fff}
 .staff-leader h3{font-size:20px}
 .staff-dialog .staff-portrait{background:var(--group-paper);border-color:white}
 @media(hover:hover){.staff-grid .staff-card-interactive:hover,.staff-lead-grid .staff-card-interactive:hover{background:var(--badge-paper);transform:translateY(-5px) rotate(0);box-shadow:5px 8px 0 #202124}.staff-profile-trigger:hover h3{color:#202124}.staff-profile-trigger:hover .staff-brand-sticker{transform:rotate(-10deg)}.staff-brand-sticker{transition:transform 240ms ease}}
@@ -140,7 +136,7 @@
 @media(min-width:1600px){.staff-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media(max-width:1100px){.staff-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:768px){.staff-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px}.staff-lead-grid{gap:16px}.staff-card{min-height:178px}}
-@media(max-width:650px){.staff-lead-grid{gap:10px;padding-inline:2px}.staff-leader{padding:22px 5px 16px;min-height:188px}.staff-leader .staff-portrait{width:60px;height:60px;margin-bottom:16px}.staff-leader .staff-initials{font-size:23px}.staff-leader h3{font-size:14px}.staff-leader .staff-role{padding:2px 8px;font-size:11px}.staff-leader .staff-brand-sticker{width:24px;height:24px;top:5px;right:3px}.staff-grid .staff-card{padding-inline:10px}.staff-card h3{overflow-wrap:anywhere}.staff-lead-grid .staff-card h3{font-size:14px}}
+@media(max-width:650px){.staff-lead-grid{gap:10px;padding-inline:2px}.staff-leader{padding:22px 5px 16px;min-height:188px}.staff-leader .staff-portrait{width:60px;height:60px;margin-bottom:16px}.staff-leader .staff-initials{font-size:23px}.staff-leader h3{font-size:14px}.staff-leader .staff-brand-sticker{width:24px;height:24px;top:5px;right:3px}.staff-grid .staff-card{padding-inline:10px}.staff-card h3{overflow-wrap:anywhere}.staff-lead-grid .staff-card h3{font-size:14px}}
 @media(prefers-reduced-motion:reduce){.staff-card,.staff-brand-sticker{transition:none}.staff-card-interactive:hover{transform:rotate(var(--sticker-angle))}}
 .staff-remix{float:right;position:relative;z-index:1;border:1px solid #202124;border-radius:24px;background:#fff;padding:10px 20px;min-height:44px;color:#202124;font:inherit;font-size:13px;box-shadow:2px 2px 0 #202124;cursor:pointer}
 .staff-remix:active{transform:translate(2px,2px);box-shadow:none}
@@ -153,4 +149,12 @@
 
 /* The director and deputy form a centered pair. */
 .staff-lead-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:600px;margin-inline:auto}
-@media(max-width:650px){.staff-lead-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:420px;gap:16px}.staff-leader{min-height:210px;padding:24px 10px 20px}.staff-leader .staff-portrait{width:80px;height:80px}.staff-leader .staff-initials{font-size:28px}.staff-lead-grid .staff-card h3{font-size:18px}.staff-leader .staff-role{font-size:12px;max-width:100%;text-align:center;justify-content:center}}
+@media(max-width:650px){.staff-lead-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:420px;gap:16px}.staff-leader{min-height:210px;padding:24px 10px 20px}.staff-leader .staff-portrait{width:80px;height:80px}.staff-leader .staff-initials{font-size:28px}.staff-lead-grid .staff-card h3{font-size:18px}}
+
+/* Organizers share one left-aligned grid, with members flowing alongside leads. */
+.staff-organizing-grid{margin-inline:0;max-width:none}
+.staff-organizing-grid .staff-leader{min-height:190px;padding:24px 16px 20px}
+.staff-organizing-grid .staff-leader .staff-portrait{width:80px;height:80px;margin-bottom:18px}
+.staff-organizing-grid .staff-leader .staff-initials{font-size:28px}
+.staff-organizing-grid .staff-leader h3{font-size:17px}
+@media(max-width:650px){.staff-organizing-grid .staff-leader{min-height:178px;padding:24px 10px 20px}.staff-organizing-grid .staff-leader h3{font-size:17px}}
