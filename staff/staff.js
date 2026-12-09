@@ -76,7 +76,7 @@
       const heading=el('h2','staff-section-title',group);heading.append(el('span','',`${rows.length} 位`));section.append(heading);
       if(group==='總召組'){
         const leadGrid=el('div','staff-lead-grid');
-        const leaders=['Fngi','Cloudia','Bruce Lee 李小胖'].map(name=>rows.find(m=>m.name===name)).filter(Boolean);
+        const leaders=['Fngi','Cloudia'].map(name=>rows.find(m=>m.name===name)).filter(Boolean);
         leaders.forEach(m=>{const item=card(m);item.classList.add('staff-leader');if(m.role==='總召')item.classList.add('staff-director');leadGrid.append(balanceColor(item));});
         section.append(leadGrid);
       }
@@ -125,7 +125,7 @@
   }
   dialog.addEventListener('close',()=>opener?.isConnected&&opener.focus({preventScroll:true}));
   dialog.addEventListener('click',event=>{const r=dialog.getBoundingClientRect();if(event.target===dialog&&(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom))dialog.close();});
-  fetch('../data/staff.json?v=20261208-no-bio-links').then(response=>{if(!response.ok)throw new Error('Staff unavailable');return response.json();}).then(data=>{
+  fetch('../data/staff.json?v=20261210-roles').then(response=>{if(!response.ok)throw new Error('Staff unavailable');return response.json();}).then(data=>{
     members=data;
     document.querySelector('#staff-total').textContent=members.length;
     document.querySelector('#staff-group-total').textContent=groups.filter(g=>members.some(m=>m.group===g)).length;
