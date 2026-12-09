@@ -150,3 +150,7 @@
 .staff-card .staff-portrait:not(:has(img)){border-radius:20px;transform:rotate(-5deg);background:#ffffff85;outline:1px dashed #20212440;outline-offset:-7px}
 .staff-card .staff-portrait:not(:has(img)) .staff-initials{transform:rotate(5deg)}
 @media(max-width:480px){.staff-body>.staff-status{max-width:20ch;font-size:12px}.staff-remix{padding-inline:14px}.staff-leader .staff-portrait:not(:has(img)){border-radius:16px}}
+
+/* The director and deputy form a centered pair. */
+.staff-lead-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:600px;margin-inline:auto}
+@media(max-width:650px){.staff-lead-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:420px;gap:16px}.staff-leader{min-height:210px;padding:24px 10px 20px}.staff-leader .staff-portrait{width:80px;height:80px}.staff-leader .staff-initials{font-size:28px}.staff-lead-grid .staff-card h3{font-size:18px}.staff-leader .staff-role{font-size:12px;max-width:100%;text-align:center;justify-content:center}}

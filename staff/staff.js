@@ -1,6 +1,6 @@
 (() => {
-  const groups = ['總召組', '議程組 - Session', '議程組 - Workshop', '場務組', '場務支援', '行銷組', '公關組'];
-  const colors = [ ['#d3e3fd','#4285f4'], ['#d3e3fd','#4285f4'], ['#ccf6c5','#34a853'], ['#ffe7a5','#b57700'], ['#ffe7a5','#b57700'], ['#fbe4e2','#d8493c'], ['#fbe4e2','#d8493c'] ];
+  const groups = ['總召組', '議程組 - Session', '議程組 - Workshop', '場務組', '行銷組', '公關組'];
+  const colors = [ ['#d3e3fd','#4285f4'], ['#d3e3fd','#4285f4'], ['#ccf6c5','#34a853'], ['#ffe7a5','#b57700'], ['#fbe4e2','#d8493c'], ['#fbe4e2','#d8493c'] ];
   const output = document.querySelector('#staff-results');
   const status = document.querySelector('#staff-status');
   const dialog = document.querySelector('.staff-dialog');
@@ -125,7 +125,7 @@
   }
   dialog.addEventListener('close',()=>opener?.isConnected&&opener.focus({preventScroll:true}));
   dialog.addEventListener('click',event=>{const r=dialog.getBoundingClientRect();if(event.target===dialog&&(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom))dialog.close();});
-  fetch('../data/staff.json?v=20261210-roles').then(response=>{if(!response.ok)throw new Error('Staff unavailable');return response.json();}).then(data=>{
+  fetch('../data/staff.json?v=20261210-venue-team').then(response=>{if(!response.ok)throw new Error('Staff unavailable');return response.json();}).then(data=>{
     members=data;
     document.querySelector('#staff-total').textContent=members.length;
     document.querySelector('#staff-group-total').textContent=groups.filter(g=>members.some(m=>m.group===g)).length;
