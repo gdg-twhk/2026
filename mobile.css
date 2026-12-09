@@ -1,0 +1,115 @@
+/* Mobile information is compact, block based, and uses the existing brand. */
+.hero-quick{min-width:0;background:#e1ecff;border:1.5px solid var(--ink);border-radius:12px;padding:28px 32px;box-shadow:3px 4px 0 var(--ink)}
+.quick-heading{display:flex;align-items:baseline;gap:18px;font-size:clamp(40px,4vw,64px);font-weight:600;letter-spacing:-.05em;line-height:1.2}
+.quick-heading span{font-size:12px;letter-spacing:.04em;font-weight:500}
+.hero-quick dl{margin:22px 0}
+.hero-quick dl>div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;margin:14px 0;font-size:15px;line-height:1.65}
+.hero-quick dt{color:#525252}.hero-quick dd{margin:0}
+.quick-links{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}.quick-links .button{padding:12px 18px;min-height:46px;background:#fff}
+.playground-entry{position:relative;margin-top:22px;padding:18px 50px 0 0;border-top:1px solid #20212440;display:block;font-size:14px;font-weight:600;min-height:50px}
+.playground-entry img{position:absolute;right:0;top:14px;width:34px;height:34px;object-fit:contain;transform:rotate(9deg)}
+.playground-page main{max-width:1100px;margin:auto;padding:32px 32px 60px}
+.playground-heading h1{font-size:clamp(28px,4vw,48px);line-height:1.3;letter-spacing:-.04em;margin:12px 0 16px}
+.playground-heading p{font-size:15px;margin:0 0 24px;max-width:55ch}
+.playground-page .sticker-wall{width:100%;height:clamp(420px,65dvh,700px);min-height:420px;margin:24px 0 0}
+.playground-page header .button.small{display:inline-flex}
+.agenda-language-badge{display:inline-flex;width:fit-content;align-items:center;flex:none;max-width:100%;font-size:11px!important;line-height:1.5;font-weight:600;padding:3px 7px;background:#fff;border:1px solid #20212460;border-radius:4px;color:#26364b}
+.agenda-session-actions{margin:22px 0 28px;padding:0 0 20px;border-bottom:1px solid #20212430}
+.session-action-buttons{display:flex;flex-wrap:wrap;gap:14px}
+.session-action-buttons .button{font-size:14px;padding:11px 18px;min-height:46px;background:#fff;gap:12px;box-shadow:2px 3px 0 var(--ink)}
+.session-action-status{font-size:13px;line-height:1.7;margin:12px 0 0}
+.session-action-status:empty{display:none}
+.session-share-url{width:100%;min-height:44px;font:inherit;padding:10px;border:1px solid #555;border-radius:4px;background:#fff}
+.mobile-actions{display:none}
+@media(max-width:900px){
+ body:not(.playground-page){padding-bottom:calc(86px + env(safe-area-inset-bottom,0px))}
+ .mobile-actions{position:fixed;top:auto;bottom:0;left:0;right:0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px 20px calc(12px + env(safe-area-inset-bottom,0px));background:#f0f0f0;border-top:1.5px solid var(--ink);box-shadow:0 -3px 0 #2021240c}
+ .mobile-actions .button{display:flex;justify-content:center;align-items:center;padding:12px 10px;font-size:14px;min-height:46px;line-height:1.4;background:#fff;box-shadow:2px 3px 0 var(--ink)}
+ .mobile-actions .mobile-action-primary{background:#ffe7a5}
+ body:has(dialog[open]) .mobile-actions{visibility:hidden}
+ .home-page .agenda-overview{max-height:70dvh;overflow:auto;scroll-padding:64px 0 0 80px;overscroll-behavior:contain}
+ .home-page .agenda-table thead th{position:sticky;top:0;z-index:4;background:#e1ecff}
+ .home-page .agenda-table thead .agenda-table-time{z-index:5;left:0}
+ .home-page .agenda-table tbody .agenda-table-time{z-index:3;background:#fff}
+ .home-page .agenda-table .agenda-flow-row .agenda-table-time{background:#f5f5f3}
+}
+@media(max-width:650px){
+ .mobile-optimized .section{padding-block:42px}
+ .mobile-optimized .section-label{margin-bottom:20px}
+ .mobile-optimized .section-heading{margin-bottom:24px}
+ .mobile-optimized h2{font-size:30px;line-height:1.35;letter-spacing:-.035em;text-wrap:pretty}
+ .mobile-optimized :is(.section-heading,.about-grid,.faq,.join,.community-grid) h2 br,.mobile-optimized .section-heading p br,.mobile-optimized .hero-copy p br{display:none}
+ .mobile-optimized .section-heading p{font-size:14px;line-height:1.75;margin:12px 0 0}
+ .mobile-optimized .hero-bottom{gap:20px;min-height:0}
+ .mobile-optimized .hero-copy{padding-bottom:0}
+ .mobile-optimized .hero-copy h2{font-size:28px;margin:20px 0 12px}
+ .mobile-optimized .hero-copy p{font-size:14px;line-height:1.8;margin-bottom:18px}
+ .mobile-optimized .hero-quick{width:100%;padding:22px 20px}
+ .mobile-optimized .quick-heading{font-size:40px}
+ .mobile-optimized .hero-quick dl{margin:16px 0}.mobile-optimized .hero-quick dl>div{font-size:14px;margin:10px 0;gap:10px}
+ .mobile-optimized .hero-foot{padding-block:20px}
+ .mobile-optimized .track-tabs{gap:10px;margin-bottom:16px}
+ .mobile-optimized .track-tabs button{min-height:44px;padding:10px 7px;font-size:11px}
+ .mobile-optimized .track-playback{font-size:11px;margin:0 0 18px;gap:12px}
+ .mobile-optimized .track-autoplay{min-height:40px;padding:8px 10px;font-size:11px}
+ .mobile-optimized .track-feature{position:relative;display:block;min-height:0}
+ .mobile-optimized .track-text{padding:22px 20px 20px}
+ .mobile-optimized #track-number{font-size:10px;padding-right:48px;display:block}
+ .mobile-optimized .track-text h3{font-size:24px;line-height:1.45;min-height:0;max-width:none;margin:16px 0 12px;padding-right:44px}
+ .mobile-optimized .track-text h3 br{display:none}
+ .mobile-optimized .track-text p{min-height:0;font-size:14px;line-height:1.8;margin-bottom:16px;max-width:none}
+ .mobile-optimized .track-note{font-size:11px;line-height:1.7;display:block}
+ .mobile-optimized .track-art{position:absolute;right:18px;top:18px;display:block;padding:0;background:none;border:0;pointer-events:none}
+ .mobile-optimized .track-art img{width:44px;height:44px;max-width:none}
+ .mobile-optimized .track-art span{display:none}
+ .mobile-optimized .packing-list{gap:14px;margin:24px 0}
+ .mobile-optimized .packing-list>div{padding:18px 16px;border:1px solid #20212450;border-radius:7px;background:#ffffff80;grid-template-columns:34px minmax(0,1fr);gap:4px 14px}
+ .mobile-optimized .packing-list h3{font-size:17px;margin:0}
+ .mobile-optimized .packing-list p{font-size:14px;line-height:1.75;margin:0}
+ .mobile-optimized .packing-symbol{font-size:28px;height:auto;line-height:1.3}
+ .mobile-optimized .participation-note{padding-top:20px;gap:10px}
+ .mobile-optimized .participation-note h3{font-size:20px;margin:0}
+ .mobile-optimized .participation-note p{font-size:14px;line-height:1.8}
+ .mobile-optimized .agenda-list .agenda-slot{padding:22px 0;gap:12px}
+ .mobile-optimized .agenda-list .agenda-card h3{font-size:18px;line-height:1.6;margin:16px 0}
+ .mobile-optimized .agenda-card-header{padding:18px}
+ .mobile-optimized .agenda-card-meta{gap:8px 10px}
+ .mobile-optimized .agenda-duration{margin-left:0}
+ .mobile-optimized .agenda-card-foot{align-items:flex-start;gap:16px}
+ .mobile-optimized .agenda-dialog{padding:20px;max-height:calc(100dvh - 24px)}
+ .session-action-buttons{gap:12px}.session-action-buttons .button{flex:1;justify-content:center;padding:11px 10px;font-size:13px}
+ .playground-page main{padding:24px 20px 40px}.playground-page .sticker-wall{height:60dvh;min-height:380px}.playground-page header{gap:12px}.playground-page header .button.small{font-size:12px;padding:10px 14px}
+}
+
+/* One readable mobile type scale across all information blocks. */
+@media(max-width:650px){
+ .mobile-optimized h2,.mobile-optimized .hero-copy h2,
+ .mobile-optimized :is(.program,.sponsors) .section-heading h2,
+ .mobile-optimized .faq h2,.mobile-optimized .community-grid h2,
+ .mobile-optimized .join h2{font-size:30px;line-height:1.35;letter-spacing:-.035em}
+ .mobile-optimized h3,.mobile-optimized .track-text h3,
+ .mobile-optimized .travel-layout h3,.mobile-optimized .packing-list h3,
+ .mobile-optimized .participation-note h3{font-size:20px;line-height:1.5;letter-spacing:-.02em}
+ .mobile-optimized .agenda-list .agenda-card h3{font-size:20px;line-height:1.5}
+ .mobile-optimized p,.mobile-optimized .hero-copy p,.mobile-optimized .section-heading p,
+ .mobile-optimized .about .lead,.mobile-optimized .track-text p,
+ .mobile-optimized .packing-list p,.mobile-optimized .participation-note p,
+ .mobile-optimized details p,.mobile-optimized .join p{font-size:15px;line-height:1.8}
+ .mobile-optimized :is(.button,.track-tabs button,.track-autoplay,.gallery-pause,.social-grid a),
+ .mobile-optimized .social-grid a:nth-child(n),.mobile-optimized .agenda-view-switch button,
+ .mobile-optimized .agenda-filter-panel>summary,.mobile-actions .button{font-size:14px;line-height:1.5}
+ .mobile-optimized summary{font-size:15px;line-height:1.6}
+ .mobile-optimized :is(.section-label,.track-note,.track-playback,.gallery-heading,.gallery-caption,
+ .agenda-result,.agenda-scroll-hint,.agenda-note,.announce),.mobile-optimized #track-number{font-size:12px;line-height:1.7}
+ .mobile-optimized .track-tabs button{padding:10px 8px;min-height:52px}
+ .mobile-optimized .agenda-date,.mobile-optimized .program .agenda-date,
+ .mobile-optimized .hero-quick dl>div,.mobile-optimized .agenda-card-meta>span,
+ .mobile-optimized .agenda-card .agenda-names{font-size:14px;line-height:1.65}
+ .mobile-optimized .track-text h3{padding-right:0;text-wrap:pretty}
+ .mobile-optimized .track-art img{width:36px;height:36px}
+}
+
+/* Give the registration action its own row, apart from the event label. */
+.home-page .hero-copy>.button{display:flex;width:fit-content;margin-bottom:20px}
+.home-page .hero-copy>.announce{display:flex;width:fit-content;margin-top:0}
+@media(max-width:650px){.home-page .hero-copy>.button{margin-top:4px;margin-bottom:20px}}

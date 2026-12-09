@@ -9,8 +9,14 @@
   const viewButtons = [...section.querySelectorAll('[data-agenda-view]')];
   const dialog = section.querySelector('.agenda-dialog');
   let dialogOpener;
-  dialog.addEventListener('close', () => dialogOpener?.isConnected && dialogOpener.focus({preventScroll:true}));
-  let sessions = [], eventFlow = [], type = 'all', view = 'overview';
+  dialog.addEventListener('close', () => {
+    activeSession = null;
+    const url = new URL(location.href);
+    if (url.searchParams.has('session')) { url.searchParams.delete('session'); history.replaceState(null, '', url); }
+    if (dialogOpener?.isConnected) dialogOpener.focus({preventScroll:true});
+  });
+  let sessions = [], eventFlow = [], type = 'all', view = matchMedia('(max-width:900px)').matches ? 'list' : 'overview';
+  let activeSession = null;
   const roomOrder = (a, b) => Number(a.startsWith('普通')) - Number(b.startsWith('普通')) || parseInt(a.match(/\d+/)[0]) - parseInt(b.match(/\d+/)[0]);
   const typeName = value => ({session:'技術議程',workshop:'工作坊',cloud:'Google Cloud 專場',activity:'大會流程'})[value];
   const typeOrder = {session:0, workshop:1, cloud:2, activity:3};
@@ -74,6 +80,50 @@
     }
     return body;
   }
+  function languageBadge(session) {
+    if (!session.language) return null;
+    const english = /English|英文|^en$/i.test(session.language);
+    const badge = el('span', 'agenda-language-badge', english ? 'EN · 英文' : /中文|Chinese/i.test(session.language) ? '中文' : session.language);
+    badge.lang = 'zh-Hant';
+    return badge;
+  }
+  function sessionUrl(session) {
+    const url = new URL(location.pathname, location.origin);
+    url.searchParams.set('session', session.id); url.hash = 'program';
+    return url.href;
+  }
+  function calendarFile(session) {
+    const escape = value => String(value || '').replace(/\\/g,'\\\\').replace(/\r?\n/g,'\\n').replace(/;/g,'\\;').replace(/,/g,'\\,');
+    const stamp = time => new Date(`2026-12-13T${time}:00+08:00`).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'');
+    const lines = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//GDG Taipei//DevFest 2026//ZH','CALSCALE:GREGORIAN','BEGIN:VEVENT',`UID:devfest-2026-${session.id}@devfest-taipei.gdg.tw`,`DTSTAMP:${new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'')}`,`DTSTART:${stamp(session.start)}`,`DTEND:${stamp(session.end)}`,`SUMMARY:${escape(session.title)}`,`LOCATION:${escape('國立臺灣大學 ' + session.room)}`,`DESCRIPTION:${escape(session.speakers.map(s=>s.name).join('、')+'\n'+(session.description || '')+'\n'+sessionUrl(session))}`,`URL:${sessionUrl(session)}`,'END:VEVENT','END:VCALENDAR'];
+    // RFC 5545 folds lines at 75 UTF-8 octets, without splitting a character.
+    const encoder = new TextEncoder();
+    return lines.map(line => { let output='', part='', bytes=0; for (const char of line) { const size=encoder.encode(char).length; if (bytes+size>75) { output+=part+'\r\n';part=' ';bytes=1; }part+=char;bytes+=size; }return output+part; }).join('\r\n')+'\r\n';
+  }
+  function sessionActions(session) {
+    const panel=el('div','agenda-session-actions');
+    const actions=el('div','session-action-buttons');
+    const status=el('p','session-action-status');status.setAttribute('role','status');
+    const share=el('button','button session-share','分享場次');share.type='button';
+    share.addEventListener('click',async()=>{
+      const url=sessionUrl(session);
+      try {
+        if(navigator.share && matchMedia('(pointer:coarse)').matches) await navigator.share({title:session.title,url});
+        else { await navigator.clipboard.writeText(url);status.textContent='場次連結已複製。'; }
+      } catch(error) {
+        if(error.name==='AbortError')return;
+        status.replaceChildren(document.createTextNode('複製這個場次連結：'));
+        const input=el('input','session-share-url');input.type='text';input.readOnly=true;input.value=url;input.setAttribute('aria-label','場次連結');status.append(input);input.focus();input.select();
+      }
+    });
+    const calendar=el('button','button session-calendar','加入行事曆');calendar.type='button';
+    calendar.addEventListener('click',()=>{
+      const url=URL.createObjectURL(new Blob([calendarFile(session)],{type:'text/calendar;charset=utf-8'}));
+      const link=el('a');link.href=url;link.download=`devfest-2026-${session.id}.ics`;document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
+      status.textContent='已下載行事曆檔案，開啟後即可加入。時間為臺北時間。';
+    });
+    actions.append(share,calendar);panel.append(actions,status);return panel;
+  }
   function card(session) {
     const article = el('article', `agenda-card ${session.type}`);
     article.id = `session-${session.id}`;
@@ -81,7 +131,7 @@
     const meta = el('div', 'agenda-card-meta');
     const kind = {session:'Session',workshop:'Workshop',cloud:'Google Cloud 專場',activity:'大會流程'}[session.type];
     meta.append(el('span', 'agenda-kind', kind), el('span', 'agenda-room', session.room));
-    if (session.language) meta.append(el('span', 'agenda-language', session.language));
+    const language = languageBadge(session); if (language) meta.append(language);
     meta.append(el('span', 'agenda-duration', `${session.start}–${session.end}`));
     header.append(meta);
     header.append(el('h3', '', session.title));
@@ -100,9 +150,11 @@
     header.append(foot);article.append(header);
     return article;
   }
-  function showSession(session) {
+  function showSession(session, updateUrl = true) {
     if (!hasContent(session)) return;
+    activeSession = session;
     dialogOpener = document.activeElement;
+    if (updateUrl) history.replaceState(null, '', sessionUrl(session));
     const close = el('button', 'agenda-dialog-close', '關閉');
     close.type = 'button';
     close.addEventListener('click', () => dialog.close());
@@ -110,7 +162,9 @@
     heading.id = 'agenda-dialog-title';
     const meta = el('p', 'agenda-dialog-meta', `12 月 13 日 ${session.start}–${session.end} · ${session.room} · ${typeName(session.type)}`);
     const body = sessionBody(session);
-    dialog.replaceChildren(close, heading, meta, body);
+    const language = languageBadge(session);
+    if (language) meta.append(document.createTextNode(' · '), language);
+    dialog.replaceChildren(close, heading, meta, sessionActions(session), body);
     dialog.showModal();
     dialog.scrollTop = 0;
   }
@@ -177,6 +231,7 @@
           if (interactive) { button.type = 'button'; button.setAttribute('aria-haspopup', 'dialog'); button.setAttribute('aria-controls', 'agenda-details-dialog'); }
           button.title = session.title;
           button.setAttribute('aria-label', `${session.start}–${session.end} ${r} ${session.title}，${session.speakers.map(s => s.name).join('、')}`);
+          const language = languageBadge(session); if (language) button.append(language);
           if (session.end !== end) button.append(el('span', 'agenda-cell-time', `${session.start}–${session.end}`));
           button.append(el('strong', 'agenda-cell-title', session.title), el('span', 'agenda-cell-speaker', session.speakers.map(s => s.name).join('、') || (session.type === 'cloud' ? '講師即將公布' : '')));
           if (captureNotice(session)) button.querySelector('.agenda-cell-title').after(captureIcon(session));
@@ -221,6 +276,7 @@
     const tracks = visible.length - talks;
     result.textContent = type === 'all' ? `全天流程・${talks} 場議程${tracks ? `・${tracks} 個 Google Cloud 專場` : ''}` : `顯示 ${visible.length} ${type === 'cloud' ? '個' : '場'}${typeName(type)}`;
     if (!visible.length) list.append(el('p', 'agenda-empty', '沒有符合的場次，試試其他教室或關鍵字。'));
+    viewButtons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.agendaView === view)));
     overview.hidden = view !== 'overview';
     list.hidden = view !== 'list';
     section.querySelector('.agenda-scroll-hint').hidden = view !== 'overview';
@@ -240,7 +296,7 @@
   room.addEventListener('change', render);
   let searchFrame = 0;
   search.addEventListener('input', () => { cancelAnimationFrame(searchFrame); searchFrame = requestAnimationFrame(render); });
-  Promise.all(['data/agenda.json', 'data/event-flow.json'].map(path => fetch(`${path}?v=20261209-apmic-confirmed`).then(response => {
+  Promise.all(['data/agenda.json', 'data/event-flow.json'].map(path => fetch(`${path}?v=20261209-mobile1`).then(response => {
     if (!response.ok) throw new Error('Agenda unavailable');
     return response.json();
   }))).then(([data, flow]) => {
@@ -249,6 +305,9 @@
       const option = el('option', '', value); option.value = value; room.append(option);
     }
     render();
+    const requested = new URL(location.href).searchParams.get('session');
+    const selected = [...sessions,...eventFlow].find(s => s.id === requested);
+    if(selected && hasContent(selected)) showSession(selected,false);
   }).catch(() => {
     result.textContent = '';
     list.replaceChildren(el('p', 'agenda-empty', '議程暫時無法載入，請重新整理頁面。'));
