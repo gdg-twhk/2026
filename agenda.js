@@ -63,7 +63,7 @@
   function sessionBody(session) {
     const body = el('div', 'agenda-card-body');
     if (captureNotice(session)) body.append(captureIcon(session));
-    addText(body, '議程摘要', session.description);
+    addText(body, session.id === 'opening' ? '開場介紹' : '議程摘要', session.description);
     if (session.outline && session.outline !== session.description) addText(body, '議程大綱', session.outline);
     if (session.details && session.details !== session.description && session.details !== session.outline) {
       const more = el('details', 'agenda-more');
@@ -71,6 +71,7 @@
       more.append(el('p', 'agenda-prose', session.details));
       body.append(more);
     }
+    if (session.id === 'opening') body.append(el('h3', 'opening-guest-title', '開場嘉賓'));
     for (const speaker of session.speakers) {
       const bio = el('section', 'agenda-speaker');
       bio.append(el('h4', '', speaker.name));
@@ -296,7 +297,7 @@
   room.addEventListener('change', render);
   let searchFrame = 0;
   search.addEventListener('input', () => { cancelAnimationFrame(searchFrame); searchFrame = requestAnimationFrame(render); });
-  Promise.all(['data/agenda.json', 'data/event-flow.json'].map(path => fetch(`${path}?v=20261209-mobile1`).then(response => {
+  Promise.all(['data/agenda.json', 'data/event-flow.json'].map(path => fetch(`${path}?v=20261211-opening-guests`).then(response => {
     if (!response.ok) throw new Error('Agenda unavailable');
     return response.json();
   }))).then(([data, flow]) => {

@@ -18,10 +18,31 @@
     "start": "09:00",
     "end": "09:40",
     "room": "博雅 101",
-    "description": "",
+    "description": "GDG 團隊開場，邀請嘉賓一同為 DevFest Taipei 2026 揭開序幕。",
     "outline": "",
     "details": "",
-    "speakers": []
+    "speakers": [
+      {
+        "name": "林雅芳 Tina Lin",
+        "tagline": "Google 台灣總經理",
+        "bio": ""
+      },
+      {
+        "name": "林書平 Harry Lin",
+        "tagline": "Google Cloud 臺灣技術總經理",
+        "bio": ""
+      },
+      {
+        "name": "Manikantan Krishnamurthy",
+        "tagline": "Google 亞太區開發者生態系負責人",
+        "bio": ""
+      },
+      {
+        "name": "上官林杰 Eric ShangKuan",
+        "tagline": "Google 開發者生態系 大中華區負責人",
+        "bio": ""
+      }
+    ]
   },
   {
     "id": "group-photo",
