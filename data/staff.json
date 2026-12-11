@@ -349,5 +349,20 @@
     "group": "總召組",
     "bio": "",
     "avatar": ""
+  },
+  {
+    "id": "member-48",
+    "name": "Bun_.",
+    "group": "紀錄組",
+    "bio": "歐嗨",
+    "avatar": ""
+  },
+  {
+    "id": "member-49",
+    "name": "竺原",
+    "group": "紀錄組",
+    "bio": "嗨，我是竺原\n是位喜歡拿起相機拍照的小大一！",
+    "avatar": "../assets/staff/member-49.png",
+    "groupRole": "紀錄組長"
   }
 ]
