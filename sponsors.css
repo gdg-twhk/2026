@@ -31,3 +31,34 @@
 .sponsor-dialog .sponsor-logo-pair img{width:calc(50% - 10px);max-height:none}
 
 .sponsor-dialog.sponsor-tenlong img{width:120px;height:120px;max-height:none}
+
+.community-partners{margin-top:56px;padding-top:36px;border-top:1px solid var(--ink);scroll-margin-top:110px}
+.community-partners-heading{display:flex;align-items:baseline;justify-content:space-between;gap:24px;margin-bottom:28px}
+.community-partners-heading h3{font-size:28px;letter-spacing:-.025em;line-height:1.4;margin:0}
+.community-partners-heading p{font-size:15px;margin:0}
+.community-partner-grid .sponsor-logo{padding:20px 24px}
+.community-partner-grid .sponsor-logo img{width:auto;height:auto;max-width:100%;max-height:82px;object-fit:contain}
+.community-partner-grid .community-logo-pair{gap:16px;padding-inline:16px}
+.community-partner-grid .community-logo-pair img{max-width:calc(50% - 8px);max-height:72px}
+.sponsor-dialog .community-logo-pair{gap:24px}
+.sponsor-dialog .community-logo-pair img{max-width:calc(50% - 12px);max-height:100px}
+.partner-dialog-links{display:flex;flex-wrap:wrap;gap:14px}
+.partner-dialog-links .button{font-size:14px;padding:12px 18px;gap:12px}
+@media(max-width:650px){.community-partners{margin-top:40px;padding-top:28px}.community-partners-heading{display:block;margin-bottom:24px}.community-partners-heading h3{font-size:24px}.community-partners-heading p{font-size:15px;line-height:1.8;margin-top:12px}}
+
+/* Confirmed partner hierarchy: sponsors 260×180, communities 220×150. */
+.home-page .community-partner-grid .sponsor-item{flex:0 0 220px;width:220px;height:150px}
+.home-page .community-partner-grid .sponsor-logo{height:102px;padding:16px 20px}
+.home-page .community-partner-grid .sponsor-logo img{max-height:64px}
+.home-page .community-partner-grid .community-logo-pair{padding-inline:14px;gap:12px}
+.home-page .community-partner-grid .community-logo-pair img{max-width:calc(50% - 6px);max-height:60px}
+.home-page .community-partner-grid .sponsor-details{padding-bottom:10px}
+.home-page .community-partner-grid .sponsor-details-label{min-height:28px;padding:3px 12px}
+
+/* Keep desktop partner dialogs consistent; long introductions scroll inside. */
+@media(min-width:651px){
+  .home-page .sponsor-dialog[open]{display:flex;flex-direction:column;height:640px;max-height:calc(100dvh - 48px);overflow:hidden}
+  .home-page .sponsor-dialog> :not(.sponsor-description){flex-shrink:0}
+  .home-page .sponsor-dialog .sponsor-description{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding-right:8px;margin:16px 0 24px}
+  .home-page .sponsor-dialog .sponsor-logo{height:140px}
+}

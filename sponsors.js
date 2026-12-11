@@ -17,10 +17,11 @@
     const rect = dialog.getBoundingClientRect();
     if (event.target === dialog && (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom)) dialog.close();
   });
-  fetch('data/sponsors.json?v=20261130-dialog-logos').then(response => {
-    if (!response.ok) throw new Error('Sponsor information unavailable');
+  Promise.all(['data/sponsors.json','data/community-partners.json'].map(path => fetch(`${path}?v=20261211-community`).then(response => {
+    if (!response.ok) throw new Error('Partner information unavailable');
     return response.json();
-  }).then(sponsors => {
+  }))).then(groups => {
+    const sponsors = groups.flat();
     for (const sponsor of sponsors) {
       const item = section.querySelector(`.sponsor-${sponsor.key}`);
       if (!item) continue;
@@ -44,7 +45,11 @@
         link.href = sponsor.url;
         link.target = '_blank';
         link.rel = 'noopener noreferrer';
-        dialog.replaceChildren(close, artwork, title, node('p', sponsor.description, 'sponsor-description'), link);
+        const links=node('div','','partner-dialog-links');links.append(link);
+        for (const extra of sponsor.links || []) {
+          const social=node('a',extra.label,'button');social.href=extra.url;social.target='_blank';social.rel='noopener noreferrer';links.append(social);
+        }
+        dialog.replaceChildren(close, artwork, title, node('p', sponsor.description, 'sponsor-description'), links);
         dialog.showModal();
         dialog.scrollTop = 0;
       });

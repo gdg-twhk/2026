@@ -22,7 +22,16 @@
       "photo": "可",
       "video": "可"
     },
-    "details": "行前準備\n\n請攜帶筆電、充電線與手機，準備可登入的個人 Google、GitHub 帳號，並事先安裝 Git 與 Antigravity。"
+    "details": "行前準備\n\n請攜帶筆電、充電線與手機，準備可登入的個人 Google、GitHub 帳號，並事先安裝 Git 與 Antigravity。",
+    "openSource": {
+      "license": "MIT",
+      "links": [
+        {
+          "label": "my-learning-journey",
+          "url": "https://github.com/CloudiaXu/my-learning-journey"
+        }
+      ]
+    }
   },
   {
     "id": "1363597",
@@ -72,7 +81,16 @@
       "photo": "禁止",
       "video": "禁止"
     },
-    "details": "本議程不只談框架機制，而是用一個真實 MVP 產品的故事，說明團隊怎麼靠 Google Gemini Antigravity 搭配 Cloud Run 與 Gemini Enterprise Agent Platform（GEAP），走過產品設計、團隊決策，到系統上線與維運的完整歷程。我們會以幾個實際案例貫穿：生成式內容管線的任務排程、避免同一筆素材被重複付費處理的快取邏輯，以及一次視覺瑕疵的根因排查與解決——全程由 Antigravity 打造的 agent 執行，部署在 Cloud Run 上，部分場景透過 GEAP 串接企業級協作與治理需求（這部分也呼應我們在校園研究專案上的實際落地經驗）。最後也會分享團隊實際運作過程中踩過的雷與心得。"
+    "details": "本議程不只談框架機制，而是用一個真實 MVP 產品的故事，說明團隊怎麼靠 Google Gemini Antigravity 搭配 Cloud Run 與 Gemini Enterprise Agent Platform（GEAP），走過產品設計、團隊決策，到系統上線與維運的完整歷程。我們會以幾個實際案例貫穿：生成式內容管線的任務排程、避免同一筆素材被重複付費處理的快取邏輯，以及一次視覺瑕疵的根因排查與解決——全程由 Antigravity 打造的 agent 執行，部署在 Cloud Run 上，部分場景透過 GEAP 串接企業級協作與治理需求（這部分也呼應我們在校園研究專案上的實際落地經驗）。最後也會分享團隊實際運作過程中踩過的雷與心得。",
+    "openSource": {
+      "license": "MIT",
+      "links": [
+        {
+          "label": "devfest2026-tpe",
+          "url": "https://jimmyliao.pse.is/devfest2026-tpe"
+        }
+      ]
+    }
   },
   {
     "id": "1378894",
@@ -277,7 +295,16 @@
       "photo": "可",
       "video": "可"
     },
-    "details": "核心主張：2026 年的 AI 助手不只是在寫程式，它也會在開發者電腦上自動安裝、設定、連線與執行。攻擊者因此不必打你的程式，只要讓助手「讀到」或「裝到」不該信任的東西。公開報告已涵蓋專案設定檔造成的指令執行與金鑰外洩、MCP 與 Skills 的投毒、套件夾帶針對助手設定檔的內容，以及移除拒答的改版模型權重。\n\n與其他場次的差異：這場講「開發環境」（dev-time）的供應鏈，不是「上線後 Agent」（runtime）的權限與注入，也不重複 Gemma 4 思考鏈洩密。\n\nGemini／Gemma 內容：助手以 Antigravity 與 Gemini 為例；模型權重段以本機 Gemma 4 為例（官方來源、雜湊驗證、改版權重的使用政策）。\n\n現場 demo 與誠實框架：專案與 payload 全部為合成、無害（只印出標記字串，不連外、不讀憑證）。公開事件一律標明來源與日期；不宣稱 Gemini 或 Antigravity 比其他助手不安全。若助手在現場沒有照做，我會如實呈現，重點放在如何偵測與擋下。\n\n聽眾帶走：一份開發環境加固清單，加上開源的小型檢查腳本（掃描助手設定檔的隱形字元與可疑 hooks／MCP 設定、比對模型檔雜湊）。不需要資安背景。\n\n備援：demo 皆有預錄，現場網路或 API 異常時直接切換。"
+    "details": "核心主張：2026 年的 AI 助手不只是在寫程式，它也會在開發者電腦上自動安裝、設定、連線與執行。攻擊者因此不必打你的程式，只要讓助手「讀到」或「裝到」不該信任的東西。公開報告已涵蓋專案設定檔造成的指令執行與金鑰外洩、MCP 與 Skills 的投毒、套件夾帶針對助手設定檔的內容，以及移除拒答的改版模型權重。\n\n與其他場次的差異：這場講「開發環境」（dev-time）的供應鏈，不是「上線後 Agent」（runtime）的權限與注入，也不重複 Gemma 4 思考鏈洩密。\n\nGemini／Gemma 內容：助手以 Antigravity 與 Gemini 為例；模型權重段以本機 Gemma 4 為例（官方來源、雜湊驗證、改版權重的使用政策）。\n\n現場 demo 與誠實框架：專案與 payload 全部為合成、無害（只印出標記字串，不連外、不讀憑證）。公開事件一律標明來源與日期；不宣稱 Gemini 或 Antigravity 比其他助手不安全。若助手在現場沒有照做，我會如實呈現，重點放在如何偵測與擋下。\n\n聽眾帶走：一份開發環境加固清單，加上開源的小型檢查腳本（掃描助手設定檔的隱形字元與可疑 hooks／MCP 設定、比對模型檔雜湊）。不需要資安背景。\n\n備援：demo 皆有預錄，現場網路或 API 異常時直接切換。",
+    "openSource": {
+      "license": "MIT",
+      "links": [
+        {
+          "label": "devfest2026-what-did-your-agent-install",
+          "url": "https://github.com/Fngiace/devfest2026-what-did-your-agent-install"
+        }
+      ]
+    }
   },
   {
     "id": "1380307",
@@ -682,7 +709,28 @@
       "photo": "可",
       "video": "禁止"
     },
-    "details": "【議程核心理念與背景】\n本次議程專為開發者軌 (Developer Track) 設計，直接切入當前 LLM 應用的深水區：「如何讓 Agent 產出具備精準排版與商業價值的實體檔案」。\n開發者都熱愛 \"Docs as Code\" 或 \"Design as Code\" 的理念，而 Open-X 專案正是將這個理念發揮到極致。透過 Google Antigravity 框架與 ADK 賦予 Agent 規劃與調用工具的能力，再配合 Open-X 提供的渲染引擎與 MCP 端點，Agent 就能在它最擅長的 IDE 與 TSX 環境中，解決傳統自動化排版破版、難以維護的問題。\n\n【目標受眾 (Target Audience)】\n\n軟體工程師 / 系統架構師：想了解如何透過程式碼賦予 LLM 操作外部 API、構建無介面 (Headless) 自動化工作流的能力。\n\nAI 產品經理 / 決策者：評估 AI Agent 導入企業內部文件、簡報、設計稿自動化產出的技術可行性。\n\n對 Agent 框架狂熱的開發者：希望掌握 Google Antigravity, ADK 與 MCP (Model Context Protocol) 串接的前沿實作技術。"
+    "details": "【議程核心理念與背景】\n本次議程專為開發者軌 (Developer Track) 設計，直接切入當前 LLM 應用的深水區：「如何讓 Agent 產出具備精準排版與商業價值的實體檔案」。\n開發者都熱愛 \"Docs as Code\" 或 \"Design as Code\" 的理念，而 Open-X 專案正是將這個理念發揮到極致。透過 Google Antigravity 框架與 ADK 賦予 Agent 規劃與調用工具的能力，再配合 Open-X 提供的渲染引擎與 MCP 端點，Agent 就能在它最擅長的 IDE 與 TSX 環境中，解決傳統自動化排版破版、難以維護的問題。\n\n【目標受眾 (Target Audience)】\n\n軟體工程師 / 系統架構師：想了解如何透過程式碼賦予 LLM 操作外部 API、構建無介面 (Headless) 自動化工作流的能力。\n\nAI 產品經理 / 決策者：評估 AI Agent 導入企業內部文件、簡報、設計稿自動化產出的技術可行性。\n\n對 Agent 框架狂熱的開發者：希望掌握 Google Antigravity, ADK 與 MCP (Model Context Protocol) 串接的前沿實作技術。",
+    "openSource": {
+      "license": "MIT",
+      "links": [
+        {
+          "label": "open-doc",
+          "url": "https://github.com/simonliu-ai-product/open-doc"
+        },
+        {
+          "label": "open-dashboard",
+          "url": "https://github.com/simonliu-ai-product/open-dashboard"
+        },
+        {
+          "label": "open-spreadsheet",
+          "url": "https://github.com/simonliu-ai-product/open-spreadsheet"
+        },
+        {
+          "label": "open-design-frame",
+          "url": "https://github.com/simonliu-ai-product/open-design-frame"
+        }
+      ]
+    }
   },
   {
     "id": "1377254",
@@ -732,7 +780,16 @@
       "photo": "可",
       "video": "可"
     },
-    "details": "隨著 AI Agent 從對話走向實際執行任務，如何讓 AI 安全地存取企業既有系統，成為新的技術挑戰。企業早已透過 REST API 與 API Gateway 建立成熟的服務架構，若為了導入 AI Agent 而重新開發大量 MCP Server，不僅增加開發成本，也可能造成既有 API 治理機制的重複建置。\n\n本次分享將以 Google Cloud API Gateway 與 MCP 的整合為切入點，介紹如何利用 OpenAPI 將既有 REST API 轉換為 AI Agent 可使用的 MCP Tools，並透過實際 Demo 展示 Tool Discovery、Tool Calling 與 API Gateway 的運作流程。\n\n除了技術實作，也將探討企業導入時的身份驗證、權限控管、流量限制、可觀測性與 GitOps 管理，並分析 API Gateway 與自行開發 MCP Server 的適用情境。\n\n希望透過本次分享，讓開發者了解如何善用既有 API 基礎架構，以更低的整合成本，讓企業服務具備 AI Agent 的操作能力。"
+    "details": "隨著 AI Agent 從對話走向實際執行任務，如何讓 AI 安全地存取企業既有系統，成為新的技術挑戰。企業早已透過 REST API 與 API Gateway 建立成熟的服務架構，若為了導入 AI Agent 而重新開發大量 MCP Server，不僅增加開發成本，也可能造成既有 API 治理機制的重複建置。\n\n本次分享將以 Google Cloud API Gateway 與 MCP 的整合為切入點，介紹如何利用 OpenAPI 將既有 REST API 轉換為 AI Agent 可使用的 MCP Tools，並透過實際 Demo 展示 Tool Discovery、Tool Calling 與 API Gateway 的運作流程。\n\n除了技術實作，也將探討企業導入時的身份驗證、權限控管、流量限制、可觀測性與 GitOps 管理，並分析 API Gateway 與自行開發 MCP Server 的適用情境。\n\n希望透過本次分享，讓開發者了解如何善用既有 API 基礎架構，以更低的整合成本，讓企業服務具備 AI Agent 的操作能力。",
+    "openSource": {
+      "license": "MIT",
+      "links": [
+        {
+          "label": "api-gateway-mcp-demo",
+          "url": "https://github.com/j796160836/api-gateway-mcp-demo"
+        }
+      ]
+    }
   },
   {
     "id": "1368715",

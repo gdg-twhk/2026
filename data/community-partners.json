@@ -1,0 +1,60 @@
+[
+  {
+    "key": "community-sitcon",
+    "name": "SITCON 學生計算機年會",
+    "description": "SITCON 學生計算機年會自 2012 年發起，以學生為本、由學生自發舉辦，長期投身學生資訊教育與推廣開源精神，希望引領更多學子踏入資訊的殿堂。",
+    "url": "https://sitcon.org",
+    "links": [
+      {
+        "label": "Facebook",
+        "url": "https://sitcon.org/fb"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://sitcon.org/ig"
+      }
+    ]
+  },
+  {
+    "key": "community-kotlin",
+    "name": "Taiwan Kotlin User Group",
+    "description": "在台灣推廣 Kotlin 程式語言，舉辦相關活動。如果對 Kotlin 有興趣，想要多瞭解一些，歡迎來我們的社群一起聚會！",
+    "url": "https://taiwan-kotlin-user-group.github.io/",
+    "links": []
+  },
+  {
+    "key": "community-coscup",
+    "name": "COSCUP 開源人年會",
+    "description": "COSCUP 是由一群自由與開放原始碼軟體愛好者發起，致力於推廣開放原始碼精神與技術。",
+    "url": "https://coscup.org/events/",
+    "links": [
+      {
+        "label": "更多社群連結",
+        "url": "https://coscup.org/bio/"
+      }
+    ]
+  },
+  {
+    "key": "community-cntug-golang",
+    "name": "Cloud Native Taiwan User Group x Golang Taiwan",
+    "description": "Cloud Native Taiwan User Group 希望整合台灣雲端相關社群如 OpenStack, Kubernetes, Ceph, SDN 等，並利用 Meetup 定期在各台灣地區舉辦技術與推廣分享活動。目的是藉此群策群力來使該社團快速成長，以對台灣在雲端開源平台的貢獻，另外我們更希望該社群持有 Cloud Native 概念，並將此推廣至台灣企業、學校、政府單位等。\n\n---\n\n台灣 Go 程式語言 (Golang Taiwan, Gopher Taipei) 社群由一群熱愛 Go 語言的開發者所組成，目前已擁有超過 1 萬名社群成員。我們除了每個月舉辦技術聚會讓 Gopher 互相交流學習之外，也經常在社群內分享相關議題，並且樂於協助新入門的朋友們。",
+    "url": "https://cloudnative.tw/",
+    "links": [
+      {
+        "label": "CNTUG Facebook 社團",
+        "url": "https://www.facebook.com/groups/cloudnative.tw/"
+      },
+      {
+        "label": "Golang Taiwan Facebook 社團",
+        "url": "https://www.facebook.com/groups/269001993248363/"
+      }
+    ]
+  },
+  {
+    "key": "community-wordpress",
+    "name": "WordPress台灣社群",
+    "description": "WordPress 社群是一個由全球使用者、開發者、設計師和愛好者組成的活躍群體，共同致力於使用和改進 WordPress 平台。 這個社群的成員透過線上論壇、社群媒體以及各種活動，如 WordCamps、Meetups 等，分享知識、提供技術支援並討論最佳實務。",
+    "url": "https://www.facebook.com/groups/wordpresstw",
+    "links": []
+  }
+]

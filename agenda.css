@@ -151,3 +151,14 @@
 .agenda-cell>.agenda-capture{align-self:flex-start}
 
 button.agenda-flow-button{width:100%;border:0;background:transparent;text-align:left;color:inherit}button.agenda-flow-button:hover{background:#edf2f6}
+
+.agenda-open-source{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;flex:none;color:#246142;background:#e0f1df;border-radius:4px;vertical-align:middle}
+.agenda-open-source svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round}
+.agenda-card-header>.agenda-open-source{margin:0 0 14px}
+.agenda-cell>.agenda-open-source{align-self:flex-start}
+.agenda-open-source-details{padding:18px 0;border-bottom:1px solid #ccc;margin-bottom:24px}
+.agenda-open-source-heading{display:flex;align-items:center;gap:10px}
+.agenda-project-links{padding-left:22px;line-height:1.8}
+.agenda-project-links li+li{margin-top:10px}
+.agenda-project-links a{overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:4px}
+.agenda-project-links a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
