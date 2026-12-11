@@ -62,3 +62,9 @@
   .home-page .sponsor-dialog .sponsor-description{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding-right:8px;margin:16px 0 24px}
   .home-page .sponsor-dialog .sponsor-logo{height:140px}
 }
+
+/* Compensate for the supplied square artwork's transparent outer canvas. */
+.sponsor-zonic .sponsor-logo{overflow:hidden}
+.sponsor-zonic .sponsor-logo img{width:180px;height:180px;max-width:none;max-height:none;flex:none}
+.sponsor-dialog.sponsor-zonic .sponsor-logo img{width:240px;height:240px}
+.sponsor-dialog.sponsor-ocf .sponsor-logo img{width:340px;max-height:none}

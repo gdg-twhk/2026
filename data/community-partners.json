@@ -35,20 +35,23 @@
     ]
   },
   {
-    "key": "community-cntug-golang",
-    "name": "Cloud Native Taiwan User Group x Golang Taiwan",
-    "description": "Cloud Native Taiwan User Group 希望整合台灣雲端相關社群如 OpenStack, Kubernetes, Ceph, SDN 等，並利用 Meetup 定期在各台灣地區舉辦技術與推廣分享活動。目的是藉此群策群力來使該社團快速成長，以對台灣在雲端開源平台的貢獻，另外我們更希望該社群持有 Cloud Native 概念，並將此推廣至台灣企業、學校、政府單位等。\n\n---\n\n台灣 Go 程式語言 (Golang Taiwan, Gopher Taipei) 社群由一群熱愛 Go 語言的開發者所組成，目前已擁有超過 1 萬名社群成員。我們除了每個月舉辦技術聚會讓 Gopher 互相交流學習之外，也經常在社群內分享相關議題，並且樂於協助新入門的朋友們。",
+    "key": "community-cntug",
+    "name": "Cloud Native Taiwan User Group",
+    "description": "Cloud Native Taiwan User Group 希望整合台灣雲端相關社群如 OpenStack, Kubernetes, Ceph, SDN 等，並利用 Meetup 定期在各台灣地區舉辦技術與推廣分享活動。目的是藉此群策群力來使該社團快速成長，以對台灣在雲端開源平台的貢獻，另外我們更希望該社群持有 Cloud Native 概念，並將此推廣至台灣企業、學校、政府單位等。",
     "url": "https://cloudnative.tw/",
     "links": [
       {
         "label": "CNTUG Facebook 社團",
         "url": "https://www.facebook.com/groups/cloudnative.tw/"
-      },
-      {
-        "label": "Golang Taiwan Facebook 社團",
-        "url": "https://www.facebook.com/groups/269001993248363/"
       }
     ]
+  },
+  {
+    "key": "community-golang",
+    "name": "Golang Taiwan",
+    "description": "台灣 Go 程式語言 (Golang Taiwan, Gopher Taipei) 社群由一群熱愛 Go 語言的開發者所組成，目前已擁有超過 1 萬名社群成員。我們除了每個月舉辦技術聚會讓 Gopher 互相交流學習之外，也經常在社群內分享相關議題，並且樂於協助新入門的朋友們。",
+    "url": "https://www.facebook.com/groups/269001993248363/",
+    "links": []
   },
   {
     "key": "community-wordpress",

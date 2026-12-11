@@ -17,7 +17,7 @@
     const rect = dialog.getBoundingClientRect();
     if (event.target === dialog && (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom)) dialog.close();
   });
-  Promise.all(['data/sponsors.json','data/community-partners.json'].map(path => fetch(`${path}?v=20261211-community`).then(response => {
+  Promise.all(['data/sponsors.json','data/community-partners.json'].map(path => fetch(`${path}?v=20261212-partners`).then(response => {
     if (!response.ok) throw new Error('Partner information unavailable');
     return response.json();
   }))).then(groups => {
