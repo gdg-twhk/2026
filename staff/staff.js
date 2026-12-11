@@ -1,6 +1,6 @@
 (() => {
   const groups = ['總召組', '議程組 - Session', '議程組 - Workshop', '場務組', '行銷組', '公關組', '紀錄組'];
-  const colors = [ ['#d3e3fd','#4285f4'], ['#d3e3fd','#4285f4'], ['#ccf6c5','#34a853'], ['#ffe7a5','#b57700'], ['#fbe4e2','#d8493c'], ['#fbe4e2','#d8493c'], ['#e6d9fb','#7c3aed'] ];
+  const colors = [ ['#d3e3fd','#4285f4'], ['#ccf6c5','#34a853'], ['#ffe7a5','#b57700'], ['#fbe4e2','#d8493c'], ['#d3e3fd','#4285f4'], ['#ccf6c5','#34a853'], ['#ffe7a5','#b57700'] ];
   const output = document.querySelector('#staff-results');
   const status = document.querySelector('#staff-status');
   const dialog = document.querySelector('.staff-dialog');
