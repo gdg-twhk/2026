@@ -68,3 +68,9 @@
 .sponsor-zonic .sponsor-logo img{width:180px;height:180px;max-width:none;max-height:none;flex:none}
 .sponsor-dialog.sponsor-zonic .sponsor-logo img{width:240px;height:240px}
 .sponsor-dialog.sponsor-ocf .sponsor-logo img{width:340px;max-height:none}
+
+/* One shared visual size for all dialog logos, including padded source artwork. */
+.home-page .sponsor-dialog .sponsor-logo{width:100%;max-width:340px;height:140px;padding:20px;gap:20px;overflow:visible;flex-shrink:0}
+.home-page .sponsor-dialog .partner-logo-frame{display:block;position:relative;flex:none;max-width:280px;overflow:hidden}
+.home-page .sponsor-dialog .sponsor-logo-pair .partner-logo-frame{max-width:calc(50% - 10px)}
+.home-page .sponsor-dialog .partner-logo-frame img{position:absolute;display:block;height:auto;max-width:none;max-height:none;min-height:0;margin:0;transform:none;object-fit:contain}
