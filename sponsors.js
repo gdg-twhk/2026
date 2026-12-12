@@ -14,7 +14,7 @@
   };
   // Visible artwork bounds exclude outer canvas whitespace without changing source files.
   const logoBounds = {"tenlong.jpg":[1100,1100,0,0,1100,1100],"zonic.png":[1000,1000,208,241,796,722],"metaage.png":[1200,256,73,73,1125,186],"apmic.png":[1600,381,0,0,1600,381],"dell.jpg":[879,255,0,0,879,254],"ocf.png":[3634,1550,358,358,3275,1192],"mongodb.svg":[1102,278,0,0,1102,278],"adecco.png":[1600,391,0,0,1600,391],"google-developers.png":[1600,200,0,18,1598,195],"msi.png":[1600,898,278,277,1323,620],"sitcon.svg":[842,596,29,165,813,387],"wordpress.png":[2000,1080,206,205,1794,875],"coscup.webp":[1529,517,0,0,1529,517],"cntug-golang-1.png":[3496,1288,263,44,3267,1207],"cntug-golang-2.png":[600,400,37,124,556,275],"kotlin.png":[500,500,107,35,389,470]};
-  function dialogArtwork(logo) {
+  function normalizedArtwork(logo) {
     const artwork = logo.cloneNode(true);
     for (const image of artwork.querySelectorAll('img')) {
       const bounds = logoBounds[image.getAttribute('src').split('/').pop()];
@@ -23,11 +23,10 @@
       const visibleWidth = right - left, visibleHeight = bottom - top;
       const frame = node('span', '', 'partner-logo-frame');
       frame.style.aspectRatio = `${visibleWidth} / ${visibleHeight}`;
-      frame.style.width = `min(100%, ${100 * visibleWidth / visibleHeight}px)`;
+      frame.style.width = `min(100%, calc(var(--partner-logo-height, 100px) * ${visibleWidth / visibleHeight}))`;
       image.style.width = `${100 * width / visibleWidth}%`;
       image.style.left = `${-100 * left / visibleWidth}%`;
       image.style.top = `${-100 * top / visibleHeight}%`;
-      image.loading = 'eager';
       image.replaceWith(frame); frame.append(image);
     }
     return artwork;
@@ -45,7 +44,9 @@
     for (const sponsor of sponsors) {
       const item = section.querySelector(`.sponsor-${sponsor.key}`);
       if (!item) continue;
-      const logo = item.querySelector('.sponsor-logo');
+      const sourceLogo = item.querySelector('.sponsor-logo');
+      const logo = normalizedArtwork(sourceLogo);
+      sourceLogo.replaceWith(logo);
       const button = node('button', '', 'sponsor-details');
       button.type = 'button';
       button.setAttribute('aria-label', `查看${sponsor.name}介紹`);
@@ -60,7 +61,7 @@
         close.addEventListener('click', () => dialog.close());
         const title = node('h2', sponsor.name);
         title.id = 'sponsor-dialog-title';
-        const artwork = dialogArtwork(logo);
+        const artwork = logo.cloneNode(true);
         const link = node('a', '前往官方網站 ↗︎', 'button');
         link.href = sponsor.url;
         link.target = '_blank';
