@@ -296,7 +296,7 @@ button:disabled{cursor:default;opacity:.55}
 /* Carry the team page's tactile DevFest stickers into a few homepage accents. */
 .home-page{--badge-blue:#e1ecff;--badge-green:#d9f2d3;--badge-yellow:#ffedb7;--badge-red:#fbe0dc}
 .home-page .sticker-wall{background-color:var(--badge-blue);border:1.5px solid var(--ink);border-radius:12px;box-shadow:4px 5px 0 var(--ink)}
-.home-page .sticker-wall.is-gravity{background-color:var(--badge-green)}
+.home-page .sticker-wall.is-gravity{background-color:var(--badge-green)}.home-page .sticker-wall.is-antigravity,.home-page .antigravity[aria-pressed=true]{background-color:#e3d9fb}
 .home-page .location{background:var(--badge-yellow);box-shadow:2px 3px 0 var(--ink);transform:rotate(-2deg)}
 .home-page .announce{display:inline-flex;align-items:center;gap:10px;background:var(--badge-green);border:1px solid var(--ink);border-radius:5px;padding:6px 12px;max-width:100%;font-size:12px}
 .home-page .announce .dot{flex-shrink:0;margin:0}
@@ -374,7 +374,7 @@ button:disabled{cursor:default;opacity:.55}
 .home-page .sponsor-logo{height:126px}
 
 /* Timetable sessions use the same name-badge language without tilting text. */
-.home-page .agenda-table .agenda-cell{--session-paper:#edf3ff;--session-edge:#90acd5;background:var(--session-paper);border:1px solid var(--session-edge);border-left-width:3px;border-radius:7px;padding:12px 10px;width:calc(100% - 16px);height:calc(100% - 20px);margin:10px 8px;gap:12px;box-shadow:1px 2px 0 #20212420;transition:background-color var(--motion-fast) ease,border-color var(--motion-fast) ease,box-shadow var(--motion-fast) ease}
+.home-page .agenda-table .agenda-cell{--session-paper:#edf3ff;--session-edge:#90acd5;background:var(--session-paper);border:1px solid var(--session-edge);border-left-width:3px;border-radius:7px;padding:12px 10px;width:calc(100% - 16px);margin:10px 8px;gap:12px;box-shadow:1px 2px 0 #20212420;transition:background-color var(--motion-fast) ease,border-color var(--motion-fast) ease,box-shadow var(--motion-fast) ease}
 .home-page .agenda-table .agenda-cell.workshop{--session-paper:#edf7e9;--session-edge:#8eb581}
 .home-page .agenda-table .agenda-cell.cloud{--session-paper:#fff5d8;--session-edge:#cfb365}
 .home-page .agenda-table .agenda-cell-title{font-size:14px;line-height:1.65;font-weight:600;letter-spacing:-.01em}

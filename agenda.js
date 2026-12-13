@@ -203,6 +203,23 @@
     const bounds = dialog.getBoundingClientRect();
     if (event.target === dialog && (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom)) dialog.close();
   });
+  // Stretch overview cards to their cell in px: percentage heights inside table
+  // cells don't resolve in Firefox, so min-height is synced from measured layout.
+  // The observer watches the persistent overview container, so re-renders that
+  // swap in a fresh table are covered without re-registering anything.
+  function fitOverviewCells() {
+    const cells = [...overview.querySelectorAll('td > .agenda-cell')];
+    // Clear first so rows are measured at their natural height; otherwise a
+    // stretched card props up its own measurement and heights ratchet upward.
+    for (const cell of cells) cell.style.minHeight = '';
+    const targets = cells.map(cell => {
+      const style = getComputedStyle(cell);
+      const height = cell.parentElement.clientHeight - parseFloat(style.marginTop) - parseFloat(style.marginBottom);
+      return height > 0 ? `${height}px` : '';
+    });
+    cells.forEach((cell, index) => { cell.style.minHeight = targets[index]; });
+  }
+  if ('ResizeObserver' in window) new ResizeObserver(fitOverviewCells).observe(overview);
   function renderOverview(visible) {
     overview.replaceChildren();
     const base = search.value.trim() ? visible : sessions.filter(s => (type === 'all' || s.type === type) && (!room.value || s.room === room.value));
@@ -282,7 +299,7 @@
       });
       body.append(row);
     });
-    table.append(body); overview.append(table);
+    table.append(body); overview.append(table); fitOverviewCells();
   }
   function render() {
     const query = search.value.trim().toLocaleLowerCase();
