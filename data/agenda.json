@@ -166,7 +166,13 @@
       "photo": "可",
       "video": "禁止"
     },
-    "details": "【議程背景與核心價值】\n許多開發者對 AI CLI 工具的印象停留在「幫忙寫 Code 或修 Bug」，但在實際籌備一場大型技術社群活動（DevFest Kaohsiung 2026）的過程中，我嘗試將 GoogleAntigravity (Agy) CLI 與 Gemini 深度整合進所有的非單純寫扣工作流中。\n\n這場分享不是單純的功能介紹，而是真實落地的「從 0 到 1 實戰復盤」。演講將先以淺顯易懂的方式帶聽眾認識 Agy CLI 的運作與擴充架構（Skills / Rules / Plugins / MCP），接著透過四個真實完成的專案案例，展示如何讓 AI 成為解決實務痛點的工作夥伴：\n\n1. 活動官網快速建置與資料連動：透過 Agy CLI 協作開發與維護活動網站。\n2. 缺工具就自己造輪子（Google Drive Plugin）：在處理報名與歷屆活動資料時，為了讓 CLI 能直接讀取 Google Drive 上的文件與試算表，順手開發了一套整合 MCP 與環境自動檢測的 Google Drive 外掛。\n3. 訓練具備個人靈魂的社群發文 Agent：分享如何解決一般 LLM 產出文案常見的「AI 公式感」與「記憶錯亂」，透過結構化的 Rules 與寫作思維調校，讓 Agent 學會我個人的真實發文口氣與社群規範。\n4. 跨界挑戰排版印刷（高雄社群年刊）：分享如何運用 Agy CLI 整理多方社群圖文素材，並協作完成印刷級的《高雄社群年刊》PDF 製作。\n\n【聽眾預期收穫】\n- 快速掌握 Google Antigravity (Agy) CLI 的基礎操作與自訂擴充方式（Skills、Rules、Plugins）。\n- 了解當現成工具不足時，如何快速封裝屬於自己的 CLI Plugin 串接外部服務（以 Google Drive 為例）。\n- 學會如何將個人的「做事習慣與寫作思路」系統化教給 AI Agent，擺脫千篇一律的 AI 罐頭產出。\n- 獲得將 AI 工具從「寫程式助手」延伸至「專案籌備、內容產出與出版排版」全流程的實務靈感。\n\n（註：本議程分享之所有案例皆為籌備 DevFest Kaohsiung 2026 期間真實開發與產出之成果，演講細節與展示範例將依最終活動呈現進一步精煉微調。）"
+    "details": "【議程背景與核心價值】\n許多開發者對 AI CLI 工具的印象停留在「幫忙寫 Code 或修 Bug」，但在實際籌備一場大型技術社群活動（DevFest Kaohsiung 2026）的過程中，我嘗試將 GoogleAntigravity (Agy) CLI 與 Gemini 深度整合進所有的非單純寫扣工作流中。\n\n這場分享不是單純的功能介紹，而是真實落地的「從 0 到 1 實戰復盤」。演講將先以淺顯易懂的方式帶聽眾認識 Agy CLI 的運作與擴充架構（Skills / Rules / Plugins / MCP），接著透過四個真實完成的專案案例，展示如何讓 AI 成為解決實務痛點的工作夥伴：\n\n1. 活動官網快速建置與資料連動：透過 Agy CLI 協作開發與維護活動網站。\n2. 缺工具就自己造輪子（Google Drive Plugin）：在處理報名與歷屆活動資料時，為了讓 CLI 能直接讀取 Google Drive 上的文件與試算表，順手開發了一套整合 MCP 與環境自動檢測的 Google Drive 外掛。\n3. 訓練具備個人靈魂的社群發文 Agent：分享如何解決一般 LLM 產出文案常見的「AI 公式感」與「記憶錯亂」，透過結構化的 Rules 與寫作思維調校，讓 Agent 學會我個人的真實發文口氣與社群規範。\n4. 跨界挑戰排版印刷（高雄社群年刊）：分享如何運用 Agy CLI 整理多方社群圖文素材，並協作完成印刷級的《高雄社群年刊》PDF 製作。\n\n【聽眾預期收穫】\n- 快速掌握 Google Antigravity (Agy) CLI 的基礎操作與自訂擴充方式（Skills、Rules、Plugins）。\n- 了解當現成工具不足時，如何快速封裝屬於自己的 CLI Plugin 串接外部服務（以 Google Drive 為例）。\n- 學會如何將個人的「做事習慣與寫作思路」系統化教給 AI Agent，擺脫千篇一律的 AI 罐頭產出。\n- 獲得將 AI 工具從「寫程式助手」延伸至「專案籌備、內容產出與出版排版」全流程的實務靈感。\n\n（註：本議程分享之所有案例皆為籌備 DevFest Kaohsiung 2026 期間真實開發與產出之成果，演講細節與展示範例將依最終活動呈現進一步精煉微調。）",
+    "resources": [
+      {
+        "label": "查看簡報",
+        "url": "https://andyawd.github.io/talks/devfest-taipei-2026/"
+      }
+    ]
   },
   {
     "id": "1360447",
