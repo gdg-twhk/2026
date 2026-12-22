@@ -162,3 +162,10 @@ button.agenda-flow-button{width:100%;border:0;background:transparent;text-align:
 .agenda-project-links li+li{margin-top:10px}
 .agenda-project-links a{overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:4px}
 .agenda-project-links a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+
+.agenda-slides-badge{display:inline-flex;align-items:center;gap:5px;width:fit-content;align-self:flex-start;padding:4px 7px;border-radius:4px;background:#e7efff;color:#254a80;font-size:12px;font-weight:600;line-height:1.4}
+.agenda-slides-badge svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.agenda-card-header>.agenda-slides-badge{margin-bottom:14px}
+.agenda-resources{padding:16px 0 24px;border-bottom:1px solid #ccc;margin-bottom:24px}
+.agenda-resource-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+.agenda-resource-links .button{font-size:14px;min-height:44px;font-weight:600;padding:10px 16px}

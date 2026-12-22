@@ -31,7 +31,17 @@
           "url": "https://github.com/CloudiaXu/my-learning-journey"
         }
       ]
-    }
+    },
+    "resources": [
+      {
+        "label": "查看簡報",
+        "url": "https://drive.google.com/file/d/1m2uZnRJO9K1Ce7tFOBAUt2njYEusMPsn/view"
+      },
+      {
+        "label": "學員講義",
+        "url": "https://drive.google.com/file/d/1_RgCs9v-CbYvUMX_8eQ4Tk2aIQNAMzBh/view"
+      }
+    ]
   },
   {
     "id": "1363597",
@@ -56,7 +66,13 @@
       "photo": "可",
       "video": "可"
     },
-    "details": ""
+    "details": "",
+    "resources": [
+      {
+        "label": "查看簡報",
+        "url": "https://drive.google.com/file/d/1FArN_YL_-bL7t8adGdfklC67f231uROA/view?usp=sharing"
+      }
+    ]
   },
   {
     "id": "1353992",
@@ -115,7 +131,17 @@
       "photo": "可",
       "video": "可"
     },
-    "details": ""
+    "details": "",
+    "resources": [
+      {
+        "label": "查看簡報",
+        "url": "https://docs.google.com/presentation/d/1LD_YNgpj3SqWKm4VYgVNKxspjp8tHL6FXMX8jFWY0eQ/edit?usp=sharing"
+      },
+      {
+        "label": "GitHub Repo",
+        "url": "https://github.com/wongcyrus/Google-AI-Classroom"
+      }
+    ]
   },
   {
     "id": "1374812",
@@ -165,7 +191,13 @@
       "photo": "可",
       "video": "可"
     },
-    "details": "本議程將從實際可重現的 MCP Tool Poisoning 攻擊出發，討論開源 AI Agent Framework 與 Google Cloud 原生安全能力如何互補。\n\n技術亮點\n\nGoogle Cloud Model Armor 已提供 LangChain 整合，但安全內容檢查不等於完整的工具供應鏈防護。例如，Google-managed MCP 的原生 Model Armor 整合不會自動檢查 tools/list。\n\n這場將特別展示工具發現階段的 Description Poisoning，以及為何需要額外的 MCP Manifest Integrity、工具白名單、參數檢查與應用程式授權。\n\n議程使用的安全實驗方法，延伸自講者公開的《Microsoft Foundry 的 AI Agent 攻防實戰》30 天系列。既有研究包含 MCP Tool Poisoning、Policy Enforcement Point、工具執行證據及安全回歸測試。本次將以 Gemini 與 Google Cloud 進行新的實際整合驗證，而非僅將原本的本機測試更換產品名稱。\n\nDemo 使用合成資料與受控服務，並區分模型行為、雲端安全產品結果、應用程式授權結果與工具實際副作用。攻擊是否成功以執行證據為準，不預設模型一定受到攻擊影響。\n\n希望聽眾能帶走一套可實作、可測試的 Agent Security 架構，以及 Google Cloud 各項安全服務的適用範圍與限制。\n\n目標聽眾\n\n適合具備基礎 Python、Backend、LLM 或 Cloud 開發經驗的工程師，尤其是正在使用 LangChain、LangGraph、Gemini、MCP，或計畫將 AI Agent 導入正式環境的開發者。\n\n不需要專業資安背景，但具備 API、Tool Calling 與身分權限的基本概念會更容易理解。\n\n關鍵字：LangChain、LangGraph、Gemini、MCP、Model Armor、Agent Security\n\n公開研究程式碼：\nhttps://github.com/Ko-Ko-Kirk/2026-ai-security-microsoft-foundry"
+    "details": "本議程將從實際可重現的 MCP Tool Poisoning 攻擊出發，討論開源 AI Agent Framework 與 Google Cloud 原生安全能力如何互補。\n\n技術亮點\n\nGoogle Cloud Model Armor 已提供 LangChain 整合，但安全內容檢查不等於完整的工具供應鏈防護。例如，Google-managed MCP 的原生 Model Armor 整合不會自動檢查 tools/list。\n\n這場將特別展示工具發現階段的 Description Poisoning，以及為何需要額外的 MCP Manifest Integrity、工具白名單、參數檢查與應用程式授權。\n\n議程使用的安全實驗方法，延伸自講者公開的《Microsoft Foundry 的 AI Agent 攻防實戰》30 天系列。既有研究包含 MCP Tool Poisoning、Policy Enforcement Point、工具執行證據及安全回歸測試。本次將以 Gemini 與 Google Cloud 進行新的實際整合驗證，而非僅將原本的本機測試更換產品名稱。\n\nDemo 使用合成資料與受控服務，並區分模型行為、雲端安全產品結果、應用程式授權結果與工具實際副作用。攻擊是否成功以執行證據為準，不預設模型一定受到攻擊影響。\n\n希望聽眾能帶走一套可實作、可測試的 Agent Security 架構，以及 Google Cloud 各項安全服務的適用範圍與限制。\n\n目標聽眾\n\n適合具備基礎 Python、Backend、LLM 或 Cloud 開發經驗的工程師，尤其是正在使用 LangChain、LangGraph、Gemini、MCP，或計畫將 AI Agent 導入正式環境的開發者。\n\n不需要專業資安背景，但具備 API、Tool Calling 與身分權限的基本概念會更容易理解。\n\n關鍵字：LangChain、LangGraph、Gemini、MCP、Model Armor、Agent Security\n\n公開研究程式碼：\nhttps://github.com/Ko-Ko-Kirk/2026-ai-security-microsoft-foundry",
+    "resources": [
+      {
+        "label": "查看簡報",
+        "url": "https://github.com/Ko-Ko-Kirk/2026GoogleDevFestTaipei-Workshop/blob/main/slides/20261213DevFest-Taipei.pdf"
+      }
+    ]
   },
   {
     "id": "1387210",
@@ -190,7 +222,13 @@
       "photo": "可",
       "video": "可"
     },
-    "details": "本議程旨在幫助開發者跨越「知道 Speculative Decoding」到「在生產環境中用好它」的技術鴻溝。\n\n在大模型落地過程中，KV Cache 傳輸與記憶體頻寬往往是最大的效能瓶頸。本議程將從工程落地與學術演進兩個維度切入：\n\n工程落地：直接展示如何在主流推論框架 vLLM 中設定與串接 Speculative Decoding，剖析 Accept Rate、Block Size 調整以及 Adaptive Verification 等超參數調校經驗。\n\n演進脈絡：系統性梳理從傳統 Small Draft Model、Medusa 多頭預測、Eagle 跨特徵預測，到最新 Dflash 塊狀並行與局域卷積混合架構的優劣比較。\n\n前沿架構（Gemma 4 MTP）：深入解析 Gemma 4 如何在輕量級（如 2B/4B）端側環境中，利用內嵌的 MTP 模組、Per-layer 投影與集群化 Logit 剪枝技術，實現近乎免費的加速效果。\n\n本議程適合具備 LLM 基本運作概念、對高效推論與 MLOps 有熱情的工程師與研究者。"
+    "details": "本議程旨在幫助開發者跨越「知道 Speculative Decoding」到「在生產環境中用好它」的技術鴻溝。\n\n在大模型落地過程中，KV Cache 傳輸與記憶體頻寬往往是最大的效能瓶頸。本議程將從工程落地與學術演進兩個維度切入：\n\n工程落地：直接展示如何在主流推論框架 vLLM 中設定與串接 Speculative Decoding，剖析 Accept Rate、Block Size 調整以及 Adaptive Verification 等超參數調校經驗。\n\n演進脈絡：系統性梳理從傳統 Small Draft Model、Medusa 多頭預測、Eagle 跨特徵預測，到最新 Dflash 塊狀並行與局域卷積混合架構的優劣比較。\n\n前沿架構（Gemma 4 MTP）：深入解析 Gemma 4 如何在輕量級（如 2B/4B）端側環境中，利用內嵌的 MTP 模組、Per-layer 投影與集群化 Logit 剪枝技術，實現近乎免費的加速效果。\n\n本議程適合具備 LLM 基本運作概念、對高效推論與 MLOps 有熱情的工程師與研究者。",
+    "resources": [
+      {
+        "label": "查看簡報",
+        "url": "https://bit.ly/devfest-tpe-26"
+      }
+    ]
   },
   {
     "id": "1372152",
@@ -304,7 +342,13 @@
           "url": "https://github.com/Fngiace/devfest2026-what-did-your-agent-install"
         }
       ]
-    }
+    },
+    "resources": [
+      {
+        "label": "查看簡報",
+        "url": "https://drive.google.com/file/d/1auTmgfN8u9dJ6xZMTDSkt2aIT1-IrKpb/view?usp=drivesdk"
+      }
+    ]
   },
   {
     "id": "1380307",
@@ -454,7 +498,13 @@
       "photo": "可",
       "video": "可"
     },
-    "details": "雖然工程師本身並非音樂創作者，但往往也會有遊戲開發、在應用程式中使用音樂的需求。\n目前的黑盒的 AI 音樂生成並不符合許多需要音樂的現實場景，最大的問題來自每次生成的檔案之間並沒有連貫的關係，但以遊戲來說，我們就往往使用旋律代表角色，讓同一段旋律不段變奏，代表角色進入不同的場景與故事。\n\n這場分享中，就提供一套可行的方案，解決這類型的音樂需求，並且進一步延伸出—在 AI 時代，我們可以為 AI 設計更多對 AI 友善的 DSL 的通用技術觀念。\n\n現場需要能夠播放電腦聲音。"
+    "details": "雖然工程師本身並非音樂創作者，但往往也會有遊戲開發、在應用程式中使用音樂的需求。\n目前的黑盒的 AI 音樂生成並不符合許多需要音樂的現實場景，最大的問題來自每次生成的檔案之間並沒有連貫的關係，但以遊戲來說，我們就往往使用旋律代表角色，讓同一段旋律不段變奏，代表角色進入不同的場景與故事。\n\n這場分享中，就提供一套可行的方案，解決這類型的音樂需求，並且進一步延伸出—在 AI 時代，我們可以為 AI 設計更多對 AI 友善的 DSL 的通用技術觀念。\n\n現場需要能夠播放電腦聲音。",
+    "resources": [
+      {
+        "label": "查看簡報",
+        "url": "https://docs.google.com/presentation/d/1DS7b7gW4IEDFp2jB_lkUU5897w-HKi4ZPYObqSQNHx4/edit?usp=sharing"
+      }
+    ]
   },
   {
     "id": "1367345",
@@ -559,7 +609,13 @@
       "photo": "可",
       "video": "可"
     },
-    "details": "我與 Antigravity CLI 的人機協作手記：Spec 治理、Cloud Run 落地與 Grafana 復盤\n\n在生成式 AI 狂飆的時代，幾句對話就能變出滿滿的程式碼，但我們卻往往面臨「行為看不見、斷點記不住、雲端摸不著、成本算不清」的黑箱焦慮。\n\n本場議程將以講者使用 Google Antigravity CLI 的真實開發協作為核心，分享如何跳脫盲目的 Vibe Coding，建立全透明的工程化工作流：\n1. **行為守門**：以 Spec 規範與 Hook 腳本為 Agent 裝上硬性行為門禁；\n2. **狀態記憶**：以 OpenSpec 記錄關鍵開發斷點與時間軌跡；\n3. **實體驗證**：以 GCP Cloud Run 迅速將想法容器化，打造看得見的活服務；\n4. **資源具現**：以 Clockify 與 Grafana 儀表板，將人機協作投入的時間具現化復盤。"
+    "details": "我與 Antigravity CLI 的人機協作手記：Spec 治理、Cloud Run 落地與 Grafana 復盤\n\n在生成式 AI 狂飆的時代，幾句對話就能變出滿滿的程式碼，但我們卻往往面臨「行為看不見、斷點記不住、雲端摸不著、成本算不清」的黑箱焦慮。\n\n本場議程將以講者使用 Google Antigravity CLI 的真實開發協作為核心，分享如何跳脫盲目的 Vibe Coding，建立全透明的工程化工作流：\n1. **行為守門**：以 Spec 規範與 Hook 腳本為 Agent 裝上硬性行為門禁；\n2. **狀態記憶**：以 OpenSpec 記錄關鍵開發斷點與時間軌跡；\n3. **實體驗證**：以 GCP Cloud Run 迅速將想法容器化，打造看得見的活服務；\n4. **資源具現**：以 Clockify 與 Grafana 儀表板，將人機協作投入的時間具現化復盤。",
+    "resources": [
+      {
+        "label": "查看簡報",
+        "url": "https://bit.ly/sakana20261213"
+      }
+    ]
   },
   {
     "id": "1373416",
@@ -584,7 +640,13 @@
       "photo": "可",
       "video": "可"
     },
-    "details": "I'm a GDE for Android (from Bangkok), and this talk was developed by pouring hundred of hours into researching to implementing best security practices for my company's product. Most of the information in this talk is not really staightforward to find on the Internet so this will be a very interesting topic for Android developers. I presented this talk last year but so many new thing like Data Store Tink has came out since then, so the talk is refreshed with new contents."
+    "details": "I'm a GDE for Android (from Bangkok), and this talk was developed by pouring hundred of hours into researching to implementing best security practices for my company's product. Most of the information in this talk is not really staightforward to find on the Internet so this will be a very interesting topic for Android developers. I presented this talk last year but so many new thing like Data Store Tink has came out since then, so the talk is refreshed with new contents.",
+    "resources": [
+      {
+        "label": "查看簡報",
+        "url": "https://docs.google.com/presentation/d/1GWX3vvfH3Is7LYQ3iteURx6QoLIumm4exwiPcG5MPH4/edit?usp=sharing"
+      }
+    ]
   },
   {
     "id": "1378211",
@@ -634,7 +696,17 @@
       "photo": "可",
       "video": "可"
     },
-    "details": "【議程背景與核心問題】\n在現代多團隊雲端架構中，IAM 權限申請與審查是平台工程（Platform Engineering）與資安團隊最沉重的「維運庶務 (Toil)」來源。一方面，開發與資料團隊常在管線部署失敗時才緊急開單，造成專案上線排程嚴重受阻；另一方面，專案結案後臨時特權常被遺忘，形成特權蔓延。此外，申請者因不熟悉細粒度權限而傾向索取過度寬鬆的角色（如 roles/editor），引發跨團隊在工單上的反覆拉鋸。\n\n【HADES 架構創新與全鏈路設計】\n本議程正式發表 HADES (Human-Approved Declarative Entitlement System) 自治架構，透過 AgentOps 理念實現從「被動處理」至「主動治理」的跨越：\n\n1. 智能協同中樞與雙軌發起機制：\n- Google ADK 編排大腦：採用 Google 官方 Agent Development Kit 構建代碼優先 (Code-First) 的確定性圖狀態機，確保 Agent 行為可控且具備明確的人類確認點 (HITL)。\n- 語音多模態協同：在 Google Chat 中導入 Gemini 2.0/2.5 Flash Audio，支援工程師與資安主管透過語音發送需求與質詢，實現行動端即時免鍵盤協同。\n- 雙軌 PR 觸發：\n* 業務工單軌道：無縫對接 Linear 專案工單，自動解析需求並建立 Terraform Draft PR。\n* 前瞻探測軌道：藉由 Gemini Enterprise 結合 Google Workspace Events API，在受控授權下探測 Gmail 信件與 Google Meet 會議逐字稿，提前 48 小時識別里程碑需求並主動擬定 Draft PR；專案結案時亦能主動提醒主管一鍵發起廢除 (Deprovisioning) PR。\n\n2. 零信任工具層與雙時態動態驗證：\n- FastMCP 唯讀隔離：以 Python FastMCP 框架部署於 Cloud Run，服務帳號僅賦予 roles/iam.securityReviewer 等唯讀角色，絕不授予實體修改權限，從根本防範 Confused Deputy 與 Prompt Injection 破壞風險。\n- 雙時態資源驗證：透過 Policy Troubleshooter API 檢查現有活躍資源 (Active)，並調用 Policy Simulator API 對同批次 PR 中即將建立的待建資源 (In-Flight) 進行前瞻模擬，確保最小權限合規性。\n\n3. 自動化巡檢與 GCP 原生 SRE 監控告警矩陣：\n- Managed Airflow 定期巡檢：利用 Cloud Composer 排程執行合規掃描腳本，持續對帳組織層級 IAM 綁定，動態標記閒置帳號並防範特權蔓延。\n- Google Chat 5 秒 SLO 防衛：於 Cloud Monitoring 監控 Cloud Run p95 延遲（閾值 4,000ms），結合非同步 ACK 保證 100% 遵守 Chat API 互動卡片 5 秒回應上限。\n- 異常漂移即時感知：透過 Cloud Audit Logs 結合 Log-based Metrics 於 10 秒內實時捕捉非經 HADES GitOps 來源的 Console 手動竄改行為，推播 P1 安全告警。\n- FinOps 預算熔斷：監控 Vertex AI Model Garden 配額（80% 啟用次級模型降級容錯），並針對 Ephemeral Sandbox 設置每日 $10 USD 預算警戒線。\n\n4. 實體交付與審計閉環：\n- 主管於 Google Chat 卡片完成 OIDC 簽名審核後，自動觸發 GitHub Actions，透過 Workload Identity Federation (WIF) 交換短期憑證套用 Terraform，並將完整審批脈絡寫入 Cloud Audit Logs，達成不可否認性 (Non-repudiation) 的實體落地。\n\n【量化成效與 DevFest 2026 契合度】\n本架構完全扣合 DevFest 2026「Building Safe, Secure and Scalable Solutions with AI and Cloud」核心主題：\n- 平均驗證時間 (MTTV)：由 4 ~ 24 小時大幅壓縮至 45 秒以內（效率提升 98%）。\n- 平均審批耗時 (MTTA)：由數天縮減至 5 分鐘內。\n- 專案上線阻斷率降至 1% 以下，過期特權殘留率達成 0% 遺忘。\n- 釋放資安團隊 85% 以上的審核庶務工時。\n演講最後將分享如何將整套架構拆解為 5 個循序漸進的 Google Cloud Codelab 模組，具備極高的開源參考性與實務推廣價值。\n【量化成果與社群價值】\n目前架構已實測驗證：平均驗證時間 (MTTV) 由 4 小時降至 45 秒以內；審批耗時 (MTTA) 由數天降至 5 分鐘內；專案阻斷率降至 1% 以下；消除 85% 維運庶務。我們同時將全套實踐拆解為 5 個循序漸進的 Google Cloud Codelab 教學模組，預計於會後完整開源回饋社群。"
+    "details": "【議程背景與核心問題】\n在現代多團隊雲端架構中，IAM 權限申請與審查是平台工程（Platform Engineering）與資安團隊最沉重的「維運庶務 (Toil)」來源。一方面，開發與資料團隊常在管線部署失敗時才緊急開單，造成專案上線排程嚴重受阻；另一方面，專案結案後臨時特權常被遺忘，形成特權蔓延。此外，申請者因不熟悉細粒度權限而傾向索取過度寬鬆的角色（如 roles/editor），引發跨團隊在工單上的反覆拉鋸。\n\n【HADES 架構創新與全鏈路設計】\n本議程正式發表 HADES (Human-Approved Declarative Entitlement System) 自治架構，透過 AgentOps 理念實現從「被動處理」至「主動治理」的跨越：\n\n1. 智能協同中樞與雙軌發起機制：\n- Google ADK 編排大腦：採用 Google 官方 Agent Development Kit 構建代碼優先 (Code-First) 的確定性圖狀態機，確保 Agent 行為可控且具備明確的人類確認點 (HITL)。\n- 語音多模態協同：在 Google Chat 中導入 Gemini 2.0/2.5 Flash Audio，支援工程師與資安主管透過語音發送需求與質詢，實現行動端即時免鍵盤協同。\n- 雙軌 PR 觸發：\n* 業務工單軌道：無縫對接 Linear 專案工單，自動解析需求並建立 Terraform Draft PR。\n* 前瞻探測軌道：藉由 Gemini Enterprise 結合 Google Workspace Events API，在受控授權下探測 Gmail 信件與 Google Meet 會議逐字稿，提前 48 小時識別里程碑需求並主動擬定 Draft PR；專案結案時亦能主動提醒主管一鍵發起廢除 (Deprovisioning) PR。\n\n2. 零信任工具層與雙時態動態驗證：\n- FastMCP 唯讀隔離：以 Python FastMCP 框架部署於 Cloud Run，服務帳號僅賦予 roles/iam.securityReviewer 等唯讀角色，絕不授予實體修改權限，從根本防範 Confused Deputy 與 Prompt Injection 破壞風險。\n- 雙時態資源驗證：透過 Policy Troubleshooter API 檢查現有活躍資源 (Active)，並調用 Policy Simulator API 對同批次 PR 中即將建立的待建資源 (In-Flight) 進行前瞻模擬，確保最小權限合規性。\n\n3. 自動化巡檢與 GCP 原生 SRE 監控告警矩陣：\n- Managed Airflow 定期巡檢：利用 Cloud Composer 排程執行合規掃描腳本，持續對帳組織層級 IAM 綁定，動態標記閒置帳號並防範特權蔓延。\n- Google Chat 5 秒 SLO 防衛：於 Cloud Monitoring 監控 Cloud Run p95 延遲（閾值 4,000ms），結合非同步 ACK 保證 100% 遵守 Chat API 互動卡片 5 秒回應上限。\n- 異常漂移即時感知：透過 Cloud Audit Logs 結合 Log-based Metrics 於 10 秒內實時捕捉非經 HADES GitOps 來源的 Console 手動竄改行為，推播 P1 安全告警。\n- FinOps 預算熔斷：監控 Vertex AI Model Garden 配額（80% 啟用次級模型降級容錯），並針對 Ephemeral Sandbox 設置每日 $10 USD 預算警戒線。\n\n4. 實體交付與審計閉環：\n- 主管於 Google Chat 卡片完成 OIDC 簽名審核後，自動觸發 GitHub Actions，透過 Workload Identity Federation (WIF) 交換短期憑證套用 Terraform，並將完整審批脈絡寫入 Cloud Audit Logs，達成不可否認性 (Non-repudiation) 的實體落地。\n\n【量化成效與 DevFest 2026 契合度】\n本架構完全扣合 DevFest 2026「Building Safe, Secure and Scalable Solutions with AI and Cloud」核心主題：\n- 平均驗證時間 (MTTV)：由 4 ~ 24 小時大幅壓縮至 45 秒以內（效率提升 98%）。\n- 平均審批耗時 (MTTA)：由數天縮減至 5 分鐘內。\n- 專案上線阻斷率降至 1% 以下，過期特權殘留率達成 0% 遺忘。\n- 釋放資安團隊 85% 以上的審核庶務工時。\n演講最後將分享如何將整套架構拆解為 5 個循序漸進的 Google Cloud Codelab 模組，具備極高的開源參考性與實務推廣價值。\n【量化成果與社群價值】\n目前架構已實測驗證：平均驗證時間 (MTTV) 由 4 小時降至 45 秒以內；審批耗時 (MTTA) 由數天降至 5 分鐘內；專案阻斷率降至 1% 以下；消除 85% 維運庶務。我們同時將全套實踐拆解為 5 個循序漸進的 Google Cloud Codelab 教學模組，預計於會後完整開源回饋社群。",
+    "resources": [
+      {
+        "label": "查看簡報",
+        "url": "https://drive.google.com/file/d/1R2OWoW_xs6ecA-rpJWaJK2gp_0LMG1JL/view?usp=drivesdk"
+      },
+      {
+        "label": "補充簡報",
+        "url": "https://drive.google.com/file/d/1YWr59EcXgKL25oqsashYfshdQIN1lKOb/view?usp=drivesdk"
+      }
+    ]
   },
   {
     "id": "1378996",
@@ -659,7 +731,13 @@
       "photo": "可",
       "video": "可"
     },
-    "details": "【議程定位】\n本場以 Web 開發者與網站維運者的角度，介紹 WebMCP 如何讓網頁將可執行功能，以具名工具、結構化參數與明確結果提供給支援的 AI Agent。重點不只是介紹概念，而是讓聽眾理解既有網站應如何整理能力、設計工具介面與保留使用者控制權。\n\n【與 Google 技術及 AI 的關聯】\n以 Chrome／Chromium 的 WebMCP 實驗性支援與官方文件為參考，說明瀏覽器內的 Agent 與網站工具如何互動。WebMCP 是持續演進中的 Web 提案，並非已在所有瀏覽器普及的正式標準，也不等同於建立一個後端 MCP Server。\n\n【技術內容與展示規劃】\n1. 從既有網站選出搜尋、資料查詢與表單等可明確定義的功能。\n2. 比較宣告式 HTML 表單與命令式 JavaScript 工具的適用情境。\n3. 設計工具描述、參數結構、輸入驗證、回傳內容及失敗訊息。\n4. 示範 Agent 取得網站能力、呼叫工具、呈現結果，以及需要使用者確認才執行的流程。\n5. 討論登入、權限與資料存取邊界。工具暴露不代表 Agent 自動取得更多權限，也不能取代後端授權檢查。\n6. 以功能偵測與正常網頁介面作為回退，維持一般使用者的操作體驗。\n\n【案例與展示界線】\n案例使用模擬資料與受控網站，不涉及真實付款、訂單或個人敏感資料。實際 API 名稱、支援版本與展示方式將依演講前的官方文件及實測結果調整，並於開場交代環境條件。示範將準備錄影備援，清楚區分現場操作與預錄內容，不宣稱所有瀏覽器或 Agent 均能直接使用。\n\n【預期聽眾與收穫】\n適合具 HTML、JavaScript 與 Web 應用基本概念的前端、全端開發者、網站維運者及對 AI Agent 有興趣的產品技術人員。聽眾可帶走一份網站功能工具化的設計思路、最小導入流程，以及安全與相容性檢查重點。無需具備模型訓練經驗。\n\n【參考資料】\nhttps://developer.chrome.com/docs/ai/webmcp\nhttps://webmachinelearning.github.io/webmcp/"
+    "details": "【議程定位】\n本場以 Web 開發者與網站維運者的角度，介紹 WebMCP 如何讓網頁將可執行功能，以具名工具、結構化參數與明確結果提供給支援的 AI Agent。重點不只是介紹概念，而是讓聽眾理解既有網站應如何整理能力、設計工具介面與保留使用者控制權。\n\n【與 Google 技術及 AI 的關聯】\n以 Chrome／Chromium 的 WebMCP 實驗性支援與官方文件為參考，說明瀏覽器內的 Agent 與網站工具如何互動。WebMCP 是持續演進中的 Web 提案，並非已在所有瀏覽器普及的正式標準，也不等同於建立一個後端 MCP Server。\n\n【技術內容與展示規劃】\n1. 從既有網站選出搜尋、資料查詢與表單等可明確定義的功能。\n2. 比較宣告式 HTML 表單與命令式 JavaScript 工具的適用情境。\n3. 設計工具描述、參數結構、輸入驗證、回傳內容及失敗訊息。\n4. 示範 Agent 取得網站能力、呼叫工具、呈現結果，以及需要使用者確認才執行的流程。\n5. 討論登入、權限與資料存取邊界。工具暴露不代表 Agent 自動取得更多權限，也不能取代後端授權檢查。\n6. 以功能偵測與正常網頁介面作為回退，維持一般使用者的操作體驗。\n\n【案例與展示界線】\n案例使用模擬資料與受控網站，不涉及真實付款、訂單或個人敏感資料。實際 API 名稱、支援版本與展示方式將依演講前的官方文件及實測結果調整，並於開場交代環境條件。示範將準備錄影備援，清楚區分現場操作與預錄內容，不宣稱所有瀏覽器或 Agent 均能直接使用。\n\n【預期聽眾與收穫】\n適合具 HTML、JavaScript 與 Web 應用基本概念的前端、全端開發者、網站維運者及對 AI Agent 有興趣的產品技術人員。聽眾可帶走一份網站功能工具化的設計思路、最小導入流程，以及安全與相容性檢查重點。無需具備模型訓練經驗。\n\n【參考資料】\nhttps://developer.chrome.com/docs/ai/webmcp\nhttps://webmachinelearning.github.io/webmcp/",
+    "resources": [
+      {
+        "label": "查看簡報",
+        "url": "https://supergud.github.io/slides/webmcp.html"
+      }
+    ]
   },
   {
     "id": "1387677",
@@ -789,7 +867,17 @@
           "url": "https://github.com/j796160836/api-gateway-mcp-demo"
         }
       ]
-    }
+    },
+    "resources": [
+      {
+        "label": "查看簡報",
+        "url": "https://speakerdeck.com/j796160836/dang-api-gateway-yu-shang-mcp-rang-qi-ye-ji-you-api-bian-cheng-ai-agent-de-gong-ju"
+      },
+      {
+        "label": "SlideShare",
+        "url": "https://www.slideshare.net/slideshow/api-gateway-mcp-api-ai-agent-gdg-devfest-taipei-kaohsiung-2026/289610139"
+      }
+    ]
   },
   {
     "id": "1368715",
@@ -864,7 +952,13 @@
       "photo": "可",
       "video": "可"
     },
-    "details": "【一句話】\n同一個 GenUI 功能，讓 Gemini 寫整張畫面，抽查的數字錯了 84%。換一種分工之後，數字從設計上不會錯，延遲少將近一半，token 剩不到四分之一。這場用一個已經做進理財 App 的功能，說明這個差距從哪來。\n\n【和大會主題的關係】\nSafe：畫面上的金額不會被模型寫錯；投資建議類問題只會拿到固定回覆。\nSecure：金額不離開裝置；App Check（App Attest／Play Integrity）只讓正版 App 呼叫，iOS 正式版已在實機驗證。\nScalable：不用自架後端，Firebase AI Logic 直接從 App 呼叫 Gemini；很多問題根本不經過模型，使用者再多，這部分的成本都是零。\n\n【已經做出來的東西】\n理財 App Moniit 的「問問你的資產」，以 Flutter GenUI 與 Firebase AI Logic 實作完成。\n\n【實測】\n兩種做法用同一組題目實測兩輪、超過 300 次回答，完整數據與背後的做法在現場公開。\n\n【聽眾帶走】\n一套可以照做的 client-side GenUI 架構，以及判斷「什麼時候不該讓模型寫 UI」的數據。\n\n【講者】\nFlutter & Dart GDE，《Flutter 勇者之書》作者，8 年行動開發經驗；帶領 5,000 多人的 Flutter Taipei 社群，Moniit、HerFIT、CrushAI 開發者。"
+    "details": "【一句話】\n同一個 GenUI 功能，讓 Gemini 寫整張畫面，抽查的數字錯了 84%。換一種分工之後，數字從設計上不會錯，延遲少將近一半，token 剩不到四分之一。這場用一個已經做進理財 App 的功能，說明這個差距從哪來。\n\n【和大會主題的關係】\nSafe：畫面上的金額不會被模型寫錯；投資建議類問題只會拿到固定回覆。\nSecure：金額不離開裝置；App Check（App Attest／Play Integrity）只讓正版 App 呼叫，iOS 正式版已在實機驗證。\nScalable：不用自架後端，Firebase AI Logic 直接從 App 呼叫 Gemini；很多問題根本不經過模型，使用者再多，這部分的成本都是零。\n\n【已經做出來的東西】\n理財 App Moniit 的「問問你的資產」，以 Flutter GenUI 與 Firebase AI Logic 實作完成。\n\n【實測】\n兩種做法用同一組題目實測兩輪、超過 300 次回答，完整數據與背後的做法在現場公開。\n\n【聽眾帶走】\n一套可以照做的 client-side GenUI 架構，以及判斷「什麼時候不該讓模型寫 UI」的數據。\n\n【講者】\nFlutter & Dart GDE，《Flutter 勇者之書》作者，8 年行動開發經驗；帶領 5,000 多人的 Flutter Taipei 社群，Moniit、HerFIT、CrushAI 開發者。",
+    "resources": [
+      {
+        "label": "查看簡報",
+        "url": "https://yiichenhi.com/slides/genui-taipei/"
+      }
+    ]
   },
   {
     "id": "1374676",
@@ -889,7 +983,13 @@
       "photo": "可",
       "video": "可"
     },
-    "details": ""
+    "details": "",
+    "resources": [
+      {
+        "label": "查看簡報",
+        "url": "https://www.slideshare.net/slideshow/ai-antigravity-xdd-ai/289641646"
+      }
+    ]
   },
   {
     "id": "1369935",
@@ -963,7 +1063,13 @@
       "photo": "可",
       "video": "可"
     },
-    "details": "基於 MongoDB Atlas 與 Google 生態系整合，如何將 Agent Memory 記憶，儲存至 MongoDB Atlas，並運用平台整合能力做記憶檢索."
+    "details": "基於 MongoDB Atlas 與 Google 生態系整合，如何將 Agent Memory 記憶，儲存至 MongoDB Atlas，並運用平台整合能力做記憶檢索.",
+    "resources": [
+      {
+        "label": "查看簡報",
+        "url": "https://drive.google.com/file/d/1X292rxQe5PaqvmKz5Vf3a0mkdDTgEurb/view?usp=drivesdk"
+      }
+    ]
   },
   {
     "id": "1396206",
@@ -1012,7 +1118,13 @@
       "photo": "可",
       "video": "可"
     },
-    "details": "This technical session examines the engineering decisions involved in delivering AI-native workflows for the media technology industry. It draws on work at Zonic in professional video production and uses an end-to-end event-video workflow to make the architecture concrete.\n\nTHE PRODUCTION SCENARIO\nFootage arrives throughout an event. A production team needs to locate relevant moments, assemble a rough-cut proposal, and incorporate an editor's feedback while additional material is still coming in. Asset references and timecodes must remain usable by downstream editing tools. Some footage is restricted, local connectivity can vary, and batch analysis competes with interactive work for compute resources.\n\nMODEL RESPONSIBILITIES AND HANDOFFS\nWe will examine how to divide multimodal understanding, planning, and execution across models and services. Understanding produces observations tied to source footage. Planning uses those observations, the brief, and current project state to select the next task. Execution operates media tools and returns a result that can be checked. The engineering discussion covers what belongs in each handoff, which context each model needs, and how to make an incorrect shot selection or failed tool operation traceable.\n\nIMMEDIATE RESPONSES AND LONGER-HORIZON DECISIONS\nIncoming clips and editor feedback require timely responses, while an edit depends on context spanning many clips and earlier decisions. We will discuss how event-driven processing and longer-horizon planning can share production state, when a plan needs to be reconsidered, and how version checks can prevent delayed results from overwriting newer editorial decisions.\n\nHYBRID LOCAL AND CLOUD EXECUTION\nTask placement depends on access policy, available bandwidth, latency requirements, local capabilities, and compute demand. Sensitive footage and work that must continue during unreliable connectivity can stay local. Permitted batch workloads can use parallel cloud workers. A connection-loss walkthrough will examine which work can continue locally, which tasks must wait, and the recovery controls needed to avoid duplicate operations or conflicting results after reconnection. Data movement includes derived media and metadata as well as original footage.\n\nDELIVERY AND EVALUATION\nWe will connect each architectural choice to practical acceptance criteria, including source and timecode correctness, adherence to the editing brief, task completion, response latency, processing cost, and recovery behavior. The discussion also covers traceable execution and the points where an editor reviews, approves, or takes over. Implementation examples will be distinguished from proposed design choices so that attendees can assess the evidence behind each tradeoff.\n\nAUDIENCE AND TAKEAWAYS\nThe session is intended for experienced AI application, backend, cloud, and media engineers. Familiarity with model tool calling and asynchronous processing is helpful. Prior knowledge of Zonic or its internal component names is unnecessary. Attendees will learn how to define model handoffs, coordinate decisions across different time scales, and evaluate local/cloud task placement for a professional video workflow.\n\nThe talk is self-contained. The companion session examines AI-native delivery through expert collaboration and feedback-driven improvement. This session focuses on the runtime and deployment architecture that supports delivery."
+    "details": "This technical session examines the engineering decisions involved in delivering AI-native workflows for the media technology industry. It draws on work at Zonic in professional video production and uses an end-to-end event-video workflow to make the architecture concrete.\n\nTHE PRODUCTION SCENARIO\nFootage arrives throughout an event. A production team needs to locate relevant moments, assemble a rough-cut proposal, and incorporate an editor's feedback while additional material is still coming in. Asset references and timecodes must remain usable by downstream editing tools. Some footage is restricted, local connectivity can vary, and batch analysis competes with interactive work for compute resources.\n\nMODEL RESPONSIBILITIES AND HANDOFFS\nWe will examine how to divide multimodal understanding, planning, and execution across models and services. Understanding produces observations tied to source footage. Planning uses those observations, the brief, and current project state to select the next task. Execution operates media tools and returns a result that can be checked. The engineering discussion covers what belongs in each handoff, which context each model needs, and how to make an incorrect shot selection or failed tool operation traceable.\n\nIMMEDIATE RESPONSES AND LONGER-HORIZON DECISIONS\nIncoming clips and editor feedback require timely responses, while an edit depends on context spanning many clips and earlier decisions. We will discuss how event-driven processing and longer-horizon planning can share production state, when a plan needs to be reconsidered, and how version checks can prevent delayed results from overwriting newer editorial decisions.\n\nHYBRID LOCAL AND CLOUD EXECUTION\nTask placement depends on access policy, available bandwidth, latency requirements, local capabilities, and compute demand. Sensitive footage and work that must continue during unreliable connectivity can stay local. Permitted batch workloads can use parallel cloud workers. A connection-loss walkthrough will examine which work can continue locally, which tasks must wait, and the recovery controls needed to avoid duplicate operations or conflicting results after reconnection. Data movement includes derived media and metadata as well as original footage.\n\nDELIVERY AND EVALUATION\nWe will connect each architectural choice to practical acceptance criteria, including source and timecode correctness, adherence to the editing brief, task completion, response latency, processing cost, and recovery behavior. The discussion also covers traceable execution and the points where an editor reviews, approves, or takes over. Implementation examples will be distinguished from proposed design choices so that attendees can assess the evidence behind each tradeoff.\n\nAUDIENCE AND TAKEAWAYS\nThe session is intended for experienced AI application, backend, cloud, and media engineers. Familiarity with model tool calling and asynchronous processing is helpful. Prior knowledge of Zonic or its internal component names is unnecessary. Attendees will learn how to define model handoffs, coordinate decisions across different time scales, and evaluate local/cloud task placement for a professional video workflow.\n\nThe talk is self-contained. The companion session examines AI-native delivery through expert collaboration and feedback-driven improvement. This session focuses on the runtime and deployment architecture that supports delivery.",
+    "resources": [
+      {
+        "label": "查看簡報",
+        "url": "https://drive.google.com/file/d/1htnFgcf1Q093gj2PFuii4c05nYsE-TP_/view?usp=sharing"
+      }
+    ]
   },
   {
     "id": "1408566",

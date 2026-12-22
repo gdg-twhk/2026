@@ -88,9 +88,33 @@
     }
     section.append(links); return section;
   }
+  function slidesBadge() {
+    const badge = el('span', 'agenda-slides-badge');
+    badge.title = '已提供簡報，點選場次查看';
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24'); svg.setAttribute('aria-hidden', 'true');
+    const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    path.setAttribute('d', 'M3 3h18v13H3z M12 16v5 M7 21h10 M7 7h10 M7 11h6');
+    svg.append(path); badge.append(svg, document.createTextNode('簡報')); return badge;
+  }
+  function sessionResources(session) {
+    const section = el('section', 'agenda-resources');
+    section.append(el('h4', '', '簡報與相關資源'));
+    const links = el('div', 'agenda-resource-links');
+    for (const resource of session.resources) {
+      const url = new URL(resource.url);
+      if (url.protocol !== 'https:') continue;
+      const link = el('a', 'button', resource.label);
+      link.href = url.href; link.target = '_blank'; link.rel = 'noopener noreferrer';
+      link.setAttribute('aria-label', `${resource.label}（另開分頁）`);
+      links.append(link);
+    }
+    section.append(links); return section;
+  }
   function sessionBody(session) {
     const body = el('div', 'agenda-card-body');
     if (captureNotice(session)) body.append(captureIcon(session));
+    if (session.resources?.length) body.append(sessionResources(session));
     if (session.openSource?.links?.length) body.append(openSourceDetails(session));
     addText(body, session.id === 'opening' ? '開場介紹' : '議程摘要', session.description);
     if (session.outline && session.outline !== session.description) addText(body, '議程大綱', session.outline);
@@ -167,6 +191,7 @@
     header.append(el('h3', '', session.title));
     if (captureNotice(session)) header.append(captureIcon(session));
     if (session.openSource?.links?.length) header.append(openSourceIcon());
+    if (session.resources?.length) header.append(slidesBadge());
     const foot = el('div', 'agenda-card-foot');
     foot.append(el('p', 'agenda-names', session.speakers.map(s => s.name).join('、') || (session.type === 'cloud' ? '講師即將公布' : '')));
     if (hasContent(session)) {
@@ -267,6 +292,7 @@
           button.append(el('strong', 'agenda-cell-title', session.title), el('span', 'agenda-cell-speaker', session.speakers.map(s => s.name).join('、') || (session.type === 'cloud' ? '講師即將公布' : '')));
           if (captureNotice(session)) button.querySelector('.agenda-cell-title').after(captureIcon(session));
           if (session.openSource?.links?.length) button.append(openSourceIcon());
+          if (session.resources?.length) button.append(slidesBadge());
           if (interactive) button.addEventListener('click', () => showSession(session));
           cell.append(button);
         } else {
@@ -328,7 +354,7 @@
   room.addEventListener('change', render);
   let searchFrame = 0;
   search.addEventListener('input', () => { cancelAnimationFrame(searchFrame); searchFrame = requestAnimationFrame(render); });
-  Promise.all(['data/agenda.json', 'data/event-flow.json'].map(path => fetch(`${path}?v=20261211-open-source`).then(response => {
+  Promise.all(['data/agenda.json', 'data/event-flow.json'].map(path => fetch(`${path}?v=slides-resources-v1`).then(response => {
     if (!response.ok) throw new Error('Agenda unavailable');
     return response.json();
   }))).then(([data, flow]) => {
