@@ -309,7 +309,13 @@
       "photo": "可",
       "video": "可"
     },
-    "details": "As product designers and researchers, we often face a wide gap between theoretical interface design and technical implementation. While static tools excel at visual layout, they fail to demonstrate how software responds to live user context, changing environment data, or cognitive fatigue.\n\nIn this talk, I will share the journey of building two functional research and community prototypes entirely through the lens of a designer using Google AI Studio:\n1. Helping a collaborator overcome native mobile development bottlenecks by using AI Studio to rapidly prototype application logic powered by facial structure and expression dataset outputs.\n2. Building an adaptive Chrome extension for my thesis research that monitors user telemetry and visual fatigue patterns throughout the day, using AI Studio's multimodal capabilities to dynamically adjust and optimize web layouts in real time.\n\nWe will explore how to structure prompts, handle multi-source inputs (design systems, telemetry states, and data outputs), and bridge the gap between human-centered design and technical execution. Attendees will walk away with a clear framework on how to use AI Studio as a core prototyping engine to test intelligent, responsive, and accessible product ideas."
+    "details": "As product designers and researchers, we often face a wide gap between theoretical interface design and technical implementation. While static tools excel at visual layout, they fail to demonstrate how software responds to live user context, changing environment data, or cognitive fatigue.\n\nIn this talk, I will share the journey of building two functional research and community prototypes entirely through the lens of a designer using Google AI Studio:\n1. Helping a collaborator overcome native mobile development bottlenecks by using AI Studio to rapidly prototype application logic powered by facial structure and expression dataset outputs.\n2. Building an adaptive Chrome extension for my thesis research that monitors user telemetry and visual fatigue patterns throughout the day, using AI Studio's multimodal capabilities to dynamically adjust and optimize web layouts in real time.\n\nWe will explore how to structure prompts, handle multi-source inputs (design systems, telemetry states, and data outputs), and bridge the gap between human-centered design and technical execution. Attendees will walk away with a clear framework on how to use AI Studio as a core prototyping engine to test intelligent, responsive, and accessible product ideas.",
+    "resources": [
+      {
+        "label": "查看簡報",
+        "url": "https://docs.google.com/presentation/d/1DfQhD7oLo6E5PDQHehk6Hi65qNMXSMIovYY6T0utSIM/edit?usp=sharing"
+      }
+    ]
   },
   {
     "id": "1376434",
@@ -379,7 +385,13 @@
       "photo": "可",
       "video": "可"
     },
-    "details": "The primary focus of this session is a quantitative comparison of Gemma performance across different GPUs using agentperf. The goal is to give attendees an accessible, evidence-based view of how the tested GPU configurations perform when running Gemma.\n\nThe benchmark presentation will document the hardware, model versions, inference software, and relevant test settings. Differences in configuration will be explained alongside the results so attendees can understand the scope and limitations of each comparison.\n\nThe session will conclude with a separate application demonstration using the Prestige N16 Flip and Nano Pen. This demonstration illustrates a practical interaction with Gemma; it is not part of the GPU benchmark methodology.\n\nThe planned demo scenarios include:\n• Circling part of an image and asking questions about the selected content.\n• Selecting a section of a flowchart and requesting an explanation of its steps.\n• Generating follow-up questions based on the selected content.\n\nThe two parts serve distinct purposes: the benchmarks help attendees understand GPU performance, while the closing demo shows an example of what they can build with Gemma."
+    "details": "The primary focus of this session is a quantitative comparison of Gemma performance across different GPUs using agentperf. The goal is to give attendees an accessible, evidence-based view of how the tested GPU configurations perform when running Gemma.\n\nThe benchmark presentation will document the hardware, model versions, inference software, and relevant test settings. Differences in configuration will be explained alongside the results so attendees can understand the scope and limitations of each comparison.\n\nThe session will conclude with a separate application demonstration using the Prestige N16 Flip and Nano Pen. This demonstration illustrates a practical interaction with Gemma; it is not part of the GPU benchmark methodology.\n\nThe planned demo scenarios include:\n• Circling part of an image and asking questions about the selected content.\n• Selecting a section of a flowchart and requesting an explanation of its steps.\n• Generating follow-up questions based on the selected content.\n\nThe two parts serve distinct purposes: the benchmarks help attendees understand GPU performance, while the closing demo shows an example of what they can build with Gemma.",
+    "resources": [
+      {
+        "label": "查看簡報",
+        "url": "https://drive.google.com/file/d/1kgwuCeK_EIk-Qt77GTzBjM6meVbtzqig/view?usp=drivesdk"
+      }
+    ]
   },
   {
     "id": "1375930",
